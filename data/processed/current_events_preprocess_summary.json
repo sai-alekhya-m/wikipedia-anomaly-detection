@@ -1,0 +1,198 @@
+{
+  "source": "data/raw/current_events.csv",
+  "input_rows": 115466,
+  "output_rows": 115466,
+  "topic_headers": 49802,
+  "prose_items": 65664,
+  "canonical_sections": {
+    "Armed conflicts and attacks": 30640,
+    "Health and environment": 20268,
+    "Law and crime": 14740,
+    "Politics and elections": 13900,
+    "Disasters and accidents": 12156,
+    "International relations": 10286,
+    "Business and economy": 4640,
+    "Sports": 4337,
+    "Science and technology": 2442,
+    "Arts and culture": 2031,
+    "Uncategorized": 13,
+    "Transportation": 5,
+    "Holidays not aligned to the Gregorian Calendar": 4,
+    "Religion": 1,
+    "Society": 1,
+    "Other": 1,
+    "Royalty": 1
+  },
+  "unique_titles_resolved": 78868,
+  "titles_unchanged": 55610,
+  "titles_case_normalized": 6976,
+  "titles_redirected": 15995,
+  "titles_missing": 287,
+  "redirect_examples": [
+    {
+      "from": "Yemeni Civil War (2015–present)",
+      "to": "Yemeni civil war (2014–present)"
+    },
+    {
+      "from": "Aden, Yemen",
+      "to": "Aden"
+    },
+    {
+      "from": "July 2015 Sinai attacks",
+      "to": "July 2015 Sinai clashes"
+    },
+    {
+      "from": "North Sinai",
+      "to": "North Sinai Governorate"
+    },
+    {
+      "from": "Islamic State of Iraq and the Levant",
+      "to": "Islamic State"
+    },
+    {
+      "from": "same sex marriage",
+      "to": "Same-sex marriage"
+    },
+    {
+      "from": "Alex Tsipras",
+      "to": "Alexis Tsipras"
+    },
+    {
+      "from": "Moody's Investors Service",
+      "to": "Moody's Ratings"
+    },
+    {
+      "from": "World Bank",
+      "to": "World Bank Group"
+    },
+    {
+      "from": "People's Republic of China",
+      "to": "China"
+    },
+    {
+      "from": "2015 Indonesia Hercules C-130 crash",
+      "to": "2015 Sumatra Indonesian Air Force C-130 crash"
+    },
+    {
+      "from": "embassy",
+      "to": "Diplomatic mission"
+    },
+    {
+      "from": "Cuba-United States relations",
+      "to": "Cuba–United States relations"
+    },
+    {
+      "from": "Shooting of Kathryn Steinle",
+      "to": "Killing of Kate Steinle"
+    },
+    {
+      "from": "San Francisco, California",
+      "to": "San Francisco"
+    }
+  ],
+  "link_rows": 420061,
+  "direct_link_rows": 310500,
+  "context_link_rows": 109561,
+  "resolved_link_mentions": 419668,
+  "unresolved_link_mentions": 393,
+  "study_articles": 2000,
+  "study_articles_with_events": 172,
+  "study_event_rows": 1520,
+  "events_touching_study_before_resolution": 588,
+  "study_title_collisions": 3,
+  "top_study_articles": [
+    {
+      "article": "Earthquake",
+      "category": "disasters",
+      "mentions": 156
+    },
+    {
+      "article": "Crisis in Venezuela",
+      "category": "disasters",
+      "mentions": 139
+    },
+    {
+      "article": "Operation Southern Spear",
+      "category": "disasters",
+      "mentions": 93
+    },
+    {
+      "article": "United States strikes on alleged drug traffickers during Operation Southern Spear",
+      "category": "disasters",
+      "mentions": 85
+    },
+    {
+      "article": "Riot",
+      "category": "disasters",
+      "mentions": 80
+    },
+    {
+      "article": "Heat wave",
+      "category": "disasters",
+      "mentions": 75
+    },
+    {
+      "article": "Tornado",
+      "category": "disasters",
+      "mentions": 59
+    },
+    {
+      "article": "Human stampedes",
+      "category": "disasters",
+      "mentions": 40
+    },
+    {
+      "article": "El Fasher",
+      "category": "disasters",
+      "mentions": 35
+    },
+    {
+      "article": "Drought",
+      "category": "disasters",
+      "mentions": 30
+    },
+    {
+      "article": "Catatumbo campaign",
+      "category": "disasters",
+      "mentions": 29
+    },
+    {
+      "article": "Palmyra",
+      "category": "disasters",
+      "mentions": 27
+    },
+    {
+      "article": "Famine",
+      "category": "disasters",
+      "mentions": 27
+    },
+    {
+      "article": "Sanctions during the Venezuelan crisis",
+      "category": "disasters",
+      "mentions": 26
+    },
+    {
+      "article": "Mudflow",
+      "category": "disasters",
+      "mentions": 21
+    }
+  ],
+  "outputs": [
+    "data/processed/current_events.csv",
+    "data/processed/event_article_links.csv",
+    "data/processed/study_article_events.csv"
+  ],
+  "generated_at": "2026-11-01T21:41:08-05:00",
+  "study_mentions_by_category": {
+    "disasters": 1245,
+    "politics": 217,
+    "sports": 49,
+    "science": 9
+  },
+  "study_articles_by_category": {
+    "disasters": 84,
+    "politics": 59,
+    "sports": 22,
+    "science": 7
+  }
+}
