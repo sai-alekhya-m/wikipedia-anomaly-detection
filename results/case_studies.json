@@ -1,0 +1,90 @@
+{
+  "hits": [
+    {
+      "article": "Election",
+      "category": "politics",
+      "start_date": "2024-11-03",
+      "end_date": "2024-11-09",
+      "peak_date": "2024-11-06",
+      "peak_views": "13137.0",
+      "peak_fold": "18.39",
+      "score": "29.3608",
+      "spike_type": "slow",
+      "event_date": "2024-11-02",
+      "event_text": "Kemi Badenoch is elected leader of the United Kingdom's Conservative Party, following the resignation of Rishi Sunak."
+    },
+    {
+      "article": "Indictment and arrest of Julian Assange",
+      "category": "politics",
+      "start_date": "2024-06-25",
+      "end_date": "2024-07-01",
+      "peak_date": "2024-06-25",
+      "peak_views": "9763.0",
+      "peak_fold": "34.51",
+      "score": "14.6708",
+      "spike_type": "sudden",
+      "event_date": "2024-06-25",
+      "event_text": "WikiLeaks founder Julian Assange is freed following a plea deal with the United States, which results in Assange pleading guilty to espionage-related charges."
+    },
+    {
+      "article": "Sinkhole",
+      "category": "disasters",
+      "start_date": "2025-09-24",
+      "end_date": "2025-09-27",
+      "peak_date": "2025-09-24",
+      "peak_views": "4481.0",
+      "peak_fold": "9.71",
+      "score": "13.6601",
+      "spike_type": "sudden",
+      "event_date": "2025-09-24",
+      "event_text": "A section of road collapses into an estimated -deep sinkhole in front of Vajira Hospital in Bangkok, Thailand, prompting road closures and evacuations of nearby buildings. No injuries and deaths are reported."
+    }
+  ],
+  "false_positives": [
+    {
+      "article": "Capsizing of the Wonder Sea",
+      "category": "disasters",
+      "start_date": "2025-09-27",
+      "end_date": "2025-09-28",
+      "peak_date": "2025-09-28",
+      "peak_views": "87.0",
+      "peak_fold": "1.89",
+      "score": "24.0756",
+      "spike_type": "sudden"
+    },
+    {
+      "article": "Downtime",
+      "category": "disasters",
+      "start_date": "2024-07-19",
+      "end_date": "2024-07-23",
+      "peak_date": "2024-07-19",
+      "peak_views": "2639.0",
+      "peak_fold": "51.3",
+      "score": "21.8253",
+      "spike_type": "sudden"
+    }
+  ],
+  "misses": [
+    {
+      "article": "2023 Qaraqosh wedding fire",
+      "category": "disasters",
+      "event_date": "2023-09-26",
+      "event_text": "More than 100 people are killed and more than 150 others are injured in a fire at a wedding in Qaraqosh, Nineveh Governorate, Iraq.",
+      "strong_label": true
+    },
+    {
+      "article": "2024 Fox Hill Supercross race crash",
+      "category": "disasters",
+      "event_date": "2024-04-21",
+      "event_text": "A car veers off the track during the international Fox Hill Supercross motor race in Diyatalawa, Sri Lanka, and crashes into a group of spectators, killing seven people and injuring 21 others.",
+      "strong_label": true
+    },
+    {
+      "article": "2024 Mangaf building fire",
+      "category": "disasters",
+      "event_date": "2024-06-12",
+      "event_text": "50 people are killed and 56 are injured in a fire at a building housing foreign workers in Mangaf, Kuwait.",
+      "strong_label": true
+    }
+  ]
+}

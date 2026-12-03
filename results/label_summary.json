@@ -1,0 +1,46 @@
+{
+  "pageview_window": [
+    "2023-01-01",
+    "2025-12-31"
+  ],
+  "rule": {
+    "specific": "title contains a year, or all portal mentions fall within 540 days",
+    "broad": "mentions span more than 540 days, there are at least 8 distinct dates, and the title has no year",
+    "main_score_uses": "specific articles only",
+    "broad_bursts": "3 or more distinct mention dates inside a 15-day window; held out of the main score"
+  },
+  "study_articles_with_any_portal_mention": 172,
+  "specific_articles": 146,
+  "broad_articles": 26,
+  "candidate_rows_in_pageview_window": 238,
+  "main_score_rows": 188,
+  "by_category": {
+    "disasters": {
+      "specific_articles": 65,
+      "broad_articles": 19,
+      "specific_candidate_rows": 127,
+      "broad_burst_rows": 50
+    },
+    "politics": {
+      "specific_articles": 52,
+      "broad_articles": 7,
+      "specific_candidate_rows": 43,
+      "broad_burst_rows": 0
+    },
+    "science": {
+      "specific_articles": 7,
+      "broad_articles": 0,
+      "specific_candidate_rows": 3,
+      "broad_burst_rows": 0
+    },
+    "sports": {
+      "specific_articles": 22,
+      "broad_articles": 0,
+      "specific_candidate_rows": 15,
+      "broad_burst_rows": 0
+    }
+  },
+  "study_articles": 2000,
+  "study_articles_never_linked": 1828,
+  "hand_review_rows": 23
+}

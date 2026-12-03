@@ -1,0 +1,173 @@
+article,category,role,mentions,distinct_dates,first_date,last_date,span_days,named_year
+2008 US beef protest in South Korea,politics,specific,2,2,2015-11-14,2016-11-12,364,1
+2011 Slave Lake wildfire,disasters,specific,1,1,2016-05-05,2016-05-05,0,1
+2016 Great Smoky Mountains wildfires,disasters,specific,4,2,2016-12-04,2016-12-07,3,1
+2016 Karrada bombing,disasters,specific,8,5,2016-07-03,2023-08-28,2612,1
+2017 Constituent National Assembly of Venezuela,disasters,specific,9,9,2017-08-05,2019-10-22,808,1
+2017 Guatemala orphanage fire,disasters,specific,7,4,2017-03-08,2025-08-12,3079,1
+2017 Venezuelan Constituent Assembly election,disasters,specific,10,5,2017-07-07,2017-08-03,27,1
+2019 Venezuelan blackouts,disasters,specific,9,5,2019-03-07,2019-03-12,5,1
+2019 Venezuelan uprising attempt,disasters,specific,10,4,2019-04-30,2020-05-03,369,1
+2019 shipping of humanitarian aid to Venezuela,disasters,specific,10,3,2019-02-20,2019-02-23,3,1
+2020 Van avalanches,disasters,specific,2,1,2020-02-05,2020-02-05,0,1
+2022 Oder environmental disaster,disasters,specific,6,3,2022-08-12,2022-08-19,7,1
+2022 Ürümqi fire,disasters,specific,3,2,2022-11-25,2022-11-27,2,1
+2023 Qaraqosh wedding fire,disasters,specific,2,1,2023-09-26,2023-09-26,0,1
+2024 Fox Hill Supercross race crash,disasters,specific,2,1,2024-04-21,2024-04-21,0,1
+2024 Mangaf building fire,disasters,specific,2,1,2024-06-12,2024-06-12,0,1
+2024 Minas Gerais road crash,disasters,specific,4,2,2024-12-21,2024-12-23,2,1
+2024 Nzérékoré stampede,disasters,specific,2,1,2024-12-01,2024-12-01,0,1
+2024 Venezuelan presidential election protests,disasters,specific,16,10,2024-07-29,2026-01-01,521,1
+2025 Fez buildings collapse,disasters,specific,2,1,2025-12-10,2025-12-10,0,1
+2025 Uttarakhand avalanche,disasters,specific,2,1,2025-02-28,2025-02-28,0,1
+2026 Kuhestak wedding airstrike,disasters,specific,4,2,2026-09-01,2026-09-03,2,1
+2026 Venezuela earthquakes,disasters,specific,19,9,2026-06-24,2026-08-25,62,1
+Act respecting the laicity of the State,politics,specific,2,1,2021-04-20,2021-04-20,0,0
+Angelo Mozilo,disasters,specific,1,1,2016-06-17,2016-06-17,0,0
+Antimicrobial resistance,disasters,specific,2,2,2016-06-06,2023-05-25,2544,0
+Antwerp building collapse,disasters,specific,2,1,2021-06-18,2021-06-18,0,0
+Australian Conservatives,politics,specific,2,2,2017-02-07,2017-04-26,78,0
+Behind closed doors (sport),sports,specific,8,7,2020-03-02,2021-09-21,568,0
+Biochemist,science,specific,1,1,2024-10-09,2024-10-09,0,0
+Boston Marathon bombing,disasters,specific,5,4,2015-07-13,2020-07-31,1845,0
+Bureaucracy,politics,specific,1,1,2025-03-13,2025-03-13,0,0
+Campaign manager,politics,specific,2,2,2016-12-11,2018-02-27,443,0
+Capsizing of the Wonder Sea,disasters,specific,2,1,2025-07-19,2025-07-19,0,0
+Cartel of the Suns,disasters,specific,1,1,2025-11-24,2025-11-24,0,0
+Catatumbo campaign,disasters,broad,29,10,2019-08-08,2026-05-03,2460,0
+Censorship and media control during the Venezuelan presidential crisis,disasters,specific,2,1,2026-09-17,2026-09-17,0,0
+Changsha building collapse,disasters,specific,4,2,2022-05-03,2022-05-05,2,0
+Cheerleading,sports,specific,1,1,2018-02-14,2018-02-14,0,0
+Chernobyl stalking,disasters,broad,9,9,2020-04-11,2022-03-31,719,0
+Chinese Communist Party Committee Secretary,politics,broad,9,9,2015-07-30,2022-12-09,2689,0
+Chinese Communist Party Deputy Committee Secretary,politics,specific,3,3,2015-11-11,2016-05-08,179,0
+Cinderella (sports),sports,specific,1,1,2019-03-05,2019-03-05,0,0
+Civil disorder,disasters,broad,17,17,2015-11-01,2026-10-27,4013,0
+Civil society,politics,specific,4,4,2015-11-19,2026-08-17,3924,0
+Collapse of Thailand State Audit Office building,disasters,specific,2,1,2025-03-28,2025-03-28,0,0
+Common good,politics,specific,1,1,2015-11-26,2015-11-26,0,0
+Concession (politics),politics,broad,13,13,2020-11-07,2026-11-01,2185,0
+Controversies surrounding Lee Hsien Loong,politics,broad,12,12,2018-06-10,2024-05-15,2166,0
+Cost of living,politics,broad,8,8,2021-12-23,2026-10-30,1772,0
+Councillor,politics,specific,1,1,2023-12-15,2023-12-15,0,0
+Counterinsurgency and genocide,disasters,specific,3,3,2021-02-05,2024-04-16,1166,0
+Country club,sports,specific,1,1,2023-07-22,2023-07-22,0,0
+Crisis in Venezuela,disasters,broad,139,56,2017-08-01,2026-10-25,3372,0
+Cuban post-revolution exodus,politics,specific,1,1,2026-03-16,2026-03-16,0,0
+Dates of establishment of diplomatic relations with the People's Republic of China,politics,specific,1,1,2023-03-27,2023-03-27,0,0
+De facto and de jure,politics,broad,17,16,2019-01-10,2026-10-05,2825,0
+Democratic backsliding,politics,specific,2,2,2025-03-19,2025-03-20,1,0
+Disaster area,disasters,specific,5,5,2016-03-26,2024-07-07,3025,0
+Disaster response,disasters,specific,2,2,2016-02-14,2025-04-02,3335,0
+Downtime,disasters,specific,1,1,2025-03-10,2025-03-10,0,0
+Draft steal,sports,specific,1,1,2026-09-01,2026-09-01,0,0
+Drought,disasters,broad,30,30,2016-02-22,2026-09-04,3847,0
+Earthquake,disasters,broad,156,156,2015-07-03,2026-08-27,4073,0
+Economy of Zimbabwe,disasters,specific,1,1,2016-07-09,2016-07-09,0,0
+Educational technologist,science,specific,2,2,2020-03-18,2020-03-19,1,0
+El Fasher,disasters,broad,35,34,2020-05-29,2026-07-12,2235,0
+Election,politics,specific,7,7,2015-10-28,2024-11-02,3293,0
+Engineer,science,specific,1,1,2023-08-13,2023-08-13,0,0
+Extinction event,disasters,specific,2,2,2017-09-20,2023-10-30,2231,0
+Famine,disasters,broad,27,25,2016-09-09,2026-09-08,3651,0
+Femcel,politics,specific,2,2,2020-05-19,2026-06-22,2225,0
+Final four,sports,specific,1,1,2021-03-30,2021-03-30,0,0
+Food security,disasters,broad,16,16,2017-03-10,2026-05-15,3353,0
+Football club (association football),sports,specific,2,2,2023-12-21,2023-12-22,1,0
+Football team,sports,specific,2,2,2016-02-17,2021-05-07,1906,0
+Free Nutritious Meals,politics,specific,4,4,2026-06-12,2026-09-08,88,0
+Gabriel House fire,disasters,specific,2,1,2025-07-13,2025-07-13,0,0
+Government,politics,specific,3,3,2015-12-07,2026-03-04,3740,0
+Grande America,disasters,specific,1,1,2019-03-12,2019-03-12,0,0
+Greek government-debt crisis timeline,politics,specific,16,7,2015-07-07,2015-07-24,17,0
+Heat wave,disasters,broad,75,71,2015-08-11,2026-09-22,4060,0
+Heracleion,disasters,specific,1,1,2023-09-19,2023-09-19,0,0
+Human stampedes,disasters,broad,40,39,2015-07-14,2026-04-11,3924,0
+Imelda Marcos,politics,specific,5,5,2015-11-25,2018-11-09,1080,0
+Indictment and arrest of Julian Assange,politics,specific,13,6,2019-05-23,2024-06-25,1860,0
+Labour law,politics,specific,3,3,2023-12-20,2025-12-11,722,0
+Legalization,politics,specific,1,1,2016-05-11,2016-05-11,0,0
+List of Mount Everest records,disasters,specific,2,2,2025-09-22,2026-05-17,237,0
+List of international sports federations,sports,specific,2,2,2026-03-26,2026-10-25,213,0
+List of methanol poisoning incidents,disasters,specific,1,1,2024-06-20,2024-06-20,0,0
+List of oil spills,disasters,specific,1,1,2019-05-11,2019-05-11,0,0
+List of surfing records,sports,specific,1,1,2023-11-09,2023-11-09,0,0
+March 2025 United States deportations of Venezuelans,disasters,specific,5,2,2025-03-15,2025-07-18,125,1
+Marine salvage,disasters,specific,3,3,2018-06-24,2025-05-09,2511,0
+Military dictatorship,politics,specific,1,1,2025-11-10,2025-11-10,0,0
+Minimum wage in Germany,politics,specific,2,1,2022-06-05,2022-06-05,0,0
+Ministry of Emergency Management,disasters,specific,2,2,2020-06-11,2021-10-28,504,0
+Mixed-sex sports,sports,specific,1,1,2025-04-09,2025-04-09,0,0
+Mount Everest,disasters,broad,14,14,2015-09-28,2026-05-17,3884,0
+Mudflow,disasters,broad,21,21,2015-08-28,2026-09-06,4027,0
+News leak,politics,specific,1,1,2017-08-03,2017-08-03,0,0
+Nuclear option,politics,specific,3,3,2017-04-07,2019-04-03,726,0
+Objections to evolution,science,specific,1,1,2017-06-23,2017-06-23,0,0
+Operation Gideon (2020),disasters,specific,17,7,2020-05-03,2020-08-07,96,1
+Operation Southern Spear,disasters,specific,93,35,2025-11-26,2026-10-27,335,0
+Palestinian airborne arson attacks,disasters,specific,1,1,2020-08-11,2020-08-11,0,0
+Palmyra,disasters,broad,27,27,2015-07-04,2026-01-03,3836,0
+Parental leave,politics,specific,2,2,2016-03-30,2023-01-19,2486,0
+Parliamentary procedure,politics,specific,1,1,2018-01-21,2018-01-21,0,0
+Party-line vote,politics,specific,1,1,2018-02-20,2018-02-20,0,0
+Peace conference,politics,specific,2,2,2023-02-19,2025-07-28,890,0
+Pensioner,politics,specific,2,2,2022-05-26,2025-05-03,1073,0
+Philippine Tennis Association,sports,specific,1,1,2026-08-24,2026-08-24,0,0
+Player of the match,sports,specific,3,3,2022-10-23,2026-05-20,1305,0
+Playoff format,sports,specific,5,5,2018-12-09,2026-06-13,2743,0
+Political consulting,politics,specific,1,1,2024-03-25,2024-03-25,0,0
+Political elite,politics,specific,1,1,2015-11-27,2015-11-27,0,0
+Political party,politics,specific,7,7,2018-12-07,2023-12-02,1821,0
+Political realignment,politics,specific,1,1,2021-06-17,2021-06-17,0,0
+Political satire,politics,specific,1,1,2018-01-23,2018-01-23,0,0
+Popular Unity (Greece),politics,specific,1,1,2015-08-21,2015-08-21,0,0
+Popular sovereignty,politics,specific,1,1,2018-09-25,2018-09-25,0,0
+Power sharing,politics,specific,1,1,2024-02-03,2024-02-03,0,0
+Power vacuum,politics,specific,2,2,2024-11-30,2025-01-09,40,0
+Presidency of Nicolás Maduro,disasters,specific,4,4,2020-01-16,2026-01-10,2186,0
+Professional golfer,sports,specific,5,5,2022-04-10,2024-04-14,735,0
+Professional sports,sports,specific,2,2,2015-11-15,2022-12-27,2599,0
+Propaganda,politics,broad,9,9,2018-04-06,2025-08-02,2675,0
+Prosecution of Nicolás Maduro and Cilia Flores,disasters,specific,2,1,2026-01-05,2026-01-05,0,0
+Provisional constitution,politics,specific,1,1,2025-12-09,2025-12-09,0,0
+Public comment,politics,specific,1,1,2020-02-05,2020-02-05,0,0
+Public hospital,politics,specific,1,1,2015-10-27,2015-10-27,0,0
+Public housing,politics,specific,3,3,2019-11-01,2026-10-02,2527,0
+Querétaro–Atlas riot,disasters,specific,2,1,2022-03-05,2022-03-05,0,0
+Quneitra,disasters,specific,2,2,2016-09-13,2024-12-07,3007,0
+Race queen,sports,specific,1,1,2018-01-31,2018-01-31,0,0
+Racism in sport,sports,specific,2,1,2022-06-28,2022-06-28,0,0
+Real Plaza Trujillo roof collapse,disasters,specific,4,2,2025-02-21,2025-02-22,1,0
+Reasonableness,politics,specific,1,1,2024-01-01,2024-01-01,0,0
+Recall of parliament,politics,specific,1,1,2020-08-23,2020-08-23,0,0
+Revolution,politics,specific,1,1,2021-03-14,2021-03-14,0,0
+Riot,disasters,broad,80,78,2016-11-11,2026-10-14,3624,0
+Russian emigration during the Russo-Ukrainian war (2022–present),politics,specific,7,3,2022-09-28,2024-07-12,653,1
+Sanctions during the Venezuelan crisis,disasters,broad,26,16,2019-05-21,2026-03-12,2487,0
+Scudetto,sports,specific,1,1,2022-05-22,2022-05-22,0,0
+Shortages in Venezuela,disasters,specific,3,2,2016-05-20,2020-05-01,1442,0
+Sinkhole,disasters,specific,6,6,2015-08-04,2025-09-24,3704,0
+Sinking of MV Sewol,disasters,specific,3,2,2015-12-17,2017-03-23,462,0
+Slavutych,disasters,specific,4,4,2022-03-09,2025-10-01,1302,0
+Socorro Bayanihan Services,politics,specific,2,2,2023-09-18,2023-11-07,50,0
+Sovereign state,politics,specific,4,4,2020-07-01,2025-12-26,2004,0
+Sports commentator,sports,specific,1,1,2026-08-29,2026-08-29,0,0
+Storm,disasters,broad,9,9,2015-11-17,2025-04-03,3425,0
+Super El Niño events,disasters,specific,1,1,2026-11-01,2026-11-01,0,0
+Thantlang,disasters,specific,2,2,2021-10-29,2021-10-30,1,0
+The Eagle has landed (Apollo 11),science,specific,1,1,2024-07-15,2024-07-15,0,0
+The Sixth Extinction: An Unnatural History,science,specific,2,1,2017-07-10,2017-07-10,0,0
+Tiebreaker,sports,specific,4,4,2018-02-08,2024-08-11,2376,0
+Tornado,disasters,broad,59,58,2015-10-30,2026-10-27,4015,0
+Tornado outbreak,disasters,broad,8,8,2021-12-10,2025-04-02,1209,0
+Trumpism,politics,specific,1,1,2021-01-06,2021-01-06,0,0
+UNRWA and Israel,politics,specific,7,4,2024-01-27,2024-07-19,174,0
+United States strikes on alleged drug traffickers during Operation Southern Spear,disasters,specific,85,43,2025-09-02,2026-10-27,420,0
+Unrest,disasters,specific,1,1,2025-12-30,2025-12-30,0,0
+Unsportsmanlike conduct,sports,specific,3,3,2023-07-02,2026-01-28,941,0
+Voter turnout,politics,broad,11,11,2015-11-08,2024-10-07,3256,0
+Weapon of mass destruction,disasters,specific,2,2,2016-04-08,2022-12-27,2454,0
+Welfare state,politics,specific,1,1,2022-04-12,2022-04-12,0,0
+Wildfires in Turkey,disasters,specific,8,4,2021-07-29,2021-08-14,16,0
+Workplace safety standards,science,specific,1,1,2022-11-21,2022-11-21,0,0
+Óscar Romero funeral massacre,disasters,specific,1,1,2018-10-14,2018-10-14,0,0

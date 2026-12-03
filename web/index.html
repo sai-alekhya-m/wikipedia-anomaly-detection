@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attention spikes · Wikipedia page views</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="mast">
+  <p class="kicker">CSE 881 · English Wikipedia, 2023–2025</p>
+  <h1>When a page suddenly matters</h1>
+  <p class="lede">A handwritten detector compares each day with the same weekday over the previous eight weeks. The score is on a log scale, so a quiet science page and a huge news page can share one threshold. Crimson is a spike. Teal is the baseline. Ticks are Current Events dates.</p>
+</header>
+
+<section id="overview" class="overview" aria-live="polite">
+  <p class="muted">Loading the corpus…</p>
+</section>
+
+<main class="desk">
+  <aside class="finder">
+    <label class="search-label" for="query">Article</label>
+    <input id="query" type="search" placeholder="Search 2,000 titles" autocomplete="off">
+    <div class="filters" id="category-filters" role="group" aria-label="Category"></div>
+    <div class="filters" id="role-filters" role="group" aria-label="Label role"></div>
+    <p id="list-count" class="count"></p>
+    <div id="pins" class="pins"></div>
+    <div id="results" class="results" role="listbox" aria-label="Articles"></div>
+  </aside>
+
+  <section class="stage">
+    <div class="stage-head">
+      <div>
+        <p id="eyebrow" class="eyebrow">No article selected</p>
+        <h2 id="article-title">Choose a page</h2>
+        <p id="article-meta" class="meta"></p>
+      </div>
+      <a id="wiki-link" class="wiki" hidden target="_blank" rel="noreferrer">Open on Wikipedia</a>
+    </div>
+
+    <div class="controls">
+      <div class="segment" id="years" role="group" aria-label="Year"></div>
+      <div class="segment" id="methods" role="group" aria-label="Method"></div>
+    </div>
+    <p id="method-note" class="note"></p>
+
+    <div class="chart-frame">
+      <div id="chart-empty" class="chart-empty">Pick an article on the left. The line, the baseline, and the portal dates share one axis.</div>
+      <svg id="chart" viewBox="0 0 960 420" role="img" aria-label="Daily page views" hidden></svg>
+      <div id="tooltip" class="tooltip" hidden></div>
+    </div>
+    <div class="legend" id="legend" hidden>
+      <span><i class="swatch views"></i> Daily views</span>
+      <span><i class="swatch baseline"></i> <span id="baseline-name">Baseline</span></span>
+      <span><i class="swatch spike"></i> Spike</span>
+      <span><i class="swatch event"></i> Current Events</span>
+    </div>
+    <p id="status" class="status"></p>
+
+    <div class="readout">
+      <div>
+        <h3>Spikes</h3>
+        <div id="spikes"></div>
+      </div>
+      <div>
+        <h3>Selected spike</h3>
+        <div id="detail"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
