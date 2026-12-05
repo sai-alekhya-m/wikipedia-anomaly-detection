@@ -24,6 +24,7 @@ import os
 import statistics
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from datetime import timedelta
+from pathlib import Path
 
 from detector import (
     SPIKES_PATH,
@@ -199,7 +200,7 @@ def isolation_forest_article(points):
     return scored
 
 
-def isolation_forest_spikes(series):
+def isolation_forest_spikes(series, fit_articles=None):
     try:
         import numpy as np
         from sklearn.ensemble import IsolationForest
@@ -214,9 +215,16 @@ def isolation_forest_spikes(series):
     medians = article_medians(series)
     features = np.asarray([row[3] for row in rows], dtype=float)
     model = IsolationForest(n_estimators=100, contamination=0.01, random_state=42, n_jobs=-1)
-    model.fit(features)
+    if fit_articles is None:
+        fit_features = features
+    else:
+        mask = np.fromiter((row[0] in fit_articles for row in rows), dtype=bool, count=len(rows))
+        fit_features = features[mask]
+        if len(fit_features) < 30:
+            raise ValueError("Isolation Forest needs at least 30 training feature rows.")
+    model.fit(fit_features)
+    cutoff = float(np.quantile(-model.decision_function(fit_features), 0.99))
     scores = -model.decision_function(features)
-    cutoff = float(np.quantile(scores, 0.99))
     by_article = {}
     for (article, day, views, _features), score in zip(rows, scores):
         median = medians.get(article, 0.0)
@@ -246,7 +254,7 @@ def baseline_one(item):
     return spikes, True
 
 
-def library_spikes(series):
+def library_spikes(series, fit_articles=None):
     articles = sorted(series.items())
     spikes = []
     stl_available = True
@@ -272,19 +280,35 @@ def library_spikes(series):
                 print(f"baselines {index}/{len(articles)}", flush=True)
     if not stl_available:
         print("statsmodels is not installed; STL baseline skipped")
-    spikes.extend(isolation_forest_spikes(series))
+    spikes.extend(isolation_forest_spikes(series, fit_articles))
     return spikes
 
 
 def main():
     parser = argparse.ArgumentParser(description="Run the three proposal baselines.")
     parser.add_argument("--pageviews")
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--split", type=Path, help="Article split CSV; fit Isolation Forest on non-test articles only.")
     args = parser.parse_args()
+    if args.split and not args.output:
+        parser.error("--split requires a new --output path")
+    fit_articles = None
+    if args.split:
+        import csv
+        with args.split.open(newline="", encoding="utf-8") as handle:
+            rows = list(csv.DictReader(handle))
+        fit_articles = {r["article"] for r in rows if r["split"] in ("train", "validation", "val")}
+        if not fit_articles:
+            parser.error("No training articles in split file")
     path = find_pageviews(args.pageviews)
     series = load_pageviews(path)
     print(f"read {path}")
-    spikes = library_spikes(series)
-    out = SPIKES_PATH.with_name(BASELINE_PATH_NAME)
+    if args.split:
+        missing = set(series) - {r["article"] for r in rows}
+        if missing:
+            parser.error(f"Split file lacks {len(missing)} observed articles")
+    spikes = library_spikes(series, fit_articles)
+    out = args.output or SPIKES_PATH.with_name(BASELINE_PATH_NAME)
     write_spikes(out, spikes)
     counts = {}
     for spike in spikes:

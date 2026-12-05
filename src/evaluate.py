@@ -18,7 +18,9 @@ such as one mention of Bureaucracy, stays in the full score only.
 
 from __future__ import annotations
 
+import argparse
 import csv
+import re
 import json
 from collections import defaultdict
 from datetime import datetime, timedelta
@@ -58,12 +60,14 @@ def event_dates(candidates, main_only):
     return dates
 
 
-def prepare_labels():
-    candidates = read_csv(CANDIDATES)
-    roles = read_csv(ROLES)
-    articles = read_csv(ARTICLES)
-    if not candidates or not roles:
-        raise SystemExit("Run src/labels.py before evaluation.")
+def prepare_labels(labels_path=None, articles_path=None):
+    label_file = Path(labels_path) if labels_path is not None else CANDIDATES
+    article_file = Path(articles_path) if articles_path is not None else ARTICLES
+    candidates = read_csv(label_file)
+    roles = read_csv(ROLES) if labels_path is None else []
+    articles = read_csv(article_file)
+    if not candidates or not articles or (labels_path is None and not roles):
+        raise SystemExit(f"Missing or empty label/article data: {label_file}, {article_file}")
     categories = defaultdict(set)
     for row in articles:
         categories[row["category"]].add(row["article"])
@@ -80,6 +84,12 @@ def prepare_labels():
         if row["named_year"] == "1"
         or (int(row["span_days"]) <= STRONG_SPAN_DAYS and int(row["distinct_dates"]) >= 2)
     }
+    if labels_path is not None:
+        strong_articles = {
+            article for article, days in specific.items()
+            if re.search(r"(19|20)\d{2}", article)
+            or (len(days) >= 2 and (max(days) - min(days)).days <= STRONG_SPAN_DAYS)
+        }
     strong = {article: days for article, days in specific.items() if article in strong_articles}
     return {
         "candidates": candidates,
@@ -254,8 +264,19 @@ def case_studies(spikes, labels):
 
 
 def main():
-    labels = prepare_labels()
-    spikes = read_csv(SPIKES) + read_csv(BASELINE_SPIKES)
+    parser = argparse.ArgumentParser(description="Evaluate legacy spikes or use explicit input paths.")
+    parser.add_argument("--labels", type=Path)
+    parser.add_argument("--articles", type=Path)
+    parser.add_argument("--spikes", type=Path, default=SPIKES)
+    parser.add_argument("--baseline-spikes", type=Path, default=BASELINE_SPIKES)
+    parser.add_argument("--sweep", type=Path, default=SWEEP)
+    parser.add_argument("--output", type=Path, default=RESULTS)
+    parser.add_argument("--cases", type=Path, default=CASES)
+    args = parser.parse_args()
+    if any((args.labels, args.articles, args.spikes != SPIKES, args.baseline_spikes != BASELINE_SPIKES, args.sweep != SWEEP)) and (args.output.resolve() == RESULTS.resolve() or args.cases.resolve() == CASES.resolve()):
+        parser.error("Custom inputs require both a new --output and a new --cases path. For split-aware v2 evaluation, use src/person2_v2.py.")
+    labels = prepare_labels(args.labels, args.articles)
+    spikes = read_csv(args.spikes) + read_csv(args.baseline_spikes)
     if not spikes:
         raise SystemExit("No spikes yet. Run src/detector.py after the page-view file is in place.")
 
@@ -266,8 +287,8 @@ def main():
     sweep = {}
     chosen = None
     rule = ""
-    if SWEEP.is_file():
-        stored = json.loads(SWEEP.read_text(encoding="utf-8"))
+    if args.sweep.is_file():
+        stored = json.loads(args.sweep.read_text(encoding="utf-8"))
         sweep = stored.get("thresholds", {})
         chosen = stored.get("chosen_threshold")
         rule = stored.get("rule", "")
@@ -288,11 +309,12 @@ def main():
         report["methods"][method] = pack_method(rows, labels, MAIN_WINDOW)
 
     cases = case_studies(spikes, labels)
-    RESULTS.parent.mkdir(parents=True, exist_ok=True)
-    RESULTS.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    CASES.write_text(json.dumps(cases, indent=2) + "\n", encoding="utf-8")
-    print(f"wrote {RESULTS}")
-    print(f"wrote {CASES}")
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    args.cases.parent.mkdir(parents=True, exist_ok=True)
+    args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    args.cases.write_text(json.dumps(cases, indent=2) + "\n", encoding="utf-8")
+    print(f"wrote {args.output}")
+    print(f"wrote {args.cases}")
     for method, item in report["methods"].items():
         overall = item["overall"]
         strong = item["strong_labels"]
