@@ -1,0 +1,1485 @@
+article,method,start_date,end_date,peak_date,peak_views,peak_fold,score,days,spike_type,baseline_kind
+1949 Commonwealth Prime Ministers' Conference,neural_adaptive_hybrid,2025-10-24,2025-10-28,2025-10-24,47.0,5.6597,5.24,3,sudden,cnn_forecast
+1985 Commonwealth Heads of Government Meeting,neural_adaptive_hybrid,2023-03-07,2023-03-07,2023-03-07,14.0,2.1419,3.6669,1,sudden,cnn_forecast
+1985 Commonwealth Heads of Government Meeting,neural_adaptive_hybrid,2023-06-29,2023-06-29,2023-06-29,112.0,18.09,6.6893,1,sudden,cnn_forecast
+1988 Dasharath Stadium disaster,neural_adaptive_hybrid,2023-03-13,2023-03-14,2023-03-13,242.0,21.3373,6.6362,2,sudden,cnn_forecast
+1988 Dasharath Stadium disaster,neural_adaptive_hybrid,2023-10-12,2023-10-12,2023-10-12,41.0,4.2372,3.9217,1,sudden,cnn_forecast
+1988 Dasharath Stadium disaster,neural_adaptive_hybrid,2024-03-12,2024-03-13,2024-03-13,157.0,15.4799,5.6108,2,sudden,cnn_forecast
+1988 Dasharath Stadium disaster,neural_adaptive_hybrid,2024-07-03,2024-07-03,2024-07-03,46.0,4.3376,3.621,1,sudden,cnn_forecast
+1988 Dasharath Stadium disaster,neural_adaptive_hybrid,2024-10-27,2024-10-30,2024-10-30,155.0,18.6434,9.2421,4,slow,cnn_forecast
+1988 Dasharath Stadium disaster,neural_adaptive_hybrid,2025-05-18,2025-05-18,2025-05-18,43.0,5.7604,4.8836,1,sudden,cnn_forecast
+1988 Dasharath Stadium disaster,neural_adaptive_hybrid,2025-06-04,2025-06-06,2025-06-05,43.0,4.8716,5.6648,3,sudden,cnn_forecast
+1988 Dasharath Stadium disaster,neural_adaptive_hybrid,2025-09-06,2025-09-06,2025-09-06,53.0,8.0437,4.1206,1,sudden,cnn_forecast
+1993 Commonwealth Heads of Government Meeting,neural_adaptive_hybrid,2023-03-01,2023-03-01,2023-03-01,5.0,5.0,5.6227,1,sudden,adaptive_short_history
+1993 Commonwealth Heads of Government Meeting,neural_adaptive_hybrid,2023-03-06,2023-03-07,2023-03-07,4.0,4.0,4.9483,2,sudden,adaptive_short_history
+1993 Commonwealth Heads of Government Meeting,neural_adaptive_hybrid,2023-03-14,2023-03-14,2023-03-14,5.0,4.0141,5.5288,1,sudden,adaptive_short_history
+1993 Commonwealth Heads of Government Meeting,neural_adaptive_hybrid,2023-07-06,2023-07-06,2023-07-06,10.0,5.0,5.4821,1,sudden,adaptive_short_history
+1993 Commonwealth Heads of Government Meeting,neural_adaptive_hybrid,2024-09-21,2024-09-21,2024-09-21,3.0,3.0,4.7237,1,sudden,adaptive_short_history
+1993 Commonwealth Heads of Government Meeting,neural_adaptive_hybrid,2024-10-24,2024-10-24,2024-10-24,17.0,13.1031,3.7018,1,sudden,adaptive_short_history
+2008 G20 Washington summit,neural_adaptive_hybrid,2023-04-12,2023-04-12,2023-04-12,76.0,1.6355,4.2181,1,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2023-05-20,2023-05-20,2023-05-20,114.0,2.7902,4.0681,1,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2023-08-28,2023-08-28,2023-08-28,126.0,3.355,3.7255,1,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2023-09-08,2023-09-10,2023-09-10,1367.0,26.1827,4.3737,3,slow,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2023-11-13,2023-11-15,2023-11-14,207.0,5.0169,6.8527,3,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2024-06-13,2024-06-15,2024-06-13,61.0,2.6911,4.0787,3,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2024-11-14,2024-11-14,2024-11-14,205.0,8.2872,4.6065,1,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2024-11-18,2024-11-19,2024-11-19,306.0,10.2149,4.8867,2,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2025-06-16,2025-06-17,2025-06-17,88.0,3.375,4.5124,2,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2025-06-26,2025-06-26,2025-06-26,115.0,4.1689,5.1572,1,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2025-11-08,2025-11-08,2025-11-08,69.0,2.7418,4.5984,1,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2025-11-14,2025-11-14,2025-11-14,153.0,5.521,6.0102,1,sudden,cnn_forecast
+2008 G20 Washington summit,neural_adaptive_hybrid,2025-11-21,2025-11-24,2025-11-23,223.0,7.0856,5.7458,4,slow,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2024-04-01,2024-04-01,2024-04-01,180.0,4.2224,4.0351,1,sudden,adaptive_short_history
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2024-08-20,2024-08-20,2024-08-20,95.0,2.5964,3.7402,1,sudden,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2024-09-15,2024-09-15,2024-09-15,304.0,7.538,6.2573,1,sudden,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2025-01-04,2025-01-04,2025-01-04,277.0,6.3599,8.5768,1,sudden,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2025-02-07,2025-02-07,2025-02-07,101.0,2.1196,3.5116,1,sudden,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2025-04-12,2025-04-12,2025-04-12,124.0,2.9773,3.8805,1,sudden,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2025-06-13,2025-06-14,2025-06-13,536.0,12.4716,9.3369,2,sudden,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2025-08-04,2025-08-04,2025-08-04,266.0,5.8949,5.2098,1,sudden,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2025-10-03,2025-10-03,2025-10-03,195.0,4.2247,4.0875,1,sudden,cnn_forecast
+2008 Georgia Imperial Sugar refinery explosion,neural_adaptive_hybrid,2025-10-18,2025-10-18,2025-10-18,1804.0,34.1962,8.8873,1,sudden,cnn_forecast
+2014 Lake Albert boat disaster,neural_adaptive_hybrid,2025-08-10,2025-08-10,2025-08-10,5.0,1.6357,4.5473,1,sudden,cnn_forecast
+2017 Venezuelan National Assembly attack,neural_adaptive_hybrid,2024-01-06,2024-01-06,2024-01-06,38.0,5.7339,5.2917,1,sudden,cnn_forecast
+2017 Venezuelan National Assembly attack,neural_adaptive_hybrid,2024-07-29,2024-07-30,2024-07-29,88.0,14.9051,5.649,2,sudden,cnn_forecast
+2018 Panama–Venezuela diplomatic crisis,neural_adaptive_hybrid,2024-07-29,2024-07-30,2024-07-30,47.0,47.0,4.9194,2,sudden,cnn_forecast
+2022 ACC tournament,neural_adaptive_hybrid,2023-01-09,2023-01-09,2023-01-09,3.0,3.0,5.3985,1,sudden,adaptive_short_history
+2022 ACC tournament,neural_adaptive_hybrid,2023-03-08,2023-03-08,2023-03-08,32.0,23.1951,3.697,1,sudden,adaptive_short_history
+2022 Lyon Open,neural_adaptive_hybrid,2023-01-31,2023-01-31,2023-01-31,4.0,4.0,4.4317,1,sudden,adaptive_short_history
+2022 Lyon Open,neural_adaptive_hybrid,2023-03-05,2023-03-05,2023-03-05,8.0,8.0,9.2707,1,sudden,adaptive_short_history
+2023 Bedford explosion,neural_adaptive_hybrid,2023-06-13,2023-06-13,2023-06-13,22.0,3.2237,4.4021,1,sudden,cnn_forecast
+2023 Bedford explosion,neural_adaptive_hybrid,2025-10-11,2025-10-11,2025-10-11,19.0,6.2905,4.011,1,sudden,cnn_forecast
+ABC@Home,neural_adaptive_hybrid,2023-07-19,2023-07-19,2023-07-19,117.0,47.3416,7.1154,1,sudden,adaptive_short_history
+ABC@Home,neural_adaptive_hybrid,2023-08-03,2023-08-03,2023-08-03,243.0,90.523,8.7772,1,sudden,adaptive_short_history
+Al-Sarkha (Bakhah),neural_adaptive_hybrid,2024-02-27,2024-02-29,2024-02-28,113.0,7.4619,6.0644,3,sudden,cnn_forecast
+Al-Sarkha (Bakhah),neural_adaptive_hybrid,2024-11-30,2024-12-01,2024-11-30,64.0,3.8815,4.3756,2,sudden,cnn_forecast
+Al-Sarkha (Bakhah),neural_adaptive_hybrid,2024-12-07,2024-12-10,2024-12-08,272.0,13.7951,6.3659,4,sudden,cnn_forecast
+Al-Sarkha (Bakhah),neural_adaptive_hybrid,2025-04-14,2025-04-14,2025-04-14,59.0,3.5418,3.7686,1,sudden,cnn_forecast
+Al-Sarkha (Bakhah),neural_adaptive_hybrid,2025-12-31,2025-12-31,2025-12-31,47.0,3.1771,3.8702,1,sudden,cnn_forecast
+An Urchin in the Storm,neural_adaptive_hybrid,2023-09-28,2023-09-28,2023-09-28,3.0,2.1883,4.7174,1,sudden,cnn_forecast
+An Urchin in the Storm,neural_adaptive_hybrid,2023-10-01,2023-10-01,2023-10-01,3.0,2.0695,4.4912,1,sudden,cnn_forecast
+An Urchin in the Storm,neural_adaptive_hybrid,2024-03-28,2024-03-28,2024-03-28,8.0,6.593,5.7054,1,sudden,adaptive_short_history
+An Urchin in the Storm,neural_adaptive_hybrid,2024-04-08,2024-04-08,2024-04-08,3.0,3.0,3.5475,1,sudden,adaptive_short_history
+An Urchin in the Storm,neural_adaptive_hybrid,2024-04-12,2024-04-12,2024-04-12,3.0,3.0,3.6861,1,sudden,adaptive_short_history
+An Urchin in the Storm,neural_adaptive_hybrid,2024-07-03,2024-07-03,2024-07-03,5.0,5.0,4.9531,1,sudden,adaptive_short_history
+An Urchin in the Storm,neural_adaptive_hybrid,2024-09-09,2024-09-09,2024-09-09,3.0,2.7424,4.7943,1,sudden,cnn_forecast
+An Urchin in the Storm,neural_adaptive_hybrid,2025-01-24,2025-01-24,2025-01-24,2.0,1.7435,7.3849,1,sudden,cnn_forecast
+An Urchin in the Storm,neural_adaptive_hybrid,2025-07-14,2025-07-16,2025-07-15,4.0,4.0,7.375,3,sudden,adaptive_short_history
+Antibiotic use in livestock,neural_adaptive_hybrid,2024-03-14,2024-03-14,2024-03-14,129.0,2.0534,3.5873,1,sudden,cnn_forecast
+Asia's Titanic,neural_adaptive_hybrid,2024-09-26,2024-09-26,2024-09-26,21.0,3.8818,4.5006,1,sudden,adaptive_short_history
+Asia's Titanic,neural_adaptive_hybrid,2025-12-20,2025-12-20,2025-12-20,220.0,20.1869,9.3896,1,sudden,cnn_forecast
+Austrian Alpine Club,neural_adaptive_hybrid,2023-04-12,2023-04-12,2023-04-12,30.0,4.4644,4.1768,1,sudden,cnn_forecast
+Austrian Alpine Club,neural_adaptive_hybrid,2023-06-09,2023-06-10,2023-06-10,27.0,4.212,4.0113,2,sudden,cnn_forecast
+Away colours,neural_adaptive_hybrid,2023-08-12,2023-08-12,2023-08-12,766.0,1.7115,3.7941,1,sudden,cnn_forecast
+Bad call,neural_adaptive_hybrid,2023-09-30,2023-09-30,2023-09-30,19.0,3.7142,3.6247,1,sudden,cnn_forecast
+Bad call,neural_adaptive_hybrid,2024-03-30,2024-03-30,2024-03-30,71.0,12.9702,5.4491,1,sudden,cnn_forecast
+Bakee Mtaani,neural_adaptive_hybrid,2024-02-24,2024-02-24,2024-02-24,23.0,23.0,12.3761,1,sudden,adaptive_short_history
+Bakee Mtaani,neural_adaptive_hybrid,2025-01-20,2025-01-20,2025-01-20,2.0,2.0,5.2398,1,sudden,adaptive_short_history
+Bakee Mtaani,neural_adaptive_hybrid,2025-04-24,2025-04-24,2025-04-24,3.0,3.0,4.9338,1,sudden,adaptive_short_history
+Bakee Mtaani,neural_adaptive_hybrid,2025-06-11,2025-06-11,2025-06-11,2.0,2.0,4.0613,1,sudden,adaptive_short_history
+Bakee Mtaani,neural_adaptive_hybrid,2025-07-03,2025-07-03,2025-07-03,2.0,2.0,4.2401,1,sudden,adaptive_short_history
+Bakee Mtaani,neural_adaptive_hybrid,2025-08-10,2025-08-10,2025-08-10,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+Bakee Mtaani,neural_adaptive_hybrid,2025-09-02,2025-09-02,2025-09-02,4.0,3.2965,3.6461,1,sudden,adaptive_short_history
+Bakee Mtaani,neural_adaptive_hybrid,2025-12-09,2025-12-09,2025-12-09,2.0,2.0,4.9153,1,sudden,adaptive_short_history
+Bakee Mtaani,neural_adaptive_hybrid,2025-12-22,2025-12-23,2025-12-22,4.0,4.0,6.2675,2,sudden,adaptive_short_history
+Baseball Ontario,neural_adaptive_hybrid,2023-01-12,2023-01-12,2023-01-12,4.0,4.0,3.5682,1,sudden,adaptive_short_history
+Baseball Ontario,neural_adaptive_hybrid,2023-01-18,2023-01-18,2023-01-18,5.0,5.0,5.1418,1,sudden,adaptive_short_history
+Baseball Ontario,neural_adaptive_hybrid,2023-04-07,2023-04-07,2023-04-07,7.0,3.2193,4.6928,1,sudden,cnn_forecast
+Baseball Ontario,neural_adaptive_hybrid,2024-01-09,2024-01-09,2024-01-09,6.0,4.9448,4.8581,1,sudden,adaptive_short_history
+Baseball Ontario,neural_adaptive_hybrid,2024-05-07,2024-05-07,2024-05-07,244.0,135.9105,9.1861,1,sudden,cnn_forecast
+Baseball Ontario,neural_adaptive_hybrid,2024-10-22,2024-10-22,2024-10-22,5.0,3.4519,3.6301,1,sudden,cnn_forecast
+Baseball Ontario,neural_adaptive_hybrid,2025-01-21,2025-01-21,2025-01-21,9.0,9.0,4.0584,1,sudden,adaptive_short_history
+Baseball Ontario,neural_adaptive_hybrid,2025-12-21,2025-12-21,2025-12-21,4.0,1.7018,6.4342,1,sudden,cnn_forecast
+Bear-leader,neural_adaptive_hybrid,2023-02-23,2023-02-23,2023-02-23,203.0,29.1077,6.3976,1,sudden,adaptive_short_history
+Bear-leader,neural_adaptive_hybrid,2023-06-28,2023-06-30,2023-06-28,2189.0,295.5249,15.6686,3,sudden,cnn_forecast
+Bear-leader,neural_adaptive_hybrid,2024-05-18,2024-05-18,2024-05-18,62.0,7.4387,3.7213,1,sudden,cnn_forecast
+Bear-leader,neural_adaptive_hybrid,2024-09-08,2024-09-08,2024-09-08,23.0,2.8956,4.2842,1,sudden,cnn_forecast
+Bear-leader,neural_adaptive_hybrid,2024-11-23,2024-11-23,2024-11-23,31.0,4.4775,4.2819,1,sudden,cnn_forecast
+Bear-leader,neural_adaptive_hybrid,2025-03-18,2025-03-18,2025-03-18,26.0,3.1034,4.0372,1,sudden,cnn_forecast
+Bear-leader,neural_adaptive_hybrid,2025-09-25,2025-09-26,2025-09-26,33.0,4.9124,4.406,2,sudden,cnn_forecast
+Bicycle mechanic,neural_adaptive_hybrid,2023-11-18,2023-11-18,2023-11-18,63.0,3.5094,3.9361,1,sudden,cnn_forecast
+Bicycle mechanic,neural_adaptive_hybrid,2024-05-01,2024-05-01,2024-05-01,84.0,4.0013,4.1999,1,sudden,cnn_forecast
+Bicycle mechanic,neural_adaptive_hybrid,2025-08-27,2025-08-27,2025-08-27,53.0,6.3687,5.0759,1,sudden,cnn_forecast
+Boston University Terriers ice hockey,neural_adaptive_hybrid,2025-02-03,2025-02-03,2025-02-03,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+Bourgeois pseudoscience,neural_adaptive_hybrid,2023-02-17,2023-02-18,2023-02-17,974.0,52.6669,11.7285,2,sudden,adaptive_short_history
+Bourgeois pseudoscience,neural_adaptive_hybrid,2023-12-08,2023-12-09,2023-12-09,53.0,3.2149,5.5179,2,sudden,cnn_forecast
+Bourgeois pseudoscience,neural_adaptive_hybrid,2024-09-10,2024-09-10,2024-09-10,94.0,5.9781,6.1915,1,sudden,cnn_forecast
+Bourgeois pseudoscience,neural_adaptive_hybrid,2024-11-18,2024-11-18,2024-11-18,80.0,4.2613,4.0126,1,sudden,cnn_forecast
+Bureaucratic inertia,neural_adaptive_hybrid,2023-03-07,2023-03-07,2023-03-07,12.0,2.8572,3.7775,1,sudden,cnn_forecast
+Bureaucratic inertia,neural_adaptive_hybrid,2023-03-13,2023-03-13,2023-03-13,37.0,8.3864,5.6908,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2023-01-25,2023-01-25,2023-01-25,200.0,3.958,4.1158,1,sudden,adaptive_short_history
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2023-08-05,2023-08-06,2023-08-06,525.0,10.5611,9.8589,2,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2023-08-10,2023-08-10,2023-08-10,173.0,3.149,4.3505,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2023-10-23,2023-10-23,2023-10-23,160.0,3.5969,3.8706,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2023-10-26,2023-10-26,2023-10-26,171.0,3.6806,3.7792,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2023-12-13,2023-12-13,2023-12-13,372.0,6.4638,4.8022,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2024-01-27,2024-01-27,2024-01-27,162.0,2.4785,5.251,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2024-02-18,2024-02-18,2024-02-18,115.0,1.9173,4.0966,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2024-04-29,2024-04-29,2024-04-29,236.0,4.2235,7.32,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2024-05-03,2024-05-05,2024-05-04,172.0,3.0482,4.5315,3,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2024-07-04,2024-07-09,2024-07-04,305.0,4.8868,6.6517,6,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2025-01-01,2025-01-03,2025-01-02,346.0,5.2196,8.1321,3,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2025-05-27,2025-05-27,2025-05-27,149.0,2.9144,4.7759,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2025-06-26,2025-06-26,2025-06-26,143.0,2.5412,4.1065,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2025-09-09,2025-09-09,2025-09-09,126.0,2.4153,4.128,1,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2025-09-29,2025-09-30,2025-09-29,208.0,3.7965,5.3667,2,sudden,cnn_forecast
+"Byrnesville, Pennsylvania",neural_adaptive_hybrid,2025-12-02,2025-12-03,2025-12-02,150.0,2.8391,4.7059,2,sudden,cnn_forecast
+Cabotage,neural_adaptive_hybrid,2023-06-16,2023-06-17,2023-06-16,1645.0,12.6627,12.625,2,sudden,cnn_forecast
+Cabotage,neural_adaptive_hybrid,2023-09-14,2023-09-15,2023-09-14,616.0,4.6003,7.8915,2,sudden,cnn_forecast
+Cabotage,neural_adaptive_hybrid,2024-07-01,2024-07-01,2024-07-01,225.0,1.6957,3.6087,1,sudden,cnn_forecast
+Cabotage,neural_adaptive_hybrid,2024-07-24,2024-07-24,2024-07-24,1124.0,8.7633,11.7398,1,sudden,cnn_forecast
+Cabotage,neural_adaptive_hybrid,2025-07-09,2025-07-09,2025-07-09,150.0,1.6378,3.9445,1,sudden,cnn_forecast
+Cabotage,neural_adaptive_hybrid,2025-08-17,2025-08-18,2025-08-17,253.0,2.8953,4.5134,2,sudden,cnn_forecast
+Cabotage,neural_adaptive_hybrid,2025-10-29,2025-10-30,2025-10-30,176.0,1.8026,4.0657,2,sudden,cnn_forecast
+Cabotage,neural_adaptive_hybrid,2025-11-27,2025-11-28,2025-11-27,348.0,3.54,8.3454,2,sudden,cnn_forecast
+Canarian Football Federation,neural_adaptive_hybrid,2023-03-19,2023-03-19,2023-03-19,4.0,2.3174,11.3011,1,sudden,cnn_forecast
+Canarian Football Federation,neural_adaptive_hybrid,2023-03-26,2023-03-26,2023-03-26,4.0,2.7296,4.0231,1,sudden,cnn_forecast
+Canarian Football Federation,neural_adaptive_hybrid,2023-12-07,2023-12-07,2023-12-07,3.0,3.0,3.6557,1,sudden,adaptive_short_history
+Canarian Football Federation,neural_adaptive_hybrid,2024-02-27,2024-02-27,2024-02-27,8.0,4.6762,5.3689,1,sudden,adaptive_short_history
+Censorship and media control during the Venezuelan presidential crisis,neural_adaptive_hybrid,2023-09-08,2023-09-08,2023-09-08,16.0,8.1313,3.6553,1,sudden,cnn_forecast
+Censorship and media control during the Venezuelan presidential crisis,neural_adaptive_hybrid,2024-07-29,2024-07-30,2024-07-30,30.0,10.0,4.2864,2,sudden,adaptive_short_history
+Chernobyl Recovery and Development Programme,neural_adaptive_hybrid,2023-03-11,2023-03-11,2023-03-11,16.0,3.3428,4.7915,1,sudden,cnn_forecast
+Chernobyl Recovery and Development Programme,neural_adaptive_hybrid,2025-06-06,2025-06-06,2025-06-06,27.0,6.1751,4.2041,1,sudden,cnn_forecast
+Chernobyl necklace,neural_adaptive_hybrid,2023-01-24,2023-01-24,2023-01-24,35.0,2.5241,3.7578,1,sudden,adaptive_short_history
+Chernobyl necklace,neural_adaptive_hybrid,2024-01-02,2024-01-05,2024-01-03,978.0,63.4808,14.6714,4,sudden,cnn_forecast
+Chernobyl necklace,neural_adaptive_hybrid,2024-12-08,2024-12-08,2024-12-08,48.0,2.5924,4.0743,1,sudden,cnn_forecast
+Chernobyl necklace,neural_adaptive_hybrid,2025-06-22,2025-06-22,2025-06-22,48.0,2.8556,4.2995,1,sudden,cnn_forecast
+Chernobyl necklace,neural_adaptive_hybrid,2025-12-24,2025-12-25,2025-12-25,198.0,10.565,7.559,2,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2023-04-10,2023-04-10,2023-04-10,403.0,2.1762,5.6952,1,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2023-04-27,2023-04-27,2023-04-27,290.0,1.7016,4.6716,1,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2023-05-04,2023-05-05,2023-05-04,337.0,1.9624,4.4366,2,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2024-03-07,2024-03-07,2024-03-07,249.0,1.6889,3.7455,1,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2024-05-12,2024-05-12,2024-05-12,206.0,1.64,4.114,1,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2024-06-01,2024-06-04,2024-06-02,397.0,3.1593,8.4313,4,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2024-08-12,2024-08-14,2024-08-13,410.0,3.5,7.5203,3,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2024-08-18,2024-08-18,2024-08-18,225.0,1.8799,3.8316,1,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2024-09-11,2024-09-12,2024-09-11,754.0,5.4174,6.2001,2,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2024-09-17,2024-09-19,2024-09-18,729.0,4.5637,4.4385,3,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2024-11-20,2024-11-25,2024-11-21,764.0,2.995,4.3157,6,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2025-02-19,2025-02-19,2025-02-19,443.0,1.8056,5.225,1,sudden,cnn_forecast
+Chernobylite (video game),neural_adaptive_hybrid,2025-08-04,2025-08-04,2025-08-04,204.0,1.7732,3.9348,1,sudden,cnn_forecast
+Chip timing,neural_adaptive_hybrid,2024-02-27,2024-02-27,2024-02-27,61.0,4.3494,4.3119,1,sudden,cnn_forecast
+Christmas controversies,neural_adaptive_hybrid,2023-01-10,2023-01-10,2023-01-10,411.0,3.1123,4.3353,1,sudden,adaptive_short_history
+Christmas controversies,neural_adaptive_hybrid,2023-05-05,2023-05-05,2023-05-05,234.0,5.4508,7.3363,1,sudden,cnn_forecast
+Christmas controversies,neural_adaptive_hybrid,2023-10-31,2023-11-03,2023-11-02,192.0,2.568,5.0972,4,slow,cnn_forecast
+Christmas controversies,neural_adaptive_hybrid,2023-11-14,2023-11-14,2023-11-14,277.0,2.9869,4.0616,1,sudden,cnn_forecast
+Christmas controversies,neural_adaptive_hybrid,2023-12-24,2023-12-25,2023-12-25,2935.0,7.2565,5.1562,2,sudden,cnn_forecast
+Christmas controversies,neural_adaptive_hybrid,2024-12-25,2024-12-25,2024-12-25,2199.0,8.6688,4.6183,1,sudden,cnn_forecast
+Christmas controversies,neural_adaptive_hybrid,2025-09-04,2025-09-07,2025-09-06,256.0,6.4043,7.8519,4,slow,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2023-08-27,2023-08-27,2023-08-27,332.0,3.3705,7.8566,1,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2023-09-28,2023-09-28,2023-09-28,326.0,2.7957,5.2139,1,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2023-10-03,2023-10-03,2023-10-03,247.0,2.007,3.5093,1,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2023-11-28,2023-11-28,2023-11-28,374.0,2.5289,3.9842,1,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2024-04-16,2024-04-17,2024-04-17,406.0,2.8997,4.5341,2,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2024-09-25,2024-09-25,2024-09-25,229.0,1.9801,4.7073,1,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2025-08-01,2025-08-01,2025-08-01,116.0,1.6014,4.2774,1,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2025-08-05,2025-08-05,2025-08-05,120.0,1.6063,4.2495,1,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2025-08-10,2025-08-10,2025-08-10,150.0,2.0152,3.6081,1,sudden,cnn_forecast
+Clientelism,neural_adaptive_hybrid,2025-11-07,2025-11-07,2025-11-07,209.0,2.0781,3.576,1,sudden,cnn_forecast
+Common good,neural_adaptive_hybrid,2023-08-12,2023-08-12,2023-08-12,244.0,1.6487,4.0222,1,sudden,cnn_forecast
+Common good,neural_adaptive_hybrid,2023-09-07,2023-09-07,2023-09-07,404.0,2.3145,5.0533,1,sudden,cnn_forecast
+Common good,neural_adaptive_hybrid,2024-10-20,2024-10-20,2024-10-20,633.0,3.1917,6.3343,1,sudden,cnn_forecast
+Common good,neural_adaptive_hybrid,2024-12-26,2024-12-26,2024-12-26,390.0,2.1412,4.9927,1,sudden,cnn_forecast
+Common good,neural_adaptive_hybrid,2025-08-28,2025-08-28,2025-08-28,237.0,2.0998,4.1613,1,sudden,cnn_forecast
+Common good,neural_adaptive_hybrid,2025-12-01,2025-12-01,2025-12-01,254.0,1.7701,3.6014,1,sudden,cnn_forecast
+Communist Party of Malaya/Revolutionary Faction,neural_adaptive_hybrid,2023-07-28,2023-07-28,2023-07-28,37.0,8.562,4.5347,1,sudden,cnn_forecast
+Communist Party of Malaya/Revolutionary Faction,neural_adaptive_hybrid,2023-11-11,2023-11-11,2023-11-11,42.0,9.6968,3.7981,1,sudden,cnn_forecast
+Communist Party of Malaya/Revolutionary Faction,neural_adaptive_hybrid,2025-12-02,2025-12-02,2025-12-02,74.0,12.1154,6.2825,1,sudden,cnn_forecast
+Comparison of mobile phone standards,neural_adaptive_hybrid,2023-11-26,2023-11-26,2023-11-26,163.0,2.0453,4.1826,1,sudden,cnn_forecast
+Comparison of mobile phone standards,neural_adaptive_hybrid,2024-04-30,2024-04-30,2024-04-30,182.0,2.6218,4.7925,1,sudden,cnn_forecast
+Comparison of mobile phone standards,neural_adaptive_hybrid,2024-10-23,2024-10-23,2024-10-23,133.0,1.8319,3.8616,1,sudden,cnn_forecast
+Comparison of mobile phone standards,neural_adaptive_hybrid,2025-08-22,2025-08-22,2025-08-22,113.0,1.9723,3.5015,1,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2023-07-11,2023-07-11,2023-07-11,109.0,1.7429,3.7621,1,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2023-09-20,2023-09-20,2023-09-20,149.0,2.3396,5.819,1,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2023-12-10,2023-12-10,2023-12-10,120.0,1.9483,4.723,1,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2024-01-09,2024-01-09,2024-01-09,154.0,2.377,4.7426,1,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2024-04-04,2024-04-04,2024-04-04,263.0,4.2633,6.8463,1,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2024-08-27,2024-08-27,2024-08-27,163.0,3.1136,4.1682,1,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2024-12-29,2024-12-29,2024-12-29,90.0,1.7694,3.5925,1,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2025-01-15,2025-01-16,2025-01-15,147.0,2.8507,7.0545,2,sudden,cnn_forecast
+Consilience,neural_adaptive_hybrid,2025-08-18,2025-08-21,2025-08-19,245.0,5.662,10.0862,4,sudden,cnn_forecast
+Coupon-eligible converter box,neural_adaptive_hybrid,2024-03-28,2024-03-28,2024-03-28,111.0,7.2871,6.3574,1,sudden,cnn_forecast
+Coupon-eligible converter box,neural_adaptive_hybrid,2024-08-30,2024-08-30,2024-08-30,38.0,2.8416,3.7096,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-01-15,2023-01-20,2023-01-16,359.0,5.5459,7.3134,5,sudden,adaptive_short_history
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-03-16,2023-03-16,2023-03-16,153.0,1.8164,5.4593,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-03-24,2023-03-24,2023-03-24,133.0,1.8078,5.1508,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-04-29,2023-04-29,2023-04-29,193.0,2.6814,6.9042,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-05-07,2023-05-07,2023-05-07,293.0,3.8788,7.9539,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-05-11,2023-05-12,2023-05-11,401.0,5.0047,8.9439,2,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-07-08,2023-07-09,2023-07-08,265.0,3.6597,9.1878,2,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-08-09,2023-08-10,2023-08-09,798.0,9.6342,10.2578,2,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-10-12,2023-10-14,2023-10-13,236.0,3.2659,7.398,3,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-10-21,2023-10-21,2023-10-21,159.0,2.1434,4.1199,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2023-12-29,2024-01-03,2023-12-31,869.0,11.7268,8.6835,6,slow,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2024-02-18,2024-02-18,2024-02-18,348.0,4.2171,4.4968,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2024-03-04,2024-03-04,2024-03-04,220.0,2.7592,3.5965,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2024-04-15,2024-04-15,2024-04-15,344.0,3.6289,5.9011,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2024-04-23,2024-04-24,2024-04-23,225.0,2.4919,3.924,2,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2024-07-03,2024-07-05,2024-07-03,499.0,5.8497,6.771,3,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2024-11-16,2024-11-17,2024-11-16,159.0,2.9862,5.7082,2,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2024-12-22,2024-12-22,2024-12-22,257.0,4.1075,5.1311,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2025-01-13,2025-01-14,2025-01-13,720.0,9.4535,8.5931,2,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2025-05-31,2025-05-31,2025-05-31,291.0,5.0613,8.8047,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2025-08-04,2025-08-04,2025-08-04,133.0,2.6292,4.4944,1,sudden,cnn_forecast
+Criticism of the theory of relativity,neural_adaptive_hybrid,2025-08-23,2025-08-23,2025-08-23,108.0,2.1189,3.9769,1,sudden,cnn_forecast
+Cultural diversity,neural_adaptive_hybrid,2024-03-29,2024-03-29,2024-03-29,1011.0,2.809,5.0771,1,sudden,cnn_forecast
+Cultural diversity,neural_adaptive_hybrid,2024-08-05,2024-08-07,2024-08-06,413.0,1.5751,4.0497,3,sudden,cnn_forecast
+Cultural diversity,neural_adaptive_hybrid,2024-08-30,2024-08-30,2024-08-30,1177.0,4.4103,6.117,1,sudden,cnn_forecast
+Cultural diversity,neural_adaptive_hybrid,2025-05-21,2025-05-21,2025-05-21,260.0,1.9271,3.6505,1,sudden,cnn_forecast
+Cultural diversity,neural_adaptive_hybrid,2025-08-21,2025-08-21,2025-08-21,157.0,1.6811,3.5336,1,sudden,cnn_forecast
+Dematerialization (products),neural_adaptive_hybrid,2023-01-10,2023-01-10,2023-01-10,32.0,16.0,3.5169,1,sudden,adaptive_short_history
+Democide,neural_adaptive_hybrid,2023-01-28,2023-01-28,2023-01-28,1370.0,4.6903,8.4447,1,sudden,adaptive_short_history
+Democide,neural_adaptive_hybrid,2023-04-10,2023-04-10,2023-04-10,738.0,2.0614,3.9577,1,sudden,cnn_forecast
+Democide,neural_adaptive_hybrid,2023-09-10,2023-09-10,2023-09-10,689.0,1.9379,3.5718,1,sudden,cnn_forecast
+Democide,neural_adaptive_hybrid,2023-11-30,2023-11-30,2023-11-30,4240.0,5.0372,6.3577,1,sudden,cnn_forecast
+Democide,neural_adaptive_hybrid,2024-05-03,2024-05-03,2024-05-03,1786.0,4.8125,10.9111,1,sudden,cnn_forecast
+Democide,neural_adaptive_hybrid,2024-10-31,2024-10-31,2024-10-31,748.0,2.681,6.8914,1,sudden,cnn_forecast
+Democide,neural_adaptive_hybrid,2025-01-22,2025-01-22,2025-01-22,657.0,2.4933,6.7481,1,sudden,cnn_forecast
+Democide,neural_adaptive_hybrid,2025-09-06,2025-09-06,2025-09-06,402.0,1.8254,3.887,1,sudden,cnn_forecast
+Democide,neural_adaptive_hybrid,2025-09-11,2025-09-11,2025-09-11,473.0,2.0123,4.4445,1,sudden,cnn_forecast
+Democide,neural_adaptive_hybrid,2025-11-14,2025-11-14,2025-11-14,371.0,1.6396,4.2359,1,sudden,cnn_forecast
+Denialism,neural_adaptive_hybrid,2024-01-16,2024-01-16,2024-01-16,326.0,1.7894,4.2896,1,sudden,cnn_forecast
+Denialism,neural_adaptive_hybrid,2024-04-10,2024-04-10,2024-04-10,326.0,1.7111,3.749,1,sudden,cnn_forecast
+Denialism,neural_adaptive_hybrid,2024-11-07,2024-11-07,2024-11-07,225.0,1.5793,3.6891,1,sudden,cnn_forecast
+Denialism,neural_adaptive_hybrid,2025-03-30,2025-03-30,2025-03-30,456.0,2.8951,6.499,1,sudden,cnn_forecast
+Denialism,neural_adaptive_hybrid,2025-06-24,2025-06-24,2025-06-24,273.0,2.3038,5.8616,1,sudden,cnn_forecast
+Denialism,neural_adaptive_hybrid,2025-09-06,2025-09-06,2025-09-06,212.0,1.8509,4.1194,1,sudden,cnn_forecast
+Dinavar,neural_adaptive_hybrid,2023-01-13,2023-01-13,2023-01-13,12.0,3.0,4.3785,1,sudden,adaptive_short_history
+Dinavar,neural_adaptive_hybrid,2023-08-24,2023-08-24,2023-08-24,109.0,20.3749,5.623,1,sudden,cnn_forecast
+Dinavar,neural_adaptive_hybrid,2024-10-12,2024-10-12,2024-10-12,22.0,3.3148,3.6147,1,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2024-05-28,2024-05-28,2024-05-28,950.0,7.6917,4.6437,1,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2024-08-27,2024-08-27,2024-08-27,150.0,1.7975,3.5862,1,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2024-12-11,2024-12-11,2024-12-11,374.0,3.4556,4.1385,1,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2025-01-01,2025-01-04,2025-01-03,808.0,9.1902,7.6475,4,slow,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2025-04-21,2025-04-21,2025-04-21,109.0,2.0821,3.7983,1,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2025-05-05,2025-05-05,2025-05-05,2833.0,55.8927,13.8999,1,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2025-09-03,2025-09-04,2025-09-04,92.0,2.0638,4.1399,2,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2025-10-07,2025-10-07,2025-10-07,115.0,2.5911,4.8426,1,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2025-11-29,2025-11-29,2025-11-29,260.0,5.7798,7.4622,1,sudden,cnn_forecast
+Disaster response,neural_adaptive_hybrid,2025-12-04,2025-12-04,2025-12-04,261.0,5.2837,6.2409,1,sudden,cnn_forecast
+Distinguished professor,neural_adaptive_hybrid,2023-08-02,2023-08-02,2023-08-02,170.0,3.292,4.2523,1,sudden,cnn_forecast
+Distinguished professor,neural_adaptive_hybrid,2024-05-01,2024-05-02,2024-05-01,571.0,8.7679,11.7834,2,sudden,cnn_forecast
+Distinguished professor,neural_adaptive_hybrid,2025-09-11,2025-09-11,2025-09-11,78.0,2.7417,3.7441,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2023-01-17,2023-01-17,2023-01-17,479.0,5.7341,4.3399,1,sudden,adaptive_short_history
+Draft steal,neural_adaptive_hybrid,2023-02-01,2023-02-02,2023-02-01,905.0,12.484,6.3485,2,sudden,adaptive_short_history
+Draft steal,neural_adaptive_hybrid,2023-04-28,2023-04-29,2023-04-28,147.0,4.9878,4.1196,2,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2023-06-22,2023-07-04,2023-06-23,515.0,12.8186,9.2461,13,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2023-10-25,2023-10-25,2023-10-25,440.0,2.3614,3.5543,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2024-01-05,2024-01-05,2024-01-05,847.0,3.7506,4.4897,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2024-02-12,2024-02-12,2024-02-12,1026.0,3.5231,3.8847,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2024-04-21,2024-04-30,2024-04-26,780.0,4.049,6.1023,8,slow,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2024-07-28,2024-07-28,2024-07-28,638.0,6.2935,5.4794,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2024-08-06,2024-08-11,2024-08-08,1235.0,10.9125,5.9998,5,slow,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2025-01-24,2025-01-24,2025-01-24,668.0,3.6889,4.9499,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2025-02-02,2025-02-02,2025-02-02,620.0,3.158,3.9218,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2025-02-10,2025-02-10,2025-02-10,1202.0,4.988,4.0903,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2025-05-06,2025-05-06,2025-05-06,710.0,3.767,3.6949,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2025-11-13,2025-11-13,2025-11-13,297.0,3.0591,4.2713,1,sudden,cnn_forecast
+Draft steal,neural_adaptive_hybrid,2025-12-26,2025-12-26,2025-12-26,639.0,4.5429,5.8375,1,sudden,cnn_forecast
+Dukezong,neural_adaptive_hybrid,2025-03-04,2025-03-04,2025-03-04,60.0,9.6513,6.5886,1,sudden,cnn_forecast
+Dukezong,neural_adaptive_hybrid,2025-07-18,2025-07-18,2025-07-18,20.0,3.2515,3.5375,1,sudden,cnn_forecast
+Dutch Ethical Policy,neural_adaptive_hybrid,2023-05-20,2023-05-20,2023-05-20,91.0,2.8905,3.8442,1,sudden,cnn_forecast
+Dutch Ethical Policy,neural_adaptive_hybrid,2023-11-29,2023-11-29,2023-11-29,64.0,2.1071,3.5719,1,sudden,cnn_forecast
+Dutch Ethical Policy,neural_adaptive_hybrid,2024-08-02,2024-08-02,2024-08-02,67.0,2.5124,4.0596,1,sudden,cnn_forecast
+Dutch Ethical Policy,neural_adaptive_hybrid,2025-05-20,2025-05-20,2025-05-20,74.0,2.8428,4.0523,1,sudden,cnn_forecast
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2023-06-20,2023-06-20,2023-06-20,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2023-07-26,2023-07-26,2023-07-26,2.0,2.0,5.4874,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2023-07-29,2023-07-30,2023-07-30,3.0,3.0,7.2429,2,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2023-08-12,2023-08-12,2023-08-12,3.0,3.0,6.2025,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2023-08-24,2023-08-24,2023-08-24,2.0,2.0,3.9042,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2023-09-14,2023-09-14,2023-09-14,2.0,2.0,5.4874,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2023-09-27,2023-09-29,2023-09-27,2.0,2.0,4.6354,2,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2024-09-10,2024-09-10,2024-09-10,4.0,4.0,3.5682,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2024-10-17,2024-10-18,2024-10-17,3.0,3.0,5.118,2,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2024-10-21,2024-10-21,2024-10-21,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2024-10-27,2024-10-27,2024-10-27,2.0,2.0,4.9132,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2024-11-04,2024-11-04,2024-11-04,4.0,4.0,6.9124,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-02-03,2025-02-03,2025-02-03,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-02-06,2025-02-07,2025-02-06,2.0,2.0,4.9153,2,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-02-11,2025-02-11,2025-02-11,3.0,3.0,6.0524,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-02-14,2025-02-14,2025-02-14,4.0,4.0,7.0302,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-02-17,2025-02-17,2025-02-17,2.0,2.0,3.9291,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-02-26,2025-02-26,2025-02-26,2.0,2.0,6.1187,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-04-08,2025-04-08,2025-04-08,5.0,5.0,8.0166,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-05-14,2025-05-14,2025-05-14,3.0,3.0,5.3985,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-05-17,2025-05-17,2025-05-17,2.0,2.0,4.7832,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-06-15,2025-06-15,2025-06-15,2.0,2.0,6.3565,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-06-19,2025-06-19,2025-06-19,2.0,2.0,4.1157,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-11-24,2025-11-24,2025-11-24,2.0,2.0,4.2401,1,sudden,adaptive_short_history
+Einstein's Unfinished Symphony,neural_adaptive_hybrid,2025-11-28,2025-11-28,2025-11-28,2.0,2.0,5.4116,1,sudden,adaptive_short_history
+Election,neural_adaptive_hybrid,2023-02-25,2023-02-25,2023-02-25,1445.0,2.2563,4.895,1,sudden,adaptive_short_history
+Election,neural_adaptive_hybrid,2023-05-04,2023-05-05,2023-05-05,1122.0,1.8576,5.1833,2,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2023-05-09,2023-05-14,2023-05-10,1747.0,2.8047,5.4517,5,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2023-07-06,2023-07-06,2023-07-06,1424.0,1.9201,3.7393,1,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2023-12-03,2023-12-03,2023-12-03,7411.0,6.7167,9.4978,1,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2024-03-16,2024-03-19,2024-03-16,1933.0,2.6241,7.4013,4,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2024-04-18,2024-04-19,2024-04-19,1636.0,2.0778,4.7605,2,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2024-06-04,2024-06-04,2024-06-04,4203.0,4.1834,6.7122,1,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2024-07-05,2024-07-05,2024-07-05,2067.0,2.0214,3.7116,1,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2024-10-08,2024-10-08,2024-10-08,1328.0,2.2228,3.9006,1,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2024-11-03,2024-11-08,2024-11-06,13137.0,17.8151,18.7221,6,slow,cnn_forecast
+Election,neural_adaptive_hybrid,2025-04-28,2025-04-29,2025-04-29,1159.0,2.5058,7.0487,2,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2025-05-02,2025-05-03,2025-05-03,1107.0,2.4345,6.854,2,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2025-05-12,2025-05-12,2025-05-12,1324.0,2.6483,6.3364,1,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2025-11-04,2025-11-05,2025-11-05,1113.0,2.3818,5.2985,2,sudden,cnn_forecast
+Election,neural_adaptive_hybrid,2025-11-14,2025-11-15,2025-11-14,6148.0,12.5209,14.3673,2,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2023-01-31,2023-02-01,2023-02-01,188.0,2.6616,5.1588,2,sudden,adaptive_short_history
+Estadio Nacional disaster,neural_adaptive_hybrid,2023-04-15,2023-04-15,2023-04-15,243.0,2.5714,3.7756,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2023-05-09,2023-05-09,2023-05-09,1190.0,11.9193,10.134,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2023-05-21,2023-05-21,2023-05-21,268.0,2.6477,4.6366,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2023-06-03,2023-06-04,2023-06-03,313.0,3.2476,5.6695,2,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2023-06-23,2023-06-23,2023-06-23,157.0,1.6987,3.5649,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2023-10-01,2023-10-02,2023-10-01,207.0,3.0694,7.407,2,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2024-01-30,2024-02-01,2024-01-30,845.0,13.9109,9.9466,3,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2024-04-15,2024-04-15,2024-04-15,172.0,2.2537,4.4564,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2024-05-09,2024-05-10,2024-05-09,1418.0,18.0417,18.9446,2,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2024-05-24,2024-05-24,2024-05-24,244.0,3.0184,7.3288,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2024-07-13,2024-07-15,2024-07-15,483.0,5.3551,6.5651,3,slow,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2024-10-01,2024-10-01,2024-10-01,129.0,1.7566,4.7954,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2024-10-14,2024-10-15,2024-10-14,234.0,3.4952,6.4264,2,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2024-12-04,2024-12-04,2024-12-04,237.0,3.2493,4.4294,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2025-04-15,2025-04-15,2025-04-15,157.0,2.9727,5.2473,1,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2025-05-09,2025-05-12,2025-05-09,1082.0,19.2861,12.3194,3,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2025-08-21,2025-08-22,2025-08-21,143.0,2.7123,4.771,2,sudden,cnn_forecast
+Estadio Nacional disaster,neural_adaptive_hybrid,2025-10-17,2025-10-17,2025-10-17,182.0,3.0995,3.6241,1,sudden,cnn_forecast
+Estonian Swimming Federation,neural_adaptive_hybrid,2023-01-30,2023-01-30,2023-01-30,2.0,2.0,5.0342,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2023-03-03,2023-03-03,2023-03-03,3.0,3.0,8.1442,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2023-05-07,2023-05-07,2023-05-07,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2023-05-29,2023-05-30,2023-05-29,3.0,3.0,5.9507,2,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2023-06-04,2023-06-04,2023-06-04,3.0,3.0,7.1715,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2023-10-27,2023-10-27,2023-10-27,4.0,4.0,7.375,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2024-04-20,2024-04-23,2024-04-21,5.0,5.0,7.2008,4,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2024-05-05,2024-05-07,2024-05-07,3.0,3.0,6.2025,2,slow,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2024-05-13,2024-05-13,2024-05-13,2.0,2.0,4.39,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2024-05-16,2024-05-16,2024-05-16,2.0,2.0,4.9662,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2024-05-21,2024-05-21,2024-05-21,4.0,4.0,8.6915,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2024-06-08,2024-06-09,2024-06-09,3.0,3.0,8.1442,2,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2024-07-03,2024-07-03,2024-07-03,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2024-10-20,2024-10-20,2024-10-20,2.0,2.0,4.39,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2025-04-18,2025-04-20,2025-04-18,2.0,2.0,5.2398,2,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2025-05-04,2025-05-04,2025-05-04,3.0,3.0,6.618,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2025-07-16,2025-07-16,2025-07-16,2.0,2.0,5.413,1,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2025-11-11,2025-11-13,2025-11-11,4.0,4.0,9.4552,2,sudden,adaptive_short_history
+Estonian Swimming Federation,neural_adaptive_hybrid,2025-11-26,2025-11-28,2025-11-26,5.0,5.0,6.9775,2,sudden,adaptive_short_history
+FAIR data,neural_adaptive_hybrid,2025-02-11,2025-02-11,2025-02-11,1531.0,15.0815,3.5389,1,sudden,cnn_forecast
+FAIR data,neural_adaptive_hybrid,2025-09-11,2025-09-11,2025-09-11,345.0,3.8728,4.1519,1,sudden,cnn_forecast
+Failing badly,neural_adaptive_hybrid,2024-03-05,2024-03-05,2024-03-05,52.0,4.5518,4.176,1,sudden,cnn_forecast
+Fameal,neural_adaptive_hybrid,2023-02-03,2023-02-03,2023-02-03,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2023-02-26,2023-02-26,2023-02-26,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2023-06-02,2023-06-02,2023-06-02,3.0,3.0,3.5241,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2023-07-11,2023-07-14,2023-07-13,3.0,3.0,6.3525,3,slow,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2023-08-08,2023-08-08,2023-08-08,4.0,4.0,3.8661,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2023-09-16,2023-09-18,2023-09-17,6.0,6.0,9.7196,3,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2023-09-23,2023-09-23,2023-09-23,3.0,3.0,5.5292,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2024-02-21,2024-02-26,2024-02-21,5.0,5.0,8.2104,5,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2024-03-12,2024-03-12,2024-03-12,4.0,4.0,3.9894,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2024-08-25,2024-08-25,2024-08-25,3.0,3.0,5.3985,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2025-02-16,2025-02-16,2025-02-16,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2025-04-09,2025-04-09,2025-04-09,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2025-05-06,2025-05-06,2025-05-06,2.0,2.0,5.4874,1,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2025-07-06,2025-07-08,2025-07-06,3.0,3.0,5.6386,2,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2025-07-12,2025-07-16,2025-07-12,2.0,2.0,5.5576,3,sudden,adaptive_short_history
+Fameal,neural_adaptive_hybrid,2025-07-19,2025-07-19,2025-07-19,2.0,2.0,5.7399,1,sudden,adaptive_short_history
+Favorite son,neural_adaptive_hybrid,2024-01-24,2024-01-24,2024-01-24,149.0,2.4011,3.8812,1,sudden,cnn_forecast
+Favorite son,neural_adaptive_hybrid,2024-03-23,2024-03-25,2024-03-24,297.0,3.9619,6.1931,3,sudden,cnn_forecast
+Favorite son,neural_adaptive_hybrid,2024-06-28,2024-06-30,2024-06-28,144.0,2.1584,5.8312,3,sudden,cnn_forecast
+Favorite son,neural_adaptive_hybrid,2024-07-03,2024-07-05,2024-07-03,128.0,1.8327,4.525,2,sudden,cnn_forecast
+Favorite son,neural_adaptive_hybrid,2024-07-09,2024-07-16,2024-07-15,372.0,4.5773,6.6927,6,slow,cnn_forecast
+Favorite son,neural_adaptive_hybrid,2024-07-22,2024-07-22,2024-07-22,582.0,6.1439,3.9108,1,sudden,cnn_forecast
+Favorite son,neural_adaptive_hybrid,2024-09-30,2024-09-30,2024-09-30,295.0,2.6709,4.8911,1,sudden,cnn_forecast
+Favorite son,neural_adaptive_hybrid,2024-11-05,2024-11-09,2024-11-06,393.0,4.0514,7.1712,5,sudden,cnn_forecast
+Favorite son,neural_adaptive_hybrid,2025-10-25,2025-10-25,2025-10-25,92.0,1.6148,3.59,1,sudden,cnn_forecast
+Femmephobia,neural_adaptive_hybrid,2025-10-18,2025-10-18,2025-10-18,64.0,2.3656,3.5811,1,sudden,cnn_forecast
+Football club (association football),neural_adaptive_hybrid,2023-04-23,2023-04-24,2023-04-24,191.0,2.5649,7.1108,2,sudden,cnn_forecast
+Football club (association football),neural_adaptive_hybrid,2023-08-06,2023-08-06,2023-08-06,159.0,2.002,5.2191,1,sudden,cnn_forecast
+Football club (association football),neural_adaptive_hybrid,2023-08-13,2023-08-13,2023-08-13,137.0,1.6995,4.1319,1,sudden,cnn_forecast
+Football club (association football),neural_adaptive_hybrid,2024-02-25,2024-02-25,2024-02-25,149.0,1.6337,3.5801,1,sudden,cnn_forecast
+Football club (association football),neural_adaptive_hybrid,2024-09-23,2024-09-26,2024-09-26,131.0,1.6529,4.0502,3,slow,cnn_forecast
+Football club (association football),neural_adaptive_hybrid,2024-10-04,2024-10-04,2024-10-04,166.0,2.0038,4.2427,1,sudden,cnn_forecast
+Football club (association football),neural_adaptive_hybrid,2024-10-10,2024-10-10,2024-10-10,292.0,3.3861,6.043,1,sudden,cnn_forecast
+Fringe (TV series),neural_adaptive_hybrid,2023-01-16,2023-01-18,2023-01-16,5542.0,2.8607,5.0971,3,sudden,adaptive_short_history
+Fringe (TV series),neural_adaptive_hybrid,2023-01-23,2023-01-26,2023-01-23,7162.0,3.6142,6.7729,4,sudden,adaptive_short_history
+Fringe (TV series),neural_adaptive_hybrid,2023-03-17,2023-03-20,2023-03-18,21517.0,5.8313,9.502,4,sudden,cnn_forecast
+Fringe (TV series),neural_adaptive_hybrid,2025-02-21,2025-02-22,2025-02-22,3226.0,1.8678,4.5912,2,sudden,cnn_forecast
+Fringe (TV series),neural_adaptive_hybrid,2025-02-26,2025-02-26,2025-02-26,3654.0,1.9818,4.4619,1,sudden,cnn_forecast
+Fringe (TV series),neural_adaptive_hybrid,2025-04-11,2025-04-11,2025-04-11,3193.0,1.7527,4.2464,1,sudden,cnn_forecast
+Fringe (TV series),neural_adaptive_hybrid,2025-07-06,2025-07-07,2025-07-07,2932.0,1.9974,5.8163,2,sudden,cnn_forecast
+Fringe (TV series),neural_adaptive_hybrid,2025-12-07,2025-12-10,2025-12-07,2267.0,1.8018,4.6835,3,sudden,cnn_forecast
+Fringe (TV series),neural_adaptive_hybrid,2025-12-13,2025-12-22,2025-12-21,3034.0,2.0928,4.6114,8,slow,cnn_forecast
+Gateway belief model,neural_adaptive_hybrid,2023-09-04,2023-09-04,2023-09-04,36.0,4.9697,3.6842,1,sudden,cnn_forecast
+Gateway belief model,neural_adaptive_hybrid,2023-10-23,2023-10-23,2023-10-23,31.0,4.1052,3.7413,1,sudden,cnn_forecast
+Gateway belief model,neural_adaptive_hybrid,2024-01-13,2024-01-14,2024-01-14,36.0,5.6821,3.7109,2,sudden,cnn_forecast
+Gateway belief model,neural_adaptive_hybrid,2024-02-24,2024-02-24,2024-02-24,41.0,4.8978,4.8593,1,sudden,cnn_forecast
+Gateway belief model,neural_adaptive_hybrid,2025-07-28,2025-07-28,2025-07-28,41.0,8.4003,5.2164,1,sudden,cnn_forecast
+Geomatics,neural_adaptive_hybrid,2024-05-14,2024-05-14,2024-05-14,303.0,2.4784,6.1595,1,sudden,cnn_forecast
+Geomatics,neural_adaptive_hybrid,2024-10-04,2024-10-04,2024-10-04,436.0,4.1762,8.6991,1,sudden,cnn_forecast
+Geomatics,neural_adaptive_hybrid,2025-05-14,2025-05-14,2025-05-14,140.0,2.0471,3.7144,1,sudden,cnn_forecast
+German Zoological Society,neural_adaptive_hybrid,2023-09-21,2023-09-21,2023-09-21,3.0,3.0,5.8492,1,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2023-09-26,2023-09-26,2023-09-26,2.0,2.0,4.5786,1,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2023-10-23,2023-10-25,2023-10-23,2.0,2.0,4.6354,2,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2023-12-28,2023-12-28,2023-12-28,3.0,3.0,6.9613,1,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2024-04-09,2024-04-09,2024-04-09,3.0,3.0,9.4448,1,sudden,cnn_forecast
+German Zoological Society,neural_adaptive_hybrid,2024-05-22,2024-05-22,2024-05-22,2.0,2.0,6.3346,1,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2024-06-16,2024-06-16,2024-06-16,3.0,3.0,4.8674,1,sudden,cnn_forecast
+German Zoological Society,neural_adaptive_hybrid,2024-06-20,2024-06-20,2024-06-20,4.0,4.0,6.443,1,sudden,cnn_forecast
+German Zoological Society,neural_adaptive_hybrid,2024-06-24,2024-06-24,2024-06-24,3.0,3.0,4.5756,1,sudden,cnn_forecast
+German Zoological Society,neural_adaptive_hybrid,2024-12-16,2024-12-16,2024-12-16,4.0,4.0,4.2885,1,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2025-02-09,2025-02-09,2025-02-09,3.0,3.0,7.2429,1,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2025-02-15,2025-02-15,2025-02-15,3.0,3.0,7.588,1,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2025-02-22,2025-02-23,2025-02-22,2.0,2.0,6.2627,2,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2025-07-09,2025-07-09,2025-07-09,4.0,4.0,4.4449,1,sudden,adaptive_short_history
+German Zoological Society,neural_adaptive_hybrid,2025-07-14,2025-07-14,2025-07-14,3.0,3.0,3.5858,1,sudden,adaptive_short_history
+Ginger Group,neural_adaptive_hybrid,2023-03-05,2023-03-05,2023-03-05,21.0,2.6692,4.5412,1,sudden,cnn_forecast
+Ginger Group,neural_adaptive_hybrid,2025-04-26,2025-04-29,2025-04-29,233.0,10.7753,7.5002,3,slow,cnn_forecast
+Ginger Group,neural_adaptive_hybrid,2025-07-06,2025-07-06,2025-07-06,19.0,2.0403,3.5862,1,sudden,cnn_forecast
+Ginger Group,neural_adaptive_hybrid,2025-07-14,2025-07-15,2025-07-14,21.0,2.2221,3.6296,2,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2023-02-08,2023-02-08,2023-02-08,318.0,4.6012,5.2072,1,sudden,adaptive_short_history
+Goldwater rule,neural_adaptive_hybrid,2023-03-22,2023-03-22,2023-03-22,119.0,1.6061,3.8154,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2023-03-26,2023-03-27,2023-03-27,149.0,1.944,4.0887,2,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2023-08-22,2023-08-22,2023-08-22,1770.0,23.3285,11.7947,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-01-05,2024-01-05,2024-01-05,175.0,2.4775,4.5207,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-01-08,2024-01-08,2024-01-08,165.0,2.2654,3.6942,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-01-17,2024-01-19,2024-01-18,4898.0,60.327,14.0954,3,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-03-02,2024-03-02,2024-03-02,598.0,4.3211,3.9755,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-06-28,2024-06-30,2024-06-30,191.0,2.3019,4.7134,3,slow,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-07-05,2024-07-05,2024-07-05,181.0,2.0836,3.5191,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-07-11,2024-07-11,2024-07-11,398.0,4.2649,4.7948,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-07-20,2024-07-20,2024-07-20,326.0,3.2774,3.8376,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-08-20,2024-08-20,2024-08-20,1319.0,9.0668,6.4978,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-10-06,2024-10-08,2024-10-06,722.0,5.1142,7.3899,2,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2024-10-20,2024-10-25,2024-10-22,1064.0,6.9806,7.6617,5,slow,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2025-01-08,2025-01-08,2025-01-08,173.0,1.7476,4.1221,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2025-01-20,2025-01-20,2025-01-20,287.0,2.9152,4.0718,1,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2025-07-17,2025-07-18,2025-07-17,359.0,1.9531,4.6939,2,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2025-08-23,2025-08-26,2025-08-25,788.0,3.803,6.1679,4,slow,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2025-08-30,2025-09-02,2025-08-30,2429.0,11.1071,8.5535,4,sudden,cnn_forecast
+Goldwater rule,neural_adaptive_hybrid,2025-12-15,2025-12-17,2025-12-16,697.0,3.1412,6.8506,3,sudden,cnn_forecast
+Government ministries of Equatorial Guinea,neural_adaptive_hybrid,2025-10-27,2025-10-27,2025-10-27,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Government ministries of Equatorial Guinea,neural_adaptive_hybrid,2025-12-10,2025-12-10,2025-12-10,2.0,2.0,6.0133,1,sudden,adaptive_short_history
+Government ministries of Equatorial Guinea,neural_adaptive_hybrid,2025-12-30,2025-12-30,2025-12-30,2.0,2.0,6.5044,1,sudden,adaptive_short_history
+Great Recession in South America,neural_adaptive_hybrid,2025-09-23,2025-09-23,2025-09-23,3.0,1.625,9.4469,1,sudden,cnn_forecast
+Great Recession in South America,neural_adaptive_hybrid,2025-09-26,2025-09-26,2025-09-26,6.0,3.3153,13.3045,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2023-01-27,2023-01-28,2023-01-27,361.0,2.4393,3.8557,2,sudden,adaptive_short_history
+Green March,neural_adaptive_hybrid,2023-02-17,2023-02-17,2023-02-17,599.0,4.2726,4.8867,1,sudden,adaptive_short_history
+Green March,neural_adaptive_hybrid,2023-07-12,2023-07-12,2023-07-12,218.0,1.7577,4.5,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2023-07-18,2023-07-18,2023-07-18,207.0,1.6414,4.0268,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2023-11-01,2023-11-02,2023-11-02,1832.0,7.6796,3.5767,2,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2023-11-06,2023-11-06,2023-11-06,5675.0,20.0591,5.1223,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2024-01-16,2024-01-16,2024-01-16,242.0,1.5376,3.6758,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2024-07-30,2024-07-31,2024-07-30,189.0,1.6337,4.4316,2,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2024-08-15,2024-08-15,2024-08-15,236.0,1.9947,3.6413,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2024-10-16,2024-10-17,2024-10-17,301.0,2.3357,4.9547,2,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2024-10-29,2024-10-31,2024-10-31,872.0,5.2259,4.1139,3,slow,cnn_forecast
+Green March,neural_adaptive_hybrid,2024-11-03,2024-11-07,2024-11-06,5266.0,23.9284,6.1218,5,slow,cnn_forecast
+Green March,neural_adaptive_hybrid,2025-04-19,2025-04-19,2025-04-19,344.0,2.8182,5.5695,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2025-06-28,2025-06-28,2025-06-28,313.0,2.396,4.9245,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2025-08-25,2025-08-25,2025-08-25,366.0,2.9111,7.1278,1,sudden,cnn_forecast
+Green March,neural_adaptive_hybrid,2025-10-30,2025-11-07,2025-11-06,3931.0,19.5437,8.3498,9,slow,cnn_forecast
+Guaire miners,neural_adaptive_hybrid,2025-10-14,2025-10-14,2025-10-14,18.0,4.3494,3.6894,1,sudden,cnn_forecast
+Healthcare scientist,neural_adaptive_hybrid,2025-01-16,2025-01-16,2025-01-16,446.0,59.9355,10.9426,1,sudden,cnn_forecast
+Healthcare scientist,neural_adaptive_hybrid,2025-05-14,2025-05-15,2025-05-15,37.0,7.0928,4.9267,2,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-01-24,2023-01-24,2023-01-24,1168.0,5.4651,4.6264,1,sudden,adaptive_short_history
+Heracleion,neural_adaptive_hybrid,2023-03-08,2023-03-09,2023-03-09,3523.0,10.3074,9.3415,2,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-03-12,2023-03-13,2023-03-12,5858.0,16.16,6.1088,2,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-05-21,2023-05-21,2023-05-21,653.0,2.2769,4.0345,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-06-02,2023-06-06,2023-06-04,8286.0,30.3827,13.7791,5,slow,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-07-08,2023-07-09,2023-07-09,1624.0,4.3784,3.9316,2,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-08-28,2023-08-28,2023-08-28,540.0,1.7546,3.9217,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-09-19,2023-09-26,2023-09-20,1871.0,7.2894,9.5841,7,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-10-10,2023-10-13,2023-10-10,1226.0,3.6107,6.0466,4,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2023-10-19,2023-10-19,2023-10-19,1884.0,4.6089,3.943,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-01-16,2024-01-17,2024-01-17,1804.0,5.8333,4.3922,2,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-01-23,2024-01-25,2024-01-24,12687.0,36.5334,6.362,3,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-03-27,2024-03-27,2024-03-27,484.0,1.6664,4.1148,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-06-03,2024-06-03,2024-06-03,2251.0,8.5622,6.6856,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-06-24,2024-06-24,2024-06-24,1466.0,5.6429,5.9637,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-07-09,2024-07-09,2024-07-09,711.0,2.4663,4.1516,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-07-13,2024-07-13,2024-07-13,1067.0,3.5351,4.948,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-09-19,2024-09-21,2024-09-20,843.0,3.2968,4.9034,3,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2024-10-26,2024-10-27,2024-10-27,2929.0,9.1865,6.2801,2,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2025-01-23,2025-01-23,2025-01-23,267.0,1.6607,4.1407,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2025-03-17,2025-03-17,2025-03-17,398.0,2.29,4.8046,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2025-03-28,2025-03-28,2025-03-28,326.0,1.9138,4.0976,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2025-08-21,2025-08-23,2025-08-22,674.0,4.2125,7.0907,3,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2025-12-08,2025-12-08,2025-12-08,284.0,1.935,3.6887,1,sudden,cnn_forecast
+Heracleion,neural_adaptive_hybrid,2025-12-22,2025-12-22,2025-12-22,237.0,1.6276,3.7271,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-01-31,2023-01-31,2023-01-31,2320.0,2.6569,4.0477,1,sudden,adaptive_short_history
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-02-07,2023-02-07,2023-02-07,2376.0,2.4545,3.6324,1,sudden,adaptive_short_history
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-03-05,2023-03-05,2023-03-05,2349.0,2.4277,5.1578,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-04-09,2023-04-09,2023-04-09,2570.0,2.6585,3.9291,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-04-15,2023-04-15,2023-04-15,3150.0,3.2605,5.1174,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-05-06,2023-05-07,2023-05-07,2374.0,2.2883,4.5517,2,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-05-29,2023-05-29,2023-05-29,7460.0,5.4292,6.4575,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-08-10,2023-08-10,2023-08-10,1871.0,2.6516,4.5607,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-10-16,2023-10-16,2023-10-16,1535.0,1.8566,3.5228,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-11-30,2023-11-30,2023-11-30,2261.0,2.614,5.8995,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2023-12-06,2023-12-06,2023-12-06,1565.0,1.7652,3.8743,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2024-02-25,2024-02-25,2024-02-25,1889.0,2.2074,4.2248,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2024-03-07,2024-03-07,2024-03-07,1957.0,2.0609,3.8136,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2024-03-17,2024-03-19,2024-03-18,4632.0,4.3428,9.8312,3,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2024-04-11,2024-04-15,2024-04-15,5036.0,3.9874,5.6685,4,slow,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2024-05-29,2024-05-30,2024-05-29,12024.0,7.3916,8.5525,2,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2024-10-10,2024-10-10,2024-10-10,3322.0,4.5672,6.5769,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2025-01-25,2025-01-25,2025-01-25,2069.0,2.4709,4.6126,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2025-03-08,2025-03-08,2025-03-08,4786.0,4.9456,7.3461,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2025-04-13,2025-04-17,2025-04-15,4482.0,4.1819,7.575,4,slow,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2025-05-29,2025-05-29,2025-05-29,25167.0,13.594,6.8371,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2025-09-17,2025-09-17,2025-09-17,3477.0,3.9244,4.6251,1,sudden,cnn_forecast
+Heysel Stadium disaster,neural_adaptive_hybrid,2025-12-02,2025-12-02,2025-12-02,3279.0,3.7361,6.579,1,sudden,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2023-02-05,2023-02-05,2023-02-05,117.0,7.6086,4.7622,1,sudden,adaptive_short_history
+High-altitude football controversy,neural_adaptive_hybrid,2023-09-08,2023-09-14,2023-09-12,526.0,26.2238,10.1913,7,slow,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2023-11-16,2023-11-16,2023-11-16,60.0,3.0543,3.5705,1,sudden,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2024-06-20,2024-06-24,2024-06-23,160.0,7.7185,6.9717,4,slow,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2024-06-27,2024-06-28,2024-06-27,90.0,3.7532,4.3089,2,sudden,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2024-08-30,2024-08-30,2024-08-30,80.0,3.5747,3.756,1,sudden,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2024-09-05,2024-09-07,2024-09-06,131.0,6.4577,5.9313,3,sudden,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2024-09-10,2024-09-11,2024-09-11,61.0,2.8181,3.8541,2,sudden,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2025-03-25,2025-03-28,2025-03-27,220.0,14.6509,5.4673,4,slow,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2025-08-22,2025-08-22,2025-08-22,38.0,2.8866,3.5737,1,sudden,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2025-09-09,2025-09-11,2025-09-10,484.0,29.1193,6.8138,3,sudden,cnn_forecast
+High-altitude football controversy,neural_adaptive_hybrid,2025-10-29,2025-10-31,2025-10-30,899.0,25.835,5.7605,3,sudden,cnn_forecast
+History of parliamentary procedure,neural_adaptive_hybrid,2023-03-10,2023-03-10,2023-03-10,17.0,2.1221,5.3057,1,sudden,cnn_forecast
+History of parliamentary procedure,neural_adaptive_hybrid,2023-03-14,2023-03-16,2023-03-16,48.0,5.8513,7.0588,3,slow,cnn_forecast
+History of parliamentary procedure,neural_adaptive_hybrid,2024-02-13,2024-02-13,2024-02-13,118.0,25.7941,4.3847,1,sudden,cnn_forecast
+History of parliamentary procedure,neural_adaptive_hybrid,2024-08-15,2024-08-16,2024-08-15,32.0,6.7228,3.9305,2,sudden,cnn_forecast
+Idaho Vandals basketball,neural_adaptive_hybrid,2025-01-14,2025-01-15,2025-01-14,2.0,2.0,4.6354,2,sudden,adaptive_short_history
+Idaho Vandals basketball,neural_adaptive_hybrid,2025-02-14,2025-02-14,2025-02-14,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+Incitement to genocide,neural_adaptive_hybrid,2023-03-08,2023-03-08,2023-03-08,183.0,3.8074,6.344,1,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2023-03-29,2023-03-29,2023-03-29,164.0,3.0592,4.4253,1,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2023-10-08,2023-10-18,2023-10-13,358.0,6.0696,7.3267,11,slow,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2024-08-04,2024-08-04,2024-08-04,161.0,2.4811,4.8539,1,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2024-10-19,2024-10-19,2024-10-19,121.0,1.6949,3.6636,1,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2024-10-24,2024-10-24,2024-10-24,144.0,1.9158,3.5643,1,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2025-01-18,2025-01-19,2025-01-18,104.0,1.8409,5.2391,2,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2025-01-28,2025-01-28,2025-01-28,105.0,1.7244,3.7414,1,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2025-07-10,2025-07-10,2025-07-10,148.0,2.0147,3.8948,1,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2025-09-11,2025-09-13,2025-09-11,172.0,2.4184,4.8031,3,sudden,cnn_forecast
+Incitement to genocide,neural_adaptive_hybrid,2025-09-16,2025-09-16,2025-09-16,162.0,2.0831,3.6513,1,sudden,cnn_forecast
+International public opinion on the war in Afghanistan,neural_adaptive_hybrid,2023-09-13,2023-09-13,2023-09-13,57.0,3.6357,6.106,1,sudden,cnn_forecast
+International public opinion on the war in Afghanistan,neural_adaptive_hybrid,2024-02-11,2024-02-12,2024-02-11,1434.0,84.6279,12.3329,2,sudden,cnn_forecast
+International public opinion on the war in Afghanistan,neural_adaptive_hybrid,2025-03-01,2025-03-01,2025-03-01,38.0,2.6456,3.6656,1,sudden,cnn_forecast
+International public opinion on the war in Afghanistan,neural_adaptive_hybrid,2025-06-19,2025-06-19,2025-06-19,38.0,2.8175,3.776,1,sudden,cnn_forecast
+International public opinion on the war in Afghanistan,neural_adaptive_hybrid,2025-06-23,2025-06-23,2025-06-23,37.0,2.688,3.8249,1,sudden,cnn_forecast
+International public opinion on the war in Afghanistan,neural_adaptive_hybrid,2025-11-05,2025-11-05,2025-11-05,78.0,6.5699,5.1268,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2023-03-28,2023-03-28,2023-03-28,44.0,5.9649,4.5629,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2023-08-25,2023-08-25,2023-08-25,30.0,4.323,3.8584,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2024-03-28,2024-03-28,2024-03-28,48.0,6.8787,5.2201,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2024-07-31,2024-07-31,2024-07-31,510.0,76.8068,8.4872,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2024-11-09,2024-11-10,2024-11-09,320.0,54.5211,11.17,2,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2024-12-10,2024-12-10,2024-12-10,87.0,11.5457,4.6454,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2025-03-28,2025-03-28,2025-03-28,43.0,5.3772,3.6053,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2025-05-16,2025-05-16,2025-05-16,55.0,7.0421,3.7235,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2025-07-04,2025-07-04,2025-07-04,78.0,9.1638,5.2617,1,sudden,cnn_forecast
+James Watt Street fire,neural_adaptive_hybrid,2025-08-03,2025-08-03,2025-08-03,126.0,15.2903,7.0774,1,sudden,cnn_forecast
+Japan Bowling Congress,neural_adaptive_hybrid,2023-01-12,2023-01-14,2023-01-12,2.0,2.0,5.1418,3,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-01-29,2023-01-30,2023-01-29,4.0,4.0,8.8636,2,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-02-13,2023-02-13,2023-02-13,2.0,2.0,5.2759,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-06-12,2023-06-12,2023-06-12,4.0,4.0,7.5326,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-07-28,2023-08-03,2023-08-01,7.0,7.0,9.1286,5,slow,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-08-19,2023-08-20,2023-08-19,2.0,2.0,5.1418,2,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-08-30,2023-08-30,2023-08-30,2.0,2.0,3.9993,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-09-08,2023-09-08,2023-09-08,2.0,2.0,5.0664,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-09-25,2023-09-25,2023-09-25,3.0,3.0,8.2464,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2023-10-10,2023-10-10,2023-10-10,2.0,2.0,7.2986,1,sudden,cnn_forecast
+Japan Bowling Congress,neural_adaptive_hybrid,2024-01-09,2024-01-09,2024-01-09,2.0,2.0,4.9884,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-01-13,2024-01-13,2024-01-13,2.0,2.0,6.2092,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-01-26,2024-01-26,2024-01-26,2.0,2.0,4.1491,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-01-30,2024-01-30,2024-01-30,2.0,2.0,5.369,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-02-19,2024-02-19,2024-02-19,4.0,4.0,6.2528,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-02-23,2024-02-23,2024-02-23,2.0,2.0,5.2398,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-03-13,2024-03-13,2024-03-13,2.0,2.0,4.7832,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-06-05,2024-06-07,2024-06-05,2.0,2.0,4.6354,2,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-08-03,2024-08-03,2024-08-03,2.0,2.0,5.6227,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-10-23,2024-10-23,2024-10-23,2.0,2.0,3.9042,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2024-11-12,2024-11-12,2024-11-12,7.0,7.0,10.4214,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-01-03,2025-01-04,2025-01-03,3.0,3.0,5.4629,2,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-01-14,2025-01-15,2025-01-15,4.0,4.0,5.6318,2,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-03-02,2025-03-02,2025-03-02,2.0,2.0,5.4116,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-05-04,2025-05-04,2025-05-04,2.0,2.0,4.0288,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-06-01,2025-06-01,2025-06-01,3.0,3.0,6.9244,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-06-08,2025-06-08,2025-06-08,3.0,3.0,7.4311,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-06-11,2025-06-12,2025-06-12,3.0,3.0,7.6347,2,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-07-02,2025-07-02,2025-07-02,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-10-10,2025-10-10,2025-10-10,3.0,3.0,4.582,1,sudden,cnn_forecast
+Japan Bowling Congress,neural_adaptive_hybrid,2025-11-03,2025-11-05,2025-11-03,3.0,3.0,4.7237,2,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-11-13,2025-11-13,2025-11-13,2.0,2.0,4.795,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-11-21,2025-11-21,2025-11-21,3.0,3.0,7.4864,1,sudden,adaptive_short_history
+Japan Bowling Congress,neural_adaptive_hybrid,2025-12-06,2025-12-06,2025-12-06,7.0,7.0,10.9218,1,sudden,adaptive_short_history
+Justice,neural_adaptive_hybrid,2024-07-29,2024-07-29,2024-07-29,723.0,1.5085,4.0806,1,sudden,cnn_forecast
+Justice,neural_adaptive_hybrid,2024-08-17,2024-08-19,2024-08-18,4721.0,9.6484,15.1723,3,sudden,cnn_forecast
+Justice,neural_adaptive_hybrid,2024-11-12,2024-11-12,2024-11-12,1491.0,2.2717,5.5218,1,sudden,cnn_forecast
+Kaisow (clipper),neural_adaptive_hybrid,2023-02-25,2023-02-27,2023-02-25,4.0,4.0,6.5462,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-03-11,2023-03-11,2023-03-11,2.0,2.0,3.6034,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-03-15,2023-03-15,2023-03-15,2.0,2.0,4.9153,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-05-07,2023-05-07,2023-05-07,3.0,3.0,5.8492,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-05-10,2023-05-11,2023-05-10,2.0,2.0,5.1418,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-06-03,2023-06-03,2023-06-03,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-06-18,2023-06-18,2023-06-18,3.0,3.0,7.3723,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-06-22,2023-06-23,2023-06-22,2.0,2.0,6.0133,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-08-04,2023-08-04,2023-08-04,3.0,3.0,6.3856,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-09-30,2023-10-01,2023-09-30,2.0,2.0,4.6354,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-11-12,2023-11-14,2023-11-12,4.0,4.0,7.6761,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-11-20,2023-11-20,2023-11-20,4.0,4.0,8.4863,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-12-05,2023-12-05,2023-12-05,2.0,2.0,5.1739,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-12-14,2023-12-14,2023-12-14,2.0,2.0,6.4883,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2023-12-17,2023-12-20,2023-12-17,5.0,5.0,10.6583,3,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2024-01-15,2024-01-15,2024-01-15,2.0,2.0,4.6354,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2024-02-19,2024-02-19,2024-02-19,5.0,5.0,7.4164,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2024-06-20,2024-06-20,2024-06-20,2.0,2.0,4.8563,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2024-08-11,2024-08-13,2024-08-11,2.0,2.0,5.0342,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2024-10-31,2024-10-31,2024-10-31,3.0,3.0,6.8287,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2024-11-11,2024-11-13,2024-11-13,3.0,3.0,6.0358,2,slow,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2024-12-26,2024-12-26,2024-12-26,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-01-31,2025-02-02,2025-01-31,2.0,2.0,4.5786,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-02-05,2025-02-06,2025-02-05,3.0,3.0,7.0129,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-02-12,2025-02-14,2025-02-12,2.0,2.0,4.0896,2,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-02-17,2025-02-17,2025-02-17,2.0,2.0,6.0854,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-05-06,2025-05-06,2025-05-06,4.0,4.0,7.245,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-06-05,2025-06-05,2025-06-05,3.0,3.0,6.2319,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-07-22,2025-07-22,2025-07-22,2.0,2.0,7.4419,1,sudden,cnn_forecast
+Kaisow (clipper),neural_adaptive_hybrid,2025-08-08,2025-08-08,2025-08-08,4.0,4.0,3.9894,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-08-19,2025-08-19,2025-08-19,3.0,3.0,3.6215,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-08-27,2025-08-27,2025-08-27,4.0,4.0,5.0755,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-09-29,2025-09-29,2025-09-29,3.0,3.0,6.2319,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-10-07,2025-10-07,2025-10-07,2.0,2.0,4.0613,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-11-20,2025-11-22,2025-11-20,2.0,2.0,4.6354,3,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-12-04,2025-12-04,2025-12-04,2.0,2.0,3.7637,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-12-19,2025-12-19,2025-12-19,3.0,3.0,5.118,1,sudden,adaptive_short_history
+Kaisow (clipper),neural_adaptive_hybrid,2025-12-25,2025-12-25,2025-12-25,2.0,2.0,4.6568,1,sudden,adaptive_short_history
+Karelian question,neural_adaptive_hybrid,2023-03-31,2023-03-31,2023-03-31,350.0,1.9123,4.1059,1,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2023-04-03,2023-04-06,2023-04-04,1575.0,8.2214,11.4022,4,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2023-06-24,2023-06-24,2023-06-24,300.0,1.8519,5.8854,1,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2023-07-07,2023-07-07,2023-07-07,284.0,1.7358,4.6197,1,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2023-07-12,2023-07-12,2023-07-12,352.0,2.0774,4.3242,1,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2023-11-30,2023-11-30,2023-11-30,231.0,1.7577,3.7146,1,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2023-12-18,2023-12-18,2023-12-18,376.0,2.5472,4.3438,1,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2024-03-13,2024-03-14,2024-03-13,758.0,4.3953,8.4432,2,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2024-11-20,2024-11-20,2024-11-20,226.0,1.6998,4.1098,1,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2024-11-24,2024-11-25,2024-11-25,375.0,2.7296,7.2013,2,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2024-12-01,2024-12-01,2024-12-01,228.0,1.6345,3.5247,1,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2025-07-24,2025-07-25,2025-07-24,380.0,3.0371,7.9649,2,sudden,cnn_forecast
+Karelian question,neural_adaptive_hybrid,2025-08-14,2025-08-21,2025-08-19,1042.0,7.0615,8.9987,8,slow,cnn_forecast
+Kite rollerskating,neural_adaptive_hybrid,2024-06-16,2024-06-16,2024-06-16,3.0,2.1901,4.9538,1,sudden,cnn_forecast
+Kite rollerskating,neural_adaptive_hybrid,2025-02-12,2025-02-12,2025-02-12,6.0,5.0008,4.0127,1,sudden,cnn_forecast
+Kite rollerskating,neural_adaptive_hybrid,2025-12-20,2025-12-20,2025-12-20,25.0,19.99,4.6652,1,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2023-02-06,2023-02-06,2023-02-06,428.0,2.3422,4.8532,1,sudden,adaptive_short_history
+Learned society,neural_adaptive_hybrid,2023-09-18,2023-09-18,2023-09-18,254.0,1.6927,3.8323,1,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2023-11-04,2023-11-04,2023-11-04,246.0,1.667,3.7451,1,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2023-11-23,2023-11-23,2023-11-23,265.0,1.7018,3.8176,1,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2024-02-05,2024-02-05,2024-02-05,614.0,3.8725,8.1617,1,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2024-04-16,2024-04-16,2024-04-16,347.0,2.1377,5.7571,1,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2024-06-26,2024-06-26,2024-06-26,306.0,1.9004,4.6694,1,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2025-02-03,2025-02-04,2025-02-03,599.0,3.502,8.631,2,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2025-10-10,2025-10-10,2025-10-10,240.0,1.6739,3.5217,1,sudden,cnn_forecast
+Learned society,neural_adaptive_hybrid,2025-11-28,2025-11-28,2025-11-28,1309.0,9.1229,15.1422,1,sudden,cnn_forecast
+Linguicide,neural_adaptive_hybrid,2023-08-24,2023-08-24,2023-08-24,6.0,4.3529,5.0522,1,sudden,adaptive_short_history
+Linguicide,neural_adaptive_hybrid,2024-02-25,2024-02-25,2024-02-25,5.0,2.203,4.6825,1,sudden,cnn_forecast
+Linguicide,neural_adaptive_hybrid,2024-06-23,2024-06-23,2024-06-23,6.0,6.0,3.963,1,sudden,adaptive_short_history
+Linguicide,neural_adaptive_hybrid,2024-07-11,2024-07-11,2024-07-11,6.0,3.4545,8.7236,1,sudden,cnn_forecast
+Linguicide,neural_adaptive_hybrid,2024-12-05,2024-12-05,2024-12-05,46.0,11.4965,5.5352,1,sudden,cnn_forecast
+List of EC numbers (EC 2),neural_adaptive_hybrid,2023-06-12,2023-06-16,2023-06-14,172.0,15.3339,5.413,5,slow,cnn_forecast
+List of EC numbers (EC 2),neural_adaptive_hybrid,2024-03-28,2024-03-28,2024-03-28,79.0,8.5786,3.7256,1,sudden,cnn_forecast
+List of EC numbers (EC 2),neural_adaptive_hybrid,2024-10-23,2024-10-23,2024-10-23,29.0,6.7757,3.755,1,sudden,cnn_forecast
+List of Welsh inventors,neural_adaptive_hybrid,2023-01-09,2023-01-09,2023-01-09,15.0,2.7536,3.6969,1,sudden,adaptive_short_history
+List of Welsh inventors,neural_adaptive_hybrid,2023-10-24,2023-10-24,2023-10-24,27.0,5.0209,3.6247,1,sudden,cnn_forecast
+List of chemical engineering societies,neural_adaptive_hybrid,2025-03-24,2025-03-24,2025-03-24,61.0,15.1609,7.2757,1,sudden,cnn_forecast
+List of clinically important bacteria,neural_adaptive_hybrid,2023-04-03,2023-04-03,2023-04-03,370.0,2.9941,6.7399,1,sudden,cnn_forecast
+List of clinically important bacteria,neural_adaptive_hybrid,2023-05-05,2023-05-05,2023-05-05,243.0,2.1087,3.6507,1,sudden,cnn_forecast
+List of clinically important bacteria,neural_adaptive_hybrid,2023-07-19,2023-07-19,2023-07-19,233.0,1.9899,4.4223,1,sudden,cnn_forecast
+List of clinically important bacteria,neural_adaptive_hybrid,2024-05-09,2024-05-09,2024-05-09,513.0,3.3253,3.5664,1,sudden,cnn_forecast
+List of clinically important bacteria,neural_adaptive_hybrid,2024-12-19,2024-12-19,2024-12-19,275.0,2.1503,4.6637,1,sudden,cnn_forecast
+List of clinically important bacteria,neural_adaptive_hybrid,2025-05-13,2025-05-14,2025-05-13,1129.0,12.5556,7.6688,2,sudden,cnn_forecast
+List of clinically important bacteria,neural_adaptive_hybrid,2025-09-03,2025-09-03,2025-09-03,164.0,2.0466,4.1348,1,sudden,cnn_forecast
+List of elephant species by population,neural_adaptive_hybrid,2024-04-03,2024-04-05,2024-04-03,347.0,6.666,6.7,3,sudden,cnn_forecast
+List of elephant species by population,neural_adaptive_hybrid,2025-06-05,2025-06-05,2025-06-05,142.0,3.4632,4.408,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2023-02-04,2023-02-04,2023-02-04,202.0,7.2402,5.8661,1,sudden,adaptive_short_history
+List of examples of Stigler's law,neural_adaptive_hybrid,2023-03-05,2023-03-05,2023-03-05,64.0,2.0099,4.497,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2023-09-22,2023-09-22,2023-09-22,69.0,2.3273,3.9314,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2023-10-05,2023-10-07,2023-10-06,138.0,4.7056,8.0954,3,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2023-11-06,2023-11-06,2023-11-06,59.0,1.854,3.8172,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2023-11-24,2023-11-25,2023-11-24,2276.0,70.411,18.7413,2,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2024-02-22,2024-02-22,2024-02-22,224.0,7.6634,6.9739,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2024-06-02,2024-06-03,2024-06-02,241.0,8.8403,8.6726,2,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2024-06-19,2024-06-21,2024-06-21,86.0,2.9629,4.0471,2,slow,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2024-09-01,2024-09-01,2024-09-01,67.0,2.4437,3.6973,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2024-10-09,2024-10-09,2024-10-09,79.0,2.6885,3.6005,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2024-11-19,2024-11-19,2024-11-19,149.0,4.2622,4.7421,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2024-12-29,2024-12-29,2024-12-29,64.0,1.948,3.6901,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2025-01-18,2025-01-19,2025-01-18,448.0,13.2547,10.6478,2,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2025-07-29,2025-07-29,2025-07-29,51.0,1.9652,3.5218,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2025-09-15,2025-09-15,2025-09-15,98.0,3.6475,4.0214,1,sudden,cnn_forecast
+List of examples of Stigler's law,neural_adaptive_hybrid,2025-11-20,2025-11-22,2025-11-20,191.0,6.7626,8.1404,3,sudden,cnn_forecast
+List of firsts at the Geographic North Pole,neural_adaptive_hybrid,2023-12-27,2023-12-27,2023-12-27,106.0,3.3139,3.912,1,sudden,cnn_forecast
+List of firsts at the Geographic North Pole,neural_adaptive_hybrid,2024-04-17,2024-04-17,2024-04-17,103.0,3.009,5.1134,1,sudden,cnn_forecast
+List of firsts at the Geographic North Pole,neural_adaptive_hybrid,2024-05-05,2024-05-05,2024-05-05,61.0,2.0191,3.7205,1,sudden,cnn_forecast
+List of firsts at the Geographic North Pole,neural_adaptive_hybrid,2025-05-18,2025-05-18,2025-05-18,123.0,4.9205,7.9859,1,sudden,cnn_forecast
+List of fossil primates,neural_adaptive_hybrid,2023-02-19,2023-02-19,2023-02-19,121.0,5.3648,6.1017,1,sudden,adaptive_short_history
+List of fossil primates,neural_adaptive_hybrid,2023-07-10,2023-07-10,2023-07-10,83.0,4.0157,3.6813,1,sudden,cnn_forecast
+List of fossil primates,neural_adaptive_hybrid,2024-07-09,2024-07-09,2024-07-09,70.0,2.595,4.6904,1,sudden,cnn_forecast
+List of fossil primates,neural_adaptive_hybrid,2025-04-08,2025-04-08,2025-04-08,72.0,2.5845,3.7221,1,sudden,cnn_forecast
+List of fossil primates,neural_adaptive_hybrid,2025-06-26,2025-06-26,2025-06-26,89.0,3.3646,4.6736,1,sudden,cnn_forecast
+List of fossil primates,neural_adaptive_hybrid,2025-08-02,2025-08-02,2025-08-02,51.0,2.3684,3.5878,1,sudden,cnn_forecast
+List of fossil primates,neural_adaptive_hybrid,2025-12-28,2025-12-28,2025-12-28,81.0,3.1668,4.3446,1,sudden,cnn_forecast
+List of inorganic compounds named after people,neural_adaptive_hybrid,2023-03-22,2023-03-22,2023-03-22,20.0,5.902,3.7481,1,sudden,cnn_forecast
+List of inorganic compounds named after people,neural_adaptive_hybrid,2024-12-30,2024-12-30,2024-12-30,48.0,25.3334,4.6905,1,sudden,cnn_forecast
+List of inorganic compounds named after people,neural_adaptive_hybrid,2025-04-11,2025-04-11,2025-04-11,17.0,8.4957,3.5288,1,sudden,cnn_forecast
+List of inorganic compounds named after people,neural_adaptive_hybrid,2025-05-28,2025-05-28,2025-05-28,11.0,4.5668,3.8096,1,sudden,adaptive_short_history
+List of inorganic compounds named after people,neural_adaptive_hybrid,2025-08-25,2025-08-25,2025-08-25,3.0,3.0,4.9424,1,sudden,cnn_forecast
+List of inorganic compounds named after people,neural_adaptive_hybrid,2025-11-30,2025-11-30,2025-11-30,5.0,2.4603,3.6472,1,sudden,cnn_forecast
+List of interstellar and circumstellar molecules,neural_adaptive_hybrid,2023-03-29,2023-03-29,2023-03-29,208.0,2.3309,3.9239,1,sudden,cnn_forecast
+List of interstellar and circumstellar molecules,neural_adaptive_hybrid,2023-11-06,2023-11-06,2023-11-06,270.0,3.2238,4.6213,1,sudden,cnn_forecast
+List of interstellar and circumstellar molecules,neural_adaptive_hybrid,2024-07-18,2024-07-18,2024-07-18,756.0,13.653,10.9324,1,sudden,cnn_forecast
+List of interstellar and circumstellar molecules,neural_adaptive_hybrid,2024-10-25,2024-10-25,2024-10-25,169.0,3.2201,4.2464,1,sudden,cnn_forecast
+List of interstellar and circumstellar molecules,neural_adaptive_hybrid,2025-04-23,2025-04-23,2025-04-23,142.0,2.5853,4.4491,1,sudden,cnn_forecast
+List of interstellar and circumstellar molecules,neural_adaptive_hybrid,2025-11-05,2025-11-07,2025-11-05,298.0,4.9647,5.7792,3,sudden,cnn_forecast
+List of interstellar and circumstellar molecules,neural_adaptive_hybrid,2025-11-13,2025-11-29,2025-11-17,1197.0,16.0065,10.0789,16,slow,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2024-01-10,2024-01-10,2024-01-10,1120.0,1.815,4.3213,1,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2024-03-18,2024-03-20,2024-03-18,34719.0,44.5812,23.1271,3,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2024-05-01,2024-05-02,2024-05-01,2203.0,2.7649,8.3035,2,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2024-05-31,2024-05-31,2024-05-31,1226.0,1.8465,5.5943,1,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2024-08-14,2024-08-14,2024-08-14,884.0,1.608,3.9993,1,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2024-11-30,2024-11-30,2024-11-30,1803.0,3.4204,7.8836,1,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2024-12-20,2024-12-20,2024-12-20,2259.0,4.0188,9.6451,1,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2025-05-13,2025-05-13,2025-05-13,661.0,1.5879,4.0474,1,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2025-07-20,2025-07-20,2025-07-20,755.0,1.8216,4.3962,1,sudden,cnn_forecast
+List of mountain ranges,neural_adaptive_hybrid,2025-08-23,2025-08-23,2025-08-23,1597.0,3.5747,8.6878,1,sudden,cnn_forecast
+List of natural phenomena,neural_adaptive_hybrid,2023-08-10,2023-08-10,2023-08-10,409.0,1.5774,4.0277,1,sudden,cnn_forecast
+List of natural phenomena,neural_adaptive_hybrid,2023-08-18,2023-08-18,2023-08-18,466.0,1.7977,4.5377,1,sudden,cnn_forecast
+List of natural phenomena,neural_adaptive_hybrid,2024-04-08,2024-04-09,2024-04-08,1356.0,3.687,4.894,2,sudden,cnn_forecast
+List of natural phenomena,neural_adaptive_hybrid,2025-04-28,2025-04-28,2025-04-28,462.0,1.8213,3.8529,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2023-06-11,2023-06-11,2023-06-11,168.0,2.8934,3.6074,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2023-06-16,2023-06-19,2023-06-16,5445.0,82.5987,12.9256,4,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2023-10-25,2023-10-25,2023-10-25,95.0,1.5146,3.7978,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2024-01-03,2024-01-03,2024-01-03,120.0,3.2714,5.1342,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2024-04-04,2024-04-04,2024-04-04,244.0,4.776,4.4265,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2024-04-11,2024-04-11,2024-04-11,290.0,5.1715,4.195,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2024-06-12,2024-06-16,2024-06-16,250.0,3.5755,4.6213,4,slow,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2024-07-06,2024-07-07,2024-07-07,1179.0,11.8705,5.0722,2,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2024-09-27,2024-10-01,2024-09-27,1145.0,17.3018,12.4899,5,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2024-10-05,2024-10-05,2024-10-05,153.0,2.249,4.6445,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2025-01-25,2025-01-25,2025-01-25,91.0,2.6702,4.1356,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2025-07-06,2025-07-08,2025-07-07,314.0,5.1744,4.3675,3,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2025-07-17,2025-07-17,2025-07-17,697.0,8.9871,4.1856,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2025-11-07,2025-11-07,2025-11-07,153.0,3.7167,3.8238,1,sudden,cnn_forecast
+List of racing cyclists and pacemakers with a cycling-related death,neural_adaptive_hybrid,2025-11-13,2025-11-25,2025-11-25,501.0,7.3353,7.5031,12,slow,cnn_forecast
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2023-01-19,2023-01-19,2023-01-19,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2023-02-13,2023-02-13,2023-02-13,3.0,3.0,5.3985,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2023-02-17,2023-02-18,2023-02-17,2.0,2.0,5.0342,2,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2023-03-17,2023-03-19,2023-03-19,3.0,3.0,7.3097,2,slow,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2023-03-28,2023-03-28,2023-03-28,2.0,2.0,6.1504,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2023-08-03,2023-08-03,2023-08-03,2.0,2.0,5.3293,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2023-10-16,2023-10-16,2023-10-16,2.0,2.0,4.7832,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2024-01-26,2024-01-27,2024-01-27,3.0,3.0,6.7249,2,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2024-02-20,2024-02-20,2024-02-20,2.0,2.0,3.6034,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2024-06-17,2024-06-17,2024-06-17,3.0,3.0,4.7237,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2024-11-04,2024-11-04,2024-11-04,4.0,4.0,5.8414,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2024-12-09,2024-12-09,2024-12-09,3.0,3.0,4.7237,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2024-12-21,2024-12-21,2024-12-21,3.0,3.0,6.3856,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-01-30,2025-01-30,2025-01-30,8.0,8.0,3.6023,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-03-19,2025-03-19,2025-03-19,2.0,2.0,4.9153,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-03-27,2025-03-27,2025-03-27,2.0,2.0,4.9132,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-04-06,2025-04-06,2025-04-06,3.0,3.0,6.582,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-05-27,2025-05-27,2025-05-27,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-06-06,2025-06-06,2025-06-06,2.0,2.0,5.4874,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-07-14,2025-07-14,2025-07-14,2.0,2.0,4.14,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-07-20,2025-07-22,2025-07-20,6.0,6.0,9.7196,2,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-08-01,2025-08-01,2025-08-01,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-08-12,2025-08-14,2025-08-12,4.0,4.0,7.4405,3,sudden,adaptive_short_history
+List of rectores magnifici of Maastricht University,neural_adaptive_hybrid,2025-12-09,2025-12-09,2025-12-09,4.0,4.0,6.6434,1,sudden,adaptive_short_history
+List of science and technology awards for women,neural_adaptive_hybrid,2023-07-12,2023-07-12,2023-07-12,43.0,6.8697,4.2334,1,sudden,cnn_forecast
+List of science and technology awards for women,neural_adaptive_hybrid,2024-08-18,2024-08-18,2024-08-18,38.0,8.1823,3.5773,1,sudden,cnn_forecast
+List of science and technology awards for women,neural_adaptive_hybrid,2024-10-09,2024-10-09,2024-10-09,32.0,6.2013,4.3575,1,sudden,cnn_forecast
+List of winning streaks,neural_adaptive_hybrid,2023-03-21,2023-03-21,2023-03-21,2.0,2.0,4.9153,1,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2023-06-03,2023-06-03,2023-06-03,4.0,4.0,3.5682,1,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2023-09-14,2023-09-14,2023-09-14,3.0,3.0,5.6386,1,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2023-09-19,2023-09-19,2023-09-19,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2023-12-05,2023-12-05,2023-12-05,5.0,5.0,5.7928,1,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2023-12-08,2023-12-08,2023-12-08,4.0,4.0,4.9483,1,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2024-01-07,2024-01-09,2024-01-07,2.0,2.0,5.4874,2,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2024-01-17,2024-01-19,2024-01-17,2.0,2.0,6.0133,2,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2024-02-12,2024-02-12,2024-02-12,7.0,6.9348,4.0716,1,sudden,adaptive_short_history
+List of winning streaks,neural_adaptive_hybrid,2025-01-09,2025-01-09,2025-01-09,286.0,35.3031,8.9038,1,sudden,cnn_forecast
+Losail Superbike World Championship round,neural_adaptive_hybrid,2025-03-07,2025-03-07,2025-03-07,4.0,4.0,7.0073,1,sudden,adaptive_short_history
+Lost lands,neural_adaptive_hybrid,2023-05-05,2023-05-05,2023-05-05,112.0,1.5459,3.5906,1,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2023-05-27,2023-05-27,2023-05-27,101.0,1.589,3.9827,1,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2023-06-18,2023-06-18,2023-06-18,117.0,1.9373,5.5965,1,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2023-06-30,2023-06-30,2023-06-30,120.0,1.9125,3.7703,1,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2023-08-29,2023-08-29,2023-08-29,122.0,1.8703,3.7362,1,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2024-03-15,2024-03-15,2024-03-15,299.0,4.7142,10.6482,1,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2024-04-18,2024-04-18,2024-04-18,138.0,2.1106,4.2123,1,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2024-04-24,2024-04-25,2024-04-24,160.0,2.3294,3.9543,2,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2024-07-09,2024-07-10,2024-07-09,172.0,2.5309,5.7608,2,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2024-10-19,2024-10-19,2024-10-19,154.0,2.2078,4.2111,1,sudden,cnn_forecast
+Lost lands,neural_adaptive_hybrid,2024-12-26,2025-01-11,2025-01-11,276.0,2.9783,6.7085,17,slow,cnn_forecast
+Malaysian Chess Federation,neural_adaptive_hybrid,2023-01-15,2023-01-15,2023-01-15,4.0,4.0,4.8749,1,sudden,adaptive_short_history
+Malaysian Chess Federation,neural_adaptive_hybrid,2023-01-20,2023-01-20,2023-01-20,4.0,3.0831,3.8306,1,sudden,adaptive_short_history
+Malaysian Chess Federation,neural_adaptive_hybrid,2023-02-12,2023-02-13,2023-02-12,2.0,2.0,4.6354,2,sudden,adaptive_short_history
+Malaysian Chess Federation,neural_adaptive_hybrid,2023-08-07,2023-08-07,2023-08-07,3.0,3.0,4.1546,1,sudden,adaptive_short_history
+Malaysian Chess Federation,neural_adaptive_hybrid,2023-09-18,2023-09-18,2023-09-18,8.0,6.593,5.4625,1,sudden,adaptive_short_history
+Malaysian Chess Federation,neural_adaptive_hybrid,2023-11-20,2023-11-20,2023-11-20,4.0,4.0,6.7907,1,sudden,adaptive_short_history
+Managerialism,neural_adaptive_hybrid,2025-03-26,2025-03-26,2025-03-26,82.0,2.0326,4.9897,1,sudden,cnn_forecast
+Managing the news,neural_adaptive_hybrid,2025-08-27,2025-08-27,2025-08-27,37.0,9.2606,4.2945,1,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2023-04-03,2023-04-03,2023-04-03,347.0,2.3662,5.67,1,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2023-04-28,2023-04-28,2023-04-28,482.0,2.9319,4.1051,1,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2023-06-20,2023-06-29,2023-06-22,3624.0,18.9793,20.2298,10,slow,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2024-03-28,2024-03-31,2024-03-29,504.0,3.2505,7.9664,4,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2024-06-16,2024-06-16,2024-06-16,304.0,2.0014,5.4191,1,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2025-05-09,2025-05-10,2025-05-09,178.0,1.5809,3.6561,2,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2025-05-26,2025-05-26,2025-05-26,249.0,2.1412,5.5902,1,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2025-07-28,2025-08-07,2025-07-29,965.0,7.9321,12.4643,10,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2025-11-10,2025-11-11,2025-11-10,752.0,5.8109,10.3859,2,sudden,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2025-12-06,2025-12-08,2025-12-08,443.0,3.0568,6.6152,3,slow,cnn_forecast
+Marine salvage,neural_adaptive_hybrid,2025-12-12,2025-12-12,2025-12-12,387.0,2.5413,5.0089,1,sudden,cnn_forecast
+Medical laboratory scientist,neural_adaptive_hybrid,2025-06-23,2025-06-23,2025-06-23,197.0,1.8605,4.485,1,sudden,cnn_forecast
+Medical laboratory scientist,neural_adaptive_hybrid,2025-08-07,2025-08-07,2025-08-07,213.0,2.1839,4.3205,1,sudden,cnn_forecast
+Medical laboratory scientist,neural_adaptive_hybrid,2025-12-20,2025-12-20,2025-12-20,137.0,1.6655,3.9812,1,sudden,cnn_forecast
+"Melones, California",neural_adaptive_hybrid,2023-04-13,2023-04-13,2023-04-13,7.0,2.1324,4.6625,1,sudden,cnn_forecast
+"Melones, California",neural_adaptive_hybrid,2025-08-25,2025-08-25,2025-08-25,53.0,11.4593,3.8003,1,sudden,cnn_forecast
+Methocha,neural_adaptive_hybrid,2024-04-09,2024-04-09,2024-04-09,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Methocha,neural_adaptive_hybrid,2024-06-05,2024-06-05,2024-06-05,2.0,2.0,3.6034,1,sudden,adaptive_short_history
+Methocha,neural_adaptive_hybrid,2024-08-23,2024-08-23,2024-08-23,3.0,3.0,4.9338,1,sudden,adaptive_short_history
+Methocha,neural_adaptive_hybrid,2024-08-28,2024-08-28,2024-08-28,3.0,3.0,6.4882,1,sudden,adaptive_short_history
+Methocha,neural_adaptive_hybrid,2024-08-31,2024-09-05,2024-09-02,5.0,5.0,7.2429,4,slow,adaptive_short_history
+Methocha,neural_adaptive_hybrid,2025-05-02,2025-05-02,2025-05-02,6.0,3.7146,5.54,1,sudden,cnn_forecast
+Methocha,neural_adaptive_hybrid,2025-08-12,2025-08-12,2025-08-12,9.0,5.976,3.5709,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2023-04-12,2023-04-12,2023-04-12,435.0,1.7687,4.2289,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2023-06-24,2023-06-28,2023-06-27,697.0,2.9913,7.2602,5,slow,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2023-07-21,2023-07-21,2023-07-21,689.0,2.7978,6.692,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2023-08-28,2023-08-28,2023-08-28,363.0,1.584,4.1671,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2024-07-15,2024-07-15,2024-07-15,335.0,1.6665,4.5129,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2024-12-03,2024-12-03,2024-12-03,910.0,4.3702,10.1718,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2024-12-10,2024-12-10,2024-12-10,451.0,2.0636,3.8087,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2025-02-20,2025-02-21,2025-02-21,459.0,2.1091,5.5506,2,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2025-04-02,2025-04-02,2025-04-02,411.0,1.7792,4.1888,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2025-04-09,2025-04-09,2025-04-09,523.0,2.248,5.7629,1,sudden,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2025-06-09,2025-06-11,2025-06-11,475.0,2.2497,6.1448,2,slow,cnn_forecast
+Monopoly on violence,neural_adaptive_hybrid,2025-09-09,2025-09-12,2025-09-11,556.0,2.6512,6.7187,4,slow,cnn_forecast
+Multitude (philosophy),neural_adaptive_hybrid,2024-08-29,2024-09-03,2024-09-01,250.0,26.4907,6.249,4,slow,cnn_forecast
+Multitude (philosophy),neural_adaptive_hybrid,2025-05-25,2025-05-27,2025-05-25,142.0,15.3867,6.1017,2,sudden,cnn_forecast
+Multitude (philosophy),neural_adaptive_hybrid,2025-11-08,2025-11-08,2025-11-08,119.0,15.4692,7.2594,1,sudden,cnn_forecast
+Museums and Digital Culture,neural_adaptive_hybrid,2023-02-12,2023-02-12,2023-02-12,3.0,3.0,6.4882,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2023-03-14,2023-03-14,2023-03-14,2.0,2.0,3.9042,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2023-06-08,2023-06-10,2023-06-08,2.0,2.0,4.7832,2,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2023-06-14,2023-06-14,2023-06-14,2.0,2.0,5.2398,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2023-06-23,2023-06-23,2023-06-23,2.0,2.0,5.8424,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2023-09-08,2023-09-08,2023-09-08,2.0,2.0,4.9662,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2023-12-06,2023-12-06,2023-12-06,3.0,3.0,8.0477,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-01-29,2024-01-31,2024-01-31,3.0,3.0,5.8269,2,slow,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-02-04,2024-02-04,2024-02-04,2.0,2.0,5.7399,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-03-11,2024-03-13,2024-03-11,3.0,3.0,5.7399,2,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-04-16,2024-04-16,2024-04-16,4.0,4.0,5.5179,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-05-06,2024-05-06,2024-05-06,3.0,3.0,5.3985,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-05-09,2024-05-12,2024-05-11,7.0,7.0,9.5287,3,slow,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-06-22,2024-06-22,2024-06-22,2.0,2.0,6.2366,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-11-01,2024-11-01,2024-11-01,6.0,6.0,6.2574,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-12-08,2024-12-08,2024-12-08,3.0,3.0,4.7237,1,sudden,adaptive_short_history
+Museums and Digital Culture,neural_adaptive_hybrid,2024-12-12,2024-12-12,2024-12-12,2.0,2.0,4.9153,1,sudden,adaptive_short_history
+Music and politics,neural_adaptive_hybrid,2023-01-12,2023-01-12,2023-01-12,117.0,2.3414,3.7151,1,sudden,adaptive_short_history
+Music and politics,neural_adaptive_hybrid,2024-06-11,2024-06-11,2024-06-11,316.0,4.0536,6.952,1,sudden,cnn_forecast
+Music and politics,neural_adaptive_hybrid,2024-06-18,2024-06-18,2024-06-18,199.0,2.5557,4.7751,1,sudden,cnn_forecast
+Music and politics,neural_adaptive_hybrid,2024-08-27,2024-08-27,2024-08-27,160.0,2.3138,3.8922,1,sudden,cnn_forecast
+Music and politics,neural_adaptive_hybrid,2024-09-04,2024-09-04,2024-09-04,222.0,2.9962,4.1674,1,sudden,cnn_forecast
+Music and politics,neural_adaptive_hybrid,2024-11-06,2024-11-07,2024-11-07,136.0,1.7325,4.0446,2,sudden,cnn_forecast
+Music and politics,neural_adaptive_hybrid,2025-07-27,2025-07-29,2025-07-28,237.0,4.4195,6.2987,3,sudden,cnn_forecast
+NBA Africa Game,neural_adaptive_hybrid,2023-07-19,2023-07-19,2023-07-19,7.0,7.0,4.2435,1,sudden,adaptive_short_history
+NBA Africa Game,neural_adaptive_hybrid,2023-08-16,2023-08-16,2023-08-16,4.0,4.0,4.5972,1,sudden,adaptive_short_history
+NBA Africa Game,neural_adaptive_hybrid,2023-10-01,2023-10-03,2023-10-01,8.0,8.0,8.5565,2,sudden,adaptive_short_history
+NBA Africa Game,neural_adaptive_hybrid,2023-12-08,2023-12-08,2023-12-08,4.0,4.0,3.8661,1,sudden,adaptive_short_history
+NBA Africa Game,neural_adaptive_hybrid,2023-12-28,2023-12-30,2023-12-30,81.0,81.0,5.1609,3,slow,adaptive_short_history
+NBA Africa Game,neural_adaptive_hybrid,2024-10-01,2024-10-02,2024-10-02,32.0,10.6667,4.015,2,sudden,adaptive_short_history
+National Conservative Convention,neural_adaptive_hybrid,2023-04-24,2023-04-24,2023-04-24,52.0,5.7702,4.0115,1,sudden,cnn_forecast
+National Conservative Convention,neural_adaptive_hybrid,2023-05-15,2023-05-17,2023-05-15,191.0,16.1818,5.8688,3,sudden,cnn_forecast
+National Conservative Convention,neural_adaptive_hybrid,2024-04-16,2024-04-16,2024-04-16,79.0,7.9366,4.5107,1,sudden,cnn_forecast
+National Conservative Convention,neural_adaptive_hybrid,2024-09-16,2024-09-16,2024-09-16,53.0,4.2351,3.9411,1,sudden,cnn_forecast
+National Emergencies Trust,neural_adaptive_hybrid,2023-02-02,2023-02-03,2023-02-03,4.0,4.0,7.0073,2,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2023-06-12,2023-06-12,2023-06-12,2.0,2.0,3.9844,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2023-08-15,2023-08-15,2023-08-15,7.0,7.0,8.4579,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2023-08-20,2023-08-20,2023-08-20,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2023-10-25,2023-10-25,2023-10-25,6.0,6.0,11.3667,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2023-11-21,2023-11-22,2023-11-21,3.0,3.0,7.3723,2,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2023-12-01,2023-12-01,2023-12-01,2.0,2.0,3.9522,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2023-12-20,2023-12-20,2023-12-20,2.0,2.0,5.4874,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-01-05,2024-01-05,2024-01-05,2.0,2.0,6.2092,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-01-24,2024-01-25,2024-01-24,2.0,2.0,4.2782,2,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-02-16,2024-02-16,2024-02-16,2.0,2.0,4.9132,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-02-20,2024-02-20,2024-02-20,3.0,3.0,7.3723,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-02-27,2024-02-28,2024-02-27,2.0,2.0,6.1504,2,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-03-15,2024-03-15,2024-03-15,3.0,3.0,5.6386,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-04-26,2024-04-29,2024-04-26,2.0,2.0,5.0342,3,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-05-07,2024-05-07,2024-05-07,2.0,2.0,5.7399,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-05-16,2024-05-16,2024-05-16,3.0,3.0,7.721,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-05-30,2024-05-30,2024-05-30,2.0,2.0,4.0288,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-06-08,2024-06-08,2024-06-08,2.0,2.0,5.6227,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-06-19,2024-06-21,2024-06-19,3.0,3.0,5.6386,2,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-07-19,2024-07-19,2024-07-19,2.0,2.0,4.5467,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-08-01,2024-08-01,2024-08-01,2.0,2.0,3.9706,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-10-09,2024-10-11,2024-10-11,3.0,3.0,6.3776,2,slow,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-10-14,2024-10-14,2024-10-14,2.0,2.0,4.1383,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2024-10-19,2024-10-19,2024-10-19,2.0,2.0,5.369,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-01-05,2025-01-05,2025-01-05,5.0,5.0,7.8011,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-01-08,2025-01-08,2025-01-08,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-02-01,2025-02-01,2025-02-01,2.0,2.0,4.7832,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-02-18,2025-02-18,2025-02-18,4.0,4.0,6.5462,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-02-22,2025-02-22,2025-02-22,2.0,2.0,5.0342,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-02-26,2025-02-26,2025-02-26,3.0,3.0,6.1458,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-03-02,2025-03-02,2025-03-02,2.0,2.0,5.6833,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-03-11,2025-03-13,2025-03-11,4.0,4.0,7.818,2,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-04-03,2025-04-03,2025-04-03,3.0,3.0,3.8765,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-05-26,2025-05-26,2025-05-26,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-06-02,2025-06-06,2025-06-02,3.0,3.0,6.8287,3,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-06-11,2025-06-12,2025-06-12,4.0,4.0,6.7694,2,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-06-15,2025-06-15,2025-06-15,2.0,2.0,6.0133,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-06-21,2025-06-21,2025-06-21,2.0,2.0,6.2092,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-07-09,2025-07-09,2025-07-09,2.0,2.0,4.7832,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-08-11,2025-08-11,2025-08-11,2.0,2.0,5.0342,1,sudden,adaptive_short_history
+National Emergencies Trust,neural_adaptive_hybrid,2025-08-17,2025-08-18,2025-08-18,3.0,3.0,5.9705,2,sudden,adaptive_short_history
+National Standards for United States History,neural_adaptive_hybrid,2023-06-24,2023-06-24,2023-06-24,7.0,4.289,4.2026,1,sudden,adaptive_short_history
+National Standards for United States History,neural_adaptive_hybrid,2023-10-30,2023-10-30,2023-10-30,11.0,3.3819,12.3454,1,sudden,cnn_forecast
+National Standards for United States History,neural_adaptive_hybrid,2023-12-30,2023-12-30,2023-12-30,5.0,5.0,4.9531,1,sudden,adaptive_short_history
+National Standards for United States History,neural_adaptive_hybrid,2024-12-04,2024-12-04,2024-12-04,4.0,4.0,3.8661,1,sudden,adaptive_short_history
+National Standards for United States History,neural_adaptive_hybrid,2024-12-07,2024-12-07,2024-12-07,4.0,4.0,4.9928,1,sudden,adaptive_short_history
+Natural philosophy,neural_adaptive_hybrid,2023-08-27,2023-08-27,2023-08-27,671.0,1.8561,4.5093,1,sudden,cnn_forecast
+Natural philosophy,neural_adaptive_hybrid,2023-11-24,2023-11-24,2023-11-24,2595.0,6.4237,13.1952,1,sudden,cnn_forecast
+Natural philosophy,neural_adaptive_hybrid,2024-05-11,2024-05-11,2024-05-11,629.0,1.7214,3.9087,1,sudden,cnn_forecast
+Natural philosophy,neural_adaptive_hybrid,2025-01-15,2025-01-15,2025-01-15,624.0,1.7547,4.1832,1,sudden,cnn_forecast
+New generation warfare,neural_adaptive_hybrid,2023-04-25,2023-04-25,2023-04-25,142.0,1.8754,3.9194,1,sudden,cnn_forecast
+New generation warfare,neural_adaptive_hybrid,2023-06-24,2023-06-24,2023-06-24,190.0,2.4332,4.6467,1,sudden,cnn_forecast
+New generation warfare,neural_adaptive_hybrid,2023-10-26,2023-10-26,2023-10-26,142.0,2.2593,4.6516,1,sudden,cnn_forecast
+New generation warfare,neural_adaptive_hybrid,2024-02-08,2024-02-09,2024-02-09,465.0,6.8445,8.9708,2,sudden,cnn_forecast
+New generation warfare,neural_adaptive_hybrid,2024-10-17,2024-10-21,2024-10-20,141.0,2.2687,5.5463,4,slow,cnn_forecast
+New generation warfare,neural_adaptive_hybrid,2025-10-07,2025-10-07,2025-10-07,119.0,2.0497,4.0492,1,sudden,cnn_forecast
+New generation warfare,neural_adaptive_hybrid,2025-11-10,2025-11-10,2025-11-10,351.0,5.1606,8.1368,1,sudden,cnn_forecast
+New generation warfare,neural_adaptive_hybrid,2025-11-27,2025-11-27,2025-11-27,237.0,2.8238,3.5938,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2023-07-29,2023-07-29,2023-07-29,409.0,1.6559,3.8467,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2023-08-14,2023-08-15,2023-08-14,905.0,3.3201,8.2586,2,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2023-10-19,2023-10-19,2023-10-19,713.0,2.0922,4.9031,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2023-10-22,2023-10-23,2023-10-23,1120.0,3.1238,7.1122,2,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2023-11-19,2023-11-23,2023-11-20,6928.0,18.8958,14.5771,5,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2024-04-12,2024-04-12,2024-04-12,520.0,1.5903,4.019,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2024-05-05,2024-05-05,2024-05-05,562.0,1.795,4.5965,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2024-06-04,2024-06-04,2024-06-04,593.0,1.7376,4.0613,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2024-08-24,2024-08-24,2024-08-24,563.0,1.8977,4.73,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2024-11-05,2024-11-07,2024-11-06,841.0,2.6684,6.9906,3,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2024-11-20,2024-11-21,2024-11-20,1329.0,3.7826,7.9399,2,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2024-12-21,2024-12-21,2024-12-21,1388.0,3.0709,5.2271,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2025-04-12,2025-04-12,2025-04-12,757.0,2.1176,6.2567,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2025-09-16,2025-09-16,2025-09-16,737.0,2.5937,6.3555,1,sudden,cnn_forecast
+Night-watchman state,neural_adaptive_hybrid,2025-10-27,2025-10-27,2025-10-27,685.0,2.087,4.769,1,sudden,cnn_forecast
+Obotrita,neural_adaptive_hybrid,2023-04-08,2023-04-08,2023-04-08,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2023-05-27,2023-05-27,2023-05-27,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2023-09-16,2023-09-17,2023-09-17,3.0,3.0,5.2813,2,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2023-10-24,2023-10-24,2023-10-24,3.0,3.0,4.7237,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2024-02-28,2024-02-28,2024-02-28,4.0,4.0,4.2885,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2024-06-06,2024-06-06,2024-06-06,2.0,2.0,3.9042,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2024-07-15,2024-07-15,2024-07-15,2.0,2.0,3.6034,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2024-08-03,2024-08-03,2024-08-03,4.0,4.0,6.2675,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2024-12-20,2024-12-20,2024-12-20,4.0,4.0,7.9279,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2024-12-29,2024-12-29,2024-12-29,3.0,3.0,5.3985,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-01-01,2025-01-01,2025-01-01,3.0,3.0,5.2813,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-01-04,2025-01-04,2025-01-04,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-01-14,2025-01-14,2025-01-14,4.0,4.0,6.7159,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-01-18,2025-01-18,2025-01-18,4.0,4.0,6.9124,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-01-24,2025-01-24,2025-01-24,2.0,2.0,6.2092,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-03-30,2025-03-31,2025-03-30,2.0,2.0,4.6354,2,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-06-10,2025-06-12,2025-06-12,3.0,3.0,7.3097,3,slow,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-07-08,2025-07-08,2025-07-08,3.0,3.0,7.3723,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-07-11,2025-07-11,2025-07-11,2.0,2.0,5.9742,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-08-12,2025-08-12,2025-08-12,3.0,3.0,3.6861,1,sudden,adaptive_short_history
+Obotrita,neural_adaptive_hybrid,2025-12-21,2025-12-23,2025-12-21,3.0,3.0,5.8492,2,sudden,adaptive_short_history
+One Divides into Two,neural_adaptive_hybrid,2023-03-25,2023-03-25,2023-03-25,20.0,3.2286,3.927,1,sudden,cnn_forecast
+One Divides into Two,neural_adaptive_hybrid,2023-07-11,2023-07-11,2023-07-11,51.0,5.2875,4.2181,1,sudden,cnn_forecast
+One Divides into Two,neural_adaptive_hybrid,2023-12-08,2023-12-08,2023-12-08,35.0,4.164,4.0755,1,sudden,cnn_forecast
+One Divides into Two,neural_adaptive_hybrid,2024-07-26,2024-07-27,2024-07-26,90.0,11.9999,7.1056,2,sudden,cnn_forecast
+One Divides into Two,neural_adaptive_hybrid,2025-02-12,2025-02-12,2025-02-12,67.0,6.6109,4.3517,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2023-01-24,2023-01-24,2023-01-24,575.0,2.1456,4.0492,1,sudden,adaptive_short_history
+Original position,neural_adaptive_hybrid,2023-02-23,2023-02-23,2023-02-23,961.0,3.211,6.0485,1,sudden,adaptive_short_history
+Original position,neural_adaptive_hybrid,2023-03-26,2023-03-26,2023-03-26,575.0,1.9345,4.4789,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2023-06-16,2023-06-16,2023-06-16,855.0,3.0361,5.8121,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2023-08-17,2023-08-17,2023-08-17,334.0,1.526,3.8564,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2023-11-13,2023-11-13,2023-11-13,549.0,2.183,5.0259,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2024-03-21,2024-03-21,2024-03-21,568.0,2.102,4.0279,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2024-07-13,2024-07-13,2024-07-13,431.0,1.8205,4.7002,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2024-09-02,2024-09-03,2024-09-03,739.0,3.4015,7.8412,2,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2024-09-15,2024-09-15,2024-09-15,506.0,2.4186,5.2131,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2025-01-29,2025-01-29,2025-01-29,504.0,2.5643,3.5526,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2025-03-12,2025-03-12,2025-03-12,623.0,2.7958,6.6906,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2025-03-29,2025-03-29,2025-03-29,605.0,2.8038,6.793,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2025-04-24,2025-04-24,2025-04-24,912.0,4.0428,7.3858,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2025-08-17,2025-08-17,2025-08-17,339.0,2.5195,5.6608,1,sudden,cnn_forecast
+Original position,neural_adaptive_hybrid,2025-10-22,2025-10-22,2025-10-22,343.0,2.1459,4.1041,1,sudden,cnn_forecast
+Outline of biochemistry,neural_adaptive_hybrid,2023-11-13,2023-11-13,2023-11-13,83.0,3.017,4.1443,1,sudden,cnn_forecast
+Outline of green politics,neural_adaptive_hybrid,2023-07-24,2023-07-25,2023-07-25,59.0,4.9433,4.1567,2,sudden,cnn_forecast
+Outline of green politics,neural_adaptive_hybrid,2024-05-30,2024-05-30,2024-05-30,52.0,4.4001,4.1206,1,sudden,cnn_forecast
+Outline of green politics,neural_adaptive_hybrid,2025-11-08,2025-11-10,2025-11-08,74.0,10.5837,5.8432,2,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2023-01-16,2023-01-16,2023-01-16,1525.0,2.2392,3.9065,1,sudden,adaptive_short_history
+Palmyra,neural_adaptive_hybrid,2023-03-20,2023-03-20,2023-03-20,1399.0,1.828,5.0294,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2023-05-13,2023-05-13,2023-05-13,1369.0,1.9394,4.9855,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2023-07-17,2023-07-17,2023-07-17,1796.0,2.4698,6.5278,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2023-10-26,2023-10-26,2023-10-26,1467.0,1.8912,4.3853,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2024-01-01,2024-01-01,2024-01-01,1116.0,1.5986,4.1824,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2024-01-07,2024-01-07,2024-01-07,1512.0,2.1897,6.128,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2024-03-27,2024-03-27,2024-03-27,1411.0,1.8345,4.6129,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2024-04-01,2024-04-01,2024-04-01,1250.0,1.5918,3.6251,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2024-06-30,2024-06-30,2024-06-30,1017.0,1.5139,3.8367,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2024-11-20,2024-11-21,2024-11-20,2537.0,3.2185,6.1562,2,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2024-11-30,2024-12-01,2024-11-30,1585.0,2.0373,3.6296,2,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2024-12-06,2024-12-11,2024-12-07,9966.0,11.9506,11.4731,6,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2025-04-21,2025-04-21,2025-04-21,1612.0,2.09,5.4591,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2025-07-04,2025-07-04,2025-07-04,1129.0,1.6604,4.5016,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2025-09-12,2025-09-12,2025-09-12,989.0,1.6204,3.9857,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2025-09-28,2025-09-28,2025-09-28,2178.0,3.518,8.8224,1,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2025-12-13,2025-12-16,2025-12-13,5247.0,9.2785,15.8708,4,sudden,cnn_forecast
+Palmyra,neural_adaptive_hybrid,2025-12-20,2025-12-20,2025-12-20,2201.0,3.4254,9.0213,1,sudden,cnn_forecast
+"Pasirpanjang, Indonesia",neural_adaptive_hybrid,2023-10-09,2023-10-09,2023-10-09,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Paul Feyerabend,neural_adaptive_hybrid,2023-02-07,2023-02-07,2023-02-07,386.0,1.8941,3.6563,1,sudden,adaptive_short_history
+Paul Feyerabend,neural_adaptive_hybrid,2023-09-21,2023-09-21,2023-09-21,1362.0,6.5855,12.6448,1,sudden,cnn_forecast
+Paul Feyerabend,neural_adaptive_hybrid,2024-01-12,2024-01-14,2024-01-13,543.0,2.7417,7.0587,3,sudden,cnn_forecast
+Paul Feyerabend,neural_adaptive_hybrid,2024-03-28,2024-03-28,2024-03-28,386.0,1.7618,4.1365,1,sudden,cnn_forecast
+Paul Feyerabend,neural_adaptive_hybrid,2024-12-03,2024-12-04,2024-12-03,553.0,3.0314,6.4825,2,sudden,cnn_forecast
+Paul Feyerabend,neural_adaptive_hybrid,2025-01-13,2025-01-13,2025-01-13,617.0,3.2123,6.5924,1,sudden,cnn_forecast
+Paul Feyerabend,neural_adaptive_hybrid,2025-06-01,2025-06-01,2025-06-01,337.0,1.9041,4.3377,1,sudden,cnn_forecast
+Personal record,neural_adaptive_hybrid,2023-03-05,2023-03-05,2023-03-05,51.0,2.624,5.1828,1,sudden,cnn_forecast
+Personal record,neural_adaptive_hybrid,2023-03-21,2023-03-21,2023-03-21,48.0,2.1177,3.5918,1,sudden,cnn_forecast
+Personal record,neural_adaptive_hybrid,2023-08-22,2023-08-22,2023-08-22,51.0,2.777,3.9248,1,sudden,cnn_forecast
+Personal record,neural_adaptive_hybrid,2023-10-08,2023-10-08,2023-10-08,144.0,6.8746,5.8993,1,sudden,cnn_forecast
+Personal record,neural_adaptive_hybrid,2024-08-02,2024-08-09,2024-08-05,137.0,7.1969,7.4582,8,slow,cnn_forecast
+Petroleum geologist,neural_adaptive_hybrid,2023-12-20,2023-12-20,2023-12-20,46.0,2.7344,3.9231,1,sudden,cnn_forecast
+Petroleum geologist,neural_adaptive_hybrid,2025-12-29,2025-12-31,2025-12-29,106.0,8.2439,6.0421,3,sudden,cnn_forecast
+PhySH,neural_adaptive_hybrid,2025-08-09,2025-08-09,2025-08-09,8.0,3.3331,3.8223,1,sudden,cnn_forecast
+Policy monitoring,neural_adaptive_hybrid,2023-05-22,2023-05-22,2023-05-22,234.0,8.7106,3.6386,1,sudden,cnn_forecast
+Policy monitoring,neural_adaptive_hybrid,2025-02-26,2025-02-26,2025-02-26,45.0,8.7371,3.5057,1,sudden,cnn_forecast
+Political linguistics,neural_adaptive_hybrid,2023-08-14,2023-08-17,2023-08-14,83.0,3.3586,4.5243,3,sudden,cnn_forecast
+Political linguistics,neural_adaptive_hybrid,2024-01-31,2024-01-31,2024-01-31,154.0,3.8782,4.4196,1,sudden,cnn_forecast
+Political linguistics,neural_adaptive_hybrid,2024-07-20,2024-07-20,2024-07-20,112.0,3.296,3.8747,1,sudden,cnn_forecast
+Positivism,neural_adaptive_hybrid,2023-08-22,2023-08-22,2023-08-22,1187.0,1.6509,4.0796,1,sudden,cnn_forecast
+Positivism,neural_adaptive_hybrid,2024-07-19,2024-07-19,2024-07-19,2178.0,3.0945,8.6674,1,sudden,cnn_forecast
+Positivism,neural_adaptive_hybrid,2024-08-25,2024-08-25,2024-08-25,1356.0,1.9393,4.9185,1,sudden,cnn_forecast
+Positivism,neural_adaptive_hybrid,2025-06-19,2025-06-19,2025-06-19,2571.0,4.3007,10.5847,1,sudden,cnn_forecast
+Positivism,neural_adaptive_hybrid,2025-08-31,2025-08-31,2025-08-31,857.0,1.6206,3.5039,1,sudden,cnn_forecast
+Positivism,neural_adaptive_hybrid,2025-11-16,2025-11-18,2025-11-17,1249.0,1.8119,4.3353,3,sudden,cnn_forecast
+Positivism,neural_adaptive_hybrid,2025-11-25,2025-11-25,2025-11-25,1414.0,1.9228,4.092,1,sudden,cnn_forecast
+Power struggle,neural_adaptive_hybrid,2023-04-09,2023-04-09,2023-04-09,11.0,5.5,3.92,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2023-01-08,2023-01-08,2023-01-08,4.0,4.0,6.2675,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2023-01-11,2023-01-11,2023-01-11,2.0,2.0,4.0288,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2023-01-15,2023-01-17,2023-01-15,3.0,3.0,6.8287,2,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2023-01-23,2023-01-23,2023-01-23,3.0,3.0,7.3097,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2023-02-22,2023-02-23,2023-02-23,4.0,4.0,6.7159,2,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2023-03-11,2023-03-11,2023-03-11,3.0,3.0,5.7293,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2023-10-22,2023-10-22,2023-10-22,33.0,33.0,4.138,1,sudden,cnn_forecast
+Prague Open,neural_adaptive_hybrid,2023-11-06,2023-11-06,2023-11-06,4.0,4.0,6.5462,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2023-11-13,2023-11-18,2023-11-13,6.0,6.0,7.8781,4,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-03-07,2024-03-07,2024-03-07,7.0,7.0,7.3408,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-05-24,2024-05-24,2024-05-24,2.0,2.0,5.8424,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-06-06,2024-06-06,2024-06-06,4.0,4.0,8.0779,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-07-04,2024-07-04,2024-07-04,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-07-07,2024-07-08,2024-07-07,2.0,2.0,4.7832,2,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-09-29,2024-09-29,2024-09-29,2.0,2.0,4.795,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-10-17,2024-10-17,2024-10-17,2.0,2.0,4.0288,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-10-22,2024-10-22,2024-10-22,4.0,4.0,7.8073,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-10-28,2024-10-28,2024-10-28,4.0,4.0,6.598,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-11-18,2024-11-18,2024-11-18,3.0,3.0,6.2025,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-11-30,2024-11-30,2024-11-30,2.0,2.0,5.8424,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2024-12-29,2024-12-29,2024-12-29,2.0,2.0,4.8563,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2025-01-09,2025-01-09,2025-01-09,2.0,2.0,4.9884,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2025-01-16,2025-01-16,2025-01-16,2.0,2.0,4.0208,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2025-05-23,2025-05-25,2025-05-25,4.0,4.0,6.4255,2,slow,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2025-09-20,2025-09-20,2025-09-20,8.0,8.0,7.8817,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2025-11-07,2025-11-07,2025-11-07,3.0,3.0,3.6557,1,sudden,adaptive_short_history
+Prague Open,neural_adaptive_hybrid,2025-12-27,2025-12-29,2025-12-27,7.0,7.0,6.3525,2,sudden,adaptive_short_history
+Pre-Columbian transoceanic contact theories,neural_adaptive_hybrid,2023-04-06,2023-04-25,2023-04-12,410.0,12.0001,10.5742,20,slow,cnn_forecast
+Pre-Columbian transoceanic contact theories,neural_adaptive_hybrid,2023-10-10,2023-10-10,2023-10-10,644.0,1.9883,4.5047,1,sudden,cnn_forecast
+Pre-Columbian transoceanic contact theories,neural_adaptive_hybrid,2023-10-25,2023-10-25,2023-10-25,773.0,2.342,5.8315,1,sudden,cnn_forecast
+Pre-Columbian transoceanic contact theories,neural_adaptive_hybrid,2023-11-27,2023-11-27,2023-11-27,614.0,1.774,3.6657,1,sudden,cnn_forecast
+Pre-Columbian transoceanic contact theories,neural_adaptive_hybrid,2024-02-13,2024-02-13,2024-02-13,1507.0,4.3545,9.7236,1,sudden,cnn_forecast
+Pre-Columbian transoceanic contact theories,neural_adaptive_hybrid,2024-05-01,2024-05-01,2024-05-01,539.0,1.575,3.9189,1,sudden,cnn_forecast
+Pre-Columbian transoceanic contact theories,neural_adaptive_hybrid,2025-02-13,2025-02-13,2025-02-13,1045.0,2.9603,7.6704,1,sudden,cnn_forecast
+Preference test,neural_adaptive_hybrid,2023-11-01,2023-11-02,2023-11-01,43.0,19.6145,6.075,2,sudden,cnn_forecast
+Preference test,neural_adaptive_hybrid,2024-02-25,2024-02-25,2024-02-25,9.0,9.0,7.5326,1,sudden,adaptive_short_history
+Presidency of Nicolás Maduro,neural_adaptive_hybrid,2023-09-24,2023-09-24,2023-09-24,50.0,2.3299,3.6704,1,sudden,cnn_forecast
+Presidency of Nicolás Maduro,neural_adaptive_hybrid,2023-12-04,2023-12-07,2023-12-04,200.0,5.4323,5.7506,4,sudden,cnn_forecast
+Presidency of Nicolás Maduro,neural_adaptive_hybrid,2024-07-26,2024-08-05,2024-07-29,2415.0,64.6539,14.317,11,slow,cnn_forecast
+Presidency of Nicolás Maduro,neural_adaptive_hybrid,2024-10-12,2024-10-12,2024-10-12,216.0,4.1224,4.1876,1,sudden,cnn_forecast
+Presidency of Nicolás Maduro,neural_adaptive_hybrid,2025-01-07,2025-01-14,2025-01-10,372.0,11.6559,10.2091,7,slow,cnn_forecast
+Presidency of Nicolás Maduro,neural_adaptive_hybrid,2025-08-08,2025-08-08,2025-08-08,23.0,3.5873,4.1268,1,sudden,cnn_forecast
+Presidency of Nicolás Maduro,neural_adaptive_hybrid,2025-10-10,2025-10-10,2025-10-10,174.0,15.9068,4.1429,1,sudden,cnn_forecast
+Protoscience,neural_adaptive_hybrid,2025-03-08,2025-03-08,2025-03-08,141.0,2.0203,3.6436,1,sudden,cnn_forecast
+Qualies,neural_adaptive_hybrid,2025-05-31,2025-05-31,2025-05-31,2.0,2.0,5.0342,1,sudden,adaptive_short_history
+Qualies,neural_adaptive_hybrid,2025-08-15,2025-08-15,2025-08-15,2.0,2.0,5.0342,1,sudden,adaptive_short_history
+Qualies,neural_adaptive_hybrid,2025-08-27,2025-08-27,2025-08-27,2.0,2.0,4.7832,1,sudden,adaptive_short_history
+Qualies,neural_adaptive_hybrid,2025-10-03,2025-10-03,2025-10-03,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+Quneitra,neural_adaptive_hybrid,2023-02-06,2023-02-06,2023-02-06,227.0,2.8008,4.2715,1,sudden,adaptive_short_history
+Quneitra,neural_adaptive_hybrid,2023-04-09,2023-04-09,2023-04-09,166.0,2.0757,3.9602,1,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2023-10-07,2023-10-20,2023-10-09,810.0,10.6889,14.4834,14,slow,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2024-03-28,2024-03-30,2024-03-29,245.0,2.4821,6.7616,3,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2024-04-03,2024-04-03,2024-04-03,161.0,1.5607,3.5697,1,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2024-04-13,2024-04-14,2024-04-14,222.0,2.1399,5.5009,2,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2024-07-27,2024-07-31,2024-07-28,611.0,6.6881,8.8368,5,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2024-09-30,2024-10-01,2024-10-01,307.0,3.0955,3.9109,2,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2024-12-05,2024-12-18,2024-12-08,10679.0,78.269,9.8824,14,slow,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2025-02-25,2025-02-26,2025-02-25,485.0,2.2419,4.0638,2,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2025-06-05,2025-06-05,2025-06-05,307.0,2.242,4.8502,1,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2025-06-14,2025-06-14,2025-06-14,237.0,1.743,3.6966,1,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2025-06-17,2025-06-18,2025-06-18,275.0,1.8583,3.8786,2,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2025-07-16,2025-07-18,2025-07-17,662.0,3.78,5.4706,3,sudden,cnn_forecast
+Quneitra,neural_adaptive_hybrid,2025-12-09,2025-12-10,2025-12-10,274.0,1.9648,4.4055,2,sudden,cnn_forecast
+Radical Psychology Network,neural_adaptive_hybrid,2023-07-14,2023-07-14,2023-07-14,7.0,5.9247,3.5299,1,sudden,adaptive_short_history
+Radical Psychology Network,neural_adaptive_hybrid,2023-12-04,2023-12-04,2023-12-04,5.0,5.0,6.4005,1,sudden,adaptive_short_history
+Radical Psychology Network,neural_adaptive_hybrid,2023-12-09,2023-12-09,2023-12-09,3.0,3.0,3.7432,1,sudden,adaptive_short_history
+Radical Psychology Network,neural_adaptive_hybrid,2024-06-16,2024-06-16,2024-06-16,13.0,8.9686,5.1372,1,sudden,adaptive_short_history
+Radical Psychology Network,neural_adaptive_hybrid,2024-09-09,2024-09-09,2024-09-09,5.0,5.0,5.9528,1,sudden,adaptive_short_history
+Radical Psychology Network,neural_adaptive_hybrid,2024-10-06,2024-10-06,2024-10-06,6.0,6.0,3.9055,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-02-25,2023-02-25,2023-02-25,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-04-15,2023-04-15,2023-04-15,4.0,4.0,8.6915,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-04-29,2023-04-29,2023-04-29,2.0,2.0,4.0648,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-08-25,2023-08-25,2023-08-25,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-08-28,2023-08-30,2023-08-28,3.0,3.0,6.3525,2,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-12-04,2023-12-04,2023-12-04,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-12-07,2023-12-07,2023-12-07,2.0,2.0,4.7832,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-12-13,2023-12-13,2023-12-13,2.0,2.0,5.4116,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2023-12-20,2023-12-22,2023-12-20,2.0,2.0,5.8424,2,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2024-04-23,2024-04-23,2024-04-23,3.0,3.0,6.0358,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2024-07-08,2024-07-08,2024-07-08,2.0,2.0,4.6354,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2024-10-13,2024-10-13,2024-10-13,3.0,3.0,5.8492,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2024-10-17,2024-10-17,2024-10-17,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2024-10-23,2024-10-24,2024-10-24,3.0,3.0,6.0349,2,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2024-11-07,2024-11-07,2024-11-07,3.0,3.0,4.7237,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2024-11-11,2024-11-11,2024-11-11,2.0,2.0,4.9153,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2025-01-13,2025-01-13,2025-01-13,3.0,3.0,5.8492,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2025-01-18,2025-01-18,2025-01-18,2.0,2.0,5.2398,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2025-04-16,2025-04-16,2025-04-16,2.0,2.0,4.7287,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2025-08-07,2025-08-07,2025-08-07,2.0,2.0,4.0288,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2025-11-14,2025-11-14,2025-11-14,5.0,4.0141,5.7051,1,sudden,adaptive_short_history
+Rational economic exchange,neural_adaptive_hybrid,2025-11-28,2025-11-28,2025-11-28,2.0,2.0,4.9153,1,sudden,adaptive_short_history
+Recovery effect,neural_adaptive_hybrid,2024-04-23,2024-04-23,2024-04-23,14.0,3.8904,4.3101,1,sudden,adaptive_short_history
+Recovery effect,neural_adaptive_hybrid,2025-03-13,2025-03-13,2025-03-13,28.0,6.5746,4.8685,1,sudden,cnn_forecast
+Reebok Human Rights Award,neural_adaptive_hybrid,2023-02-03,2023-02-03,2023-02-03,91.0,16.2335,3.6817,1,sudden,adaptive_short_history
+Reebok Human Rights Award,neural_adaptive_hybrid,2023-03-05,2023-03-05,2023-03-05,263.0,34.5245,8.2398,1,sudden,cnn_forecast
+Reebok Human Rights Award,neural_adaptive_hybrid,2023-06-01,2023-06-02,2023-06-02,58.0,7.0932,4.6573,2,sudden,cnn_forecast
+Reebok Human Rights Award,neural_adaptive_hybrid,2023-06-21,2023-06-21,2023-06-21,43.0,4.957,3.6799,1,sudden,cnn_forecast
+Reebok Human Rights Award,neural_adaptive_hybrid,2023-09-18,2023-09-19,2023-09-18,97.0,19.7718,6.7346,2,sudden,cnn_forecast
+Reebok Human Rights Award,neural_adaptive_hybrid,2023-11-21,2023-11-21,2023-11-21,41.0,7.3962,4.4223,1,sudden,cnn_forecast
+Reebok Human Rights Award,neural_adaptive_hybrid,2023-12-01,2023-12-01,2023-12-01,37.0,6.3776,3.5273,1,sudden,cnn_forecast
+Reebok Human Rights Award,neural_adaptive_hybrid,2024-01-04,2024-01-04,2024-01-04,64.0,10.331,4.9507,1,sudden,cnn_forecast
+Replicate (biology),neural_adaptive_hybrid,2023-03-13,2023-03-14,2023-03-13,16.0,1.7928,4.6192,2,sudden,cnn_forecast
+Replicate (biology),neural_adaptive_hybrid,2025-10-23,2025-10-23,2025-10-23,35.0,6.3902,4.0365,1,sudden,cnn_forecast
+Reproducibility,neural_adaptive_hybrid,2023-08-01,2023-08-03,2023-08-03,410.0,2.2813,4.2215,3,slow,cnn_forecast
+Reproducibility,neural_adaptive_hybrid,2025-04-30,2025-05-01,2025-04-30,248.0,1.9794,4.0537,2,sudden,cnn_forecast
+Reproducibility,neural_adaptive_hybrid,2025-10-25,2025-10-25,2025-10-25,432.0,3.4418,6.7901,1,sudden,cnn_forecast
+Reproducibility,neural_adaptive_hybrid,2025-11-24,2025-11-24,2025-11-24,298.0,2.174,4.3166,1,sudden,cnn_forecast
+Respect agenda,neural_adaptive_hybrid,2025-03-05,2025-03-05,2025-03-05,5.0,2.9619,4.7527,1,sudden,cnn_forecast
+Respect agenda,neural_adaptive_hybrid,2025-05-04,2025-05-05,2025-05-04,28.0,21.35,6.0031,2,sudden,cnn_forecast
+Respect agenda,neural_adaptive_hybrid,2025-11-18,2025-11-18,2025-11-18,61.0,25.3438,5.0322,1,sudden,cnn_forecast
+Roadwalking,neural_adaptive_hybrid,2023-02-05,2023-02-05,2023-02-05,4.0,3.2965,3.6461,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2023-04-09,2023-04-11,2023-04-11,5.0,5.0,8.0166,2,slow,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2023-06-15,2023-06-15,2023-06-15,4.0,4.0,5.7899,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2023-08-17,2023-08-18,2023-08-17,2.0,2.0,4.7832,2,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-04-26,2024-04-26,2024-04-26,2.0,2.0,3.9042,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-04-30,2024-04-30,2024-04-30,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-05-05,2024-05-06,2024-05-05,2.0,2.0,5.5576,2,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-07-14,2024-07-15,2024-07-15,3.0,3.0,6.941,2,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-08-27,2024-08-27,2024-08-27,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-08-31,2024-08-31,2024-08-31,4.0,4.0,7.375,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-09-03,2024-09-03,2024-09-03,2.0,2.0,4.2635,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-09-23,2024-09-23,2024-09-23,2.0,2.0,4.8563,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-10-04,2024-10-04,2024-10-04,2.0,2.0,6.0854,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-10-18,2024-10-18,2024-10-18,3.0,3.0,5.3985,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-10-23,2024-10-23,2024-10-23,6.0,6.0,7.6582,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-10-28,2024-10-29,2024-10-28,2.0,2.0,5.5576,2,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-11-02,2024-11-02,2024-11-02,2.0,2.0,5.7928,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-11-08,2024-11-08,2024-11-08,2.0,2.0,4.9597,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-11-14,2024-11-14,2024-11-14,3.0,3.0,7.8697,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-11-17,2024-11-17,2024-11-17,2.0,2.0,6.3116,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2024-12-13,2024-12-13,2024-12-13,18.0,18.0,11.4663,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2025-03-07,2025-03-07,2025-03-07,2.0,2.0,5.3293,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2025-03-10,2025-03-10,2025-03-10,5.0,5.0,9.0641,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2025-03-17,2025-03-17,2025-03-17,2.0,2.0,5.9329,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2025-04-23,2025-04-23,2025-04-23,5.0,5.0,8.3859,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2025-05-06,2025-05-06,2025-05-06,2.0,2.0,5.9742,1,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2025-05-13,2025-05-14,2025-05-13,2.0,2.0,5.0899,2,sudden,adaptive_short_history
+Roadwalking,neural_adaptive_hybrid,2025-09-13,2025-09-13,2025-09-13,2.0,2.0,6.1805,1,sudden,adaptive_short_history
+Row (weight-lifting),neural_adaptive_hybrid,2024-06-01,2024-06-01,2024-06-01,114.0,6.5585,7.0993,1,sudden,cnn_forecast
+Row (weight-lifting),neural_adaptive_hybrid,2025-01-02,2025-01-02,2025-01-02,48.0,1.9322,3.5002,1,sudden,cnn_forecast
+Row (weight-lifting),neural_adaptive_hybrid,2025-04-17,2025-04-17,2025-04-17,70.0,2.9496,6.007,1,sudden,cnn_forecast
+Row (weight-lifting),neural_adaptive_hybrid,2025-04-28,2025-04-28,2025-04-28,53.0,2.2024,4.6364,1,sudden,cnn_forecast
+Row (weight-lifting),neural_adaptive_hybrid,2025-05-04,2025-05-04,2025-05-04,50.0,2.1701,4.1426,1,sudden,cnn_forecast
+Runner,neural_adaptive_hybrid,2023-02-03,2023-02-03,2023-02-03,56.0,7.6419,5.3622,1,sudden,adaptive_short_history
+Runner,neural_adaptive_hybrid,2023-03-06,2023-03-06,2023-03-06,10.0,1.6128,4.8686,1,sudden,cnn_forecast
+Runner,neural_adaptive_hybrid,2023-03-09,2023-03-09,2023-03-09,43.0,7.0321,6.7177,1,sudden,cnn_forecast
+Runner,neural_adaptive_hybrid,2023-09-24,2023-09-24,2023-09-24,43.0,8.7112,4.2049,1,sudden,cnn_forecast
+Runner,neural_adaptive_hybrid,2023-12-22,2023-12-22,2023-12-22,44.0,8.8585,3.5506,1,sudden,cnn_forecast
+Runner,neural_adaptive_hybrid,2024-05-20,2024-05-20,2024-05-20,46.0,8.1186,4.3657,1,sudden,cnn_forecast
+Runner,neural_adaptive_hybrid,2024-09-05,2024-09-06,2024-09-05,70.0,14.9592,6.9079,2,sudden,cnn_forecast
+Runner,neural_adaptive_hybrid,2025-06-04,2025-06-04,2025-06-04,180.0,27.6295,7.1494,1,sudden,cnn_forecast
+Side out scoring,neural_adaptive_hybrid,2025-05-02,2025-05-04,2025-05-04,5.0,5.0,5.0342,2,slow,adaptive_short_history
+Siege mentality,neural_adaptive_hybrid,2023-01-26,2023-01-26,2023-01-26,200.0,3.4248,5.5894,1,sudden,adaptive_short_history
+Siege mentality,neural_adaptive_hybrid,2023-04-24,2023-04-24,2023-04-24,131.0,2.2094,4.8108,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2023-05-19,2023-05-19,2023-05-19,112.0,1.8068,3.659,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2023-05-29,2023-06-01,2023-05-31,503.0,7.6812,12.2592,4,slow,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2023-07-22,2023-07-22,2023-07-22,137.0,2.256,3.5918,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2023-07-30,2023-07-30,2023-07-30,184.0,3.3172,5.7408,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2023-10-25,2023-10-25,2023-10-25,178.0,2.4135,4.8485,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2024-02-27,2024-02-27,2024-02-27,106.0,1.6766,3.8227,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2024-05-03,2024-05-03,2024-05-03,127.0,1.9188,4.0432,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2024-09-29,2024-09-29,2024-09-29,96.0,1.7369,3.8615,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2025-01-02,2025-01-02,2025-01-02,123.0,2.0845,3.7295,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2025-01-24,2025-01-24,2025-01-24,147.0,2.4509,3.804,1,sudden,cnn_forecast
+Siege mentality,neural_adaptive_hybrid,2025-08-18,2025-08-18,2025-08-18,113.0,2.1011,4.3973,1,sudden,cnn_forecast
+Social protection,neural_adaptive_hybrid,2025-04-23,2025-04-23,2025-04-23,79.0,2.167,3.7677,1,sudden,cnn_forecast
+Social union,neural_adaptive_hybrid,2023-02-27,2023-02-27,2023-02-27,5.0,5.0,7.56,1,sudden,adaptive_short_history
+Social union,neural_adaptive_hybrid,2023-06-12,2023-06-12,2023-06-12,4.0,4.0,4.0996,1,sudden,adaptive_short_history
+Social union,neural_adaptive_hybrid,2023-12-16,2023-12-16,2023-12-16,2.0,1.8176,7.6955,1,sudden,cnn_forecast
+Social union,neural_adaptive_hybrid,2023-12-22,2023-12-23,2023-12-22,2.0,2.0,7.9813,2,sudden,cnn_forecast
+Social union,neural_adaptive_hybrid,2023-12-27,2023-12-27,2023-12-27,2.0,2.0,3.7812,1,sudden,cnn_forecast
+Social union,neural_adaptive_hybrid,2025-05-01,2025-05-01,2025-05-01,2.0,2.0,4.9132,1,sudden,adaptive_short_history
+Social union,neural_adaptive_hybrid,2025-05-05,2025-05-05,2025-05-05,2.0,2.0,5.8424,1,sudden,adaptive_short_history
+Social union,neural_adaptive_hybrid,2025-10-21,2025-10-21,2025-10-21,5.0,5.0,4.9531,1,sudden,adaptive_short_history
+Soil liquefaction,neural_adaptive_hybrid,2023-01-23,2023-01-24,2023-01-23,729.0,2.5139,4.7427,2,sudden,adaptive_short_history
+Soil liquefaction,neural_adaptive_hybrid,2023-02-06,2023-02-12,2023-02-06,3027.0,9.6472,9.6906,7,sudden,adaptive_short_history
+Soil liquefaction,neural_adaptive_hybrid,2023-06-04,2023-06-04,2023-06-04,574.0,1.9968,4.3723,1,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2023-08-13,2023-08-14,2023-08-13,491.0,1.9628,5.6939,2,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2023-09-04,2023-09-05,2023-09-04,693.0,2.4886,5.8558,2,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2023-09-09,2023-09-10,2023-09-10,622.0,2.1724,5.3507,2,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2023-09-21,2023-09-21,2023-09-21,655.0,2.0485,4.0014,1,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2023-12-27,2023-12-27,2023-12-27,781.0,2.4644,6.5587,1,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2024-01-01,2024-01-03,2024-01-01,1756.0,5.4142,11.7977,3,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2024-04-03,2024-04-06,2024-04-05,1397.0,3.7768,6.1439,3,slow,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2024-08-08,2024-08-08,2024-08-08,375.0,1.5791,3.5082,1,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2024-12-05,2024-12-05,2024-12-05,459.0,1.8657,4.1202,1,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2024-12-26,2024-12-26,2024-12-26,384.0,1.6181,4.0177,1,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2025-03-28,2025-04-01,2025-03-28,5359.0,22.0966,20.2539,5,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2025-06-03,2025-06-03,2025-06-03,443.0,2.0255,5.5533,1,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2025-07-30,2025-08-03,2025-07-30,2107.0,11.4939,15.5574,4,sudden,cnn_forecast
+Soil liquefaction,neural_adaptive_hybrid,2025-12-08,2025-12-09,2025-12-08,455.0,2.3752,5.6534,2,sudden,cnn_forecast
+Solubility table,neural_adaptive_hybrid,2024-04-10,2024-04-11,2024-04-10,1055.0,3.4048,3.8045,2,sudden,cnn_forecast
+Solubility table,neural_adaptive_hybrid,2024-04-15,2024-04-16,2024-04-16,1175.0,3.2955,3.817,2,sudden,cnn_forecast
+Sportradar,neural_adaptive_hybrid,2023-06-12,2023-06-12,2023-06-12,239.0,3.3447,3.8492,1,sudden,cnn_forecast
+Sportradar,neural_adaptive_hybrid,2024-08-12,2024-08-12,2024-08-12,367.0,5.5364,5.5848,1,sudden,cnn_forecast
+Sportradar,neural_adaptive_hybrid,2025-03-19,2025-03-19,2025-03-19,171.0,2.1317,3.6155,1,sudden,cnn_forecast
+Sportradar,neural_adaptive_hybrid,2025-04-01,2025-04-01,2025-04-01,173.0,2.1906,4.0714,1,sudden,cnn_forecast
+Sportradar,neural_adaptive_hybrid,2025-08-12,2025-08-12,2025-08-12,200.0,2.66,4.1905,1,sudden,cnn_forecast
+Sports biomechanics,neural_adaptive_hybrid,2023-03-09,2023-03-09,2023-03-09,72.0,2.2894,3.5687,1,sudden,cnn_forecast
+Sports biomechanics,neural_adaptive_hybrid,2024-08-29,2024-08-29,2024-08-29,81.0,2.93,3.519,1,sudden,cnn_forecast
+Sports biomechanics,neural_adaptive_hybrid,2025-04-24,2025-04-25,2025-04-25,78.0,3.6749,4.5897,2,sudden,cnn_forecast
+Sports biomechanics,neural_adaptive_hybrid,2025-11-19,2025-11-19,2025-11-19,92.0,5.0523,5.6532,1,sudden,cnn_forecast
+Sports periodization,neural_adaptive_hybrid,2023-03-12,2023-03-12,2023-03-12,479.0,3.815,7.8191,1,sudden,cnn_forecast
+Sports periodization,neural_adaptive_hybrid,2024-03-07,2024-03-08,2024-03-07,305.0,2.0866,4.501,2,sudden,cnn_forecast
+Sports periodization,neural_adaptive_hybrid,2024-03-11,2024-03-11,2024-03-11,294.0,1.9125,3.8678,1,sudden,cnn_forecast
+Sports periodization,neural_adaptive_hybrid,2024-07-16,2024-07-16,2024-07-16,313.0,2.6045,5.9593,1,sudden,cnn_forecast
+Sports periodization,neural_adaptive_hybrid,2025-11-20,2025-11-20,2025-11-20,129.0,1.961,4.0527,1,sudden,cnn_forecast
+State socialism,neural_adaptive_hybrid,2023-03-19,2023-03-20,2023-03-19,358.0,2.4977,6.0616,2,sudden,cnn_forecast
+State socialism,neural_adaptive_hybrid,2023-07-08,2023-07-08,2023-07-08,196.0,1.5158,3.5825,1,sudden,cnn_forecast
+State socialism,neural_adaptive_hybrid,2024-08-20,2024-08-20,2024-08-20,212.0,1.7315,3.6904,1,sudden,cnn_forecast
+State socialism,neural_adaptive_hybrid,2024-12-28,2024-12-28,2024-12-28,344.0,2.3464,4.0902,1,sudden,cnn_forecast
+State socialism,neural_adaptive_hybrid,2025-06-25,2025-06-25,2025-06-25,214.0,1.9862,5.218,1,sudden,cnn_forecast
+State socialism,neural_adaptive_hybrid,2025-08-18,2025-08-18,2025-08-18,179.0,1.585,3.604,1,sudden,cnn_forecast
+State socialism,neural_adaptive_hybrid,2025-08-25,2025-08-25,2025-08-25,203.0,1.7999,4.4571,1,sudden,cnn_forecast
+State socialism,neural_adaptive_hybrid,2025-11-05,2025-11-05,2025-11-05,341.0,2.4612,5.7175,1,sudden,cnn_forecast
+Statolatry,neural_adaptive_hybrid,2023-03-09,2023-03-09,2023-03-09,25.0,1.9861,3.5059,1,sudden,cnn_forecast
+Statolatry,neural_adaptive_hybrid,2024-03-14,2024-03-14,2024-03-14,72.0,5.2772,5.3678,1,sudden,cnn_forecast
+Statolatry,neural_adaptive_hybrid,2025-11-26,2025-11-27,2025-11-26,188.0,8.6586,7.3425,2,sudden,cnn_forecast
+Steven N. Goodman,neural_adaptive_hybrid,2023-02-22,2023-02-22,2023-02-22,20.0,2.5,4.3069,1,sudden,adaptive_short_history
+Steven N. Goodman,neural_adaptive_hybrid,2023-03-13,2023-03-14,2023-03-13,46.0,5.3504,9.9011,2,sudden,cnn_forecast
+Steven N. Goodman,neural_adaptive_hybrid,2024-03-03,2024-03-04,2024-03-03,368.0,22.1474,12.5295,2,sudden,cnn_forecast
+Steven N. Goodman,neural_adaptive_hybrid,2024-08-20,2024-08-21,2024-08-20,88.0,7.2978,5.7596,2,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2023-04-19,2023-04-21,2023-04-21,40.0,2.5423,3.6412,2,slow,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2023-04-28,2023-04-28,2023-04-28,62.0,3.613,3.885,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2023-05-17,2023-05-17,2023-05-17,447.0,17.3941,4.3441,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2023-06-23,2023-06-23,2023-06-23,1182.0,18.6011,4.7164,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2023-08-17,2023-08-17,2023-08-17,525.0,9.4669,4.0993,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2024-01-09,2024-01-09,2024-01-09,78.0,3.5293,3.9123,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2024-03-25,2024-03-25,2024-03-25,99.0,3.7011,3.785,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2024-05-21,2024-05-22,2024-05-22,162.0,4.8862,4.7561,2,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2024-06-26,2024-06-27,2024-06-27,572.0,13.2376,5.7334,2,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2024-08-15,2024-08-15,2024-08-15,222.0,7.4319,5.117,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2025-07-11,2025-07-11,2025-07-11,194.0,8.6579,4.9678,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2025-11-27,2025-11-27,2025-11-27,63.0,5.3948,3.7929,1,sudden,cnn_forecast
+Tapping up,neural_adaptive_hybrid,2025-12-30,2025-12-30,2025-12-30,147.0,7.0859,3.92,1,sudden,cnn_forecast
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2023-01-09,2023-01-10,2023-01-09,2.0,2.0,4.6354,2,sudden,adaptive_short_history
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2023-07-27,2023-07-28,2023-07-27,3.0,3.0,6.0524,2,sudden,adaptive_short_history
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2024-04-01,2024-04-01,2024-04-01,3.0,3.0,6.4882,1,sudden,adaptive_short_history
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2024-12-25,2024-12-26,2024-12-25,3.0,3.0,4.0349,2,sudden,adaptive_short_history
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2025-07-01,2025-07-01,2025-07-01,4.0,4.0,8.5589,1,sudden,adaptive_short_history
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2025-07-16,2025-07-16,2025-07-16,3.0,3.0,4.9338,1,sudden,adaptive_short_history
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2025-07-19,2025-07-19,2025-07-19,2.0,2.0,4.9153,1,sudden,adaptive_short_history
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2025-07-24,2025-07-24,2025-07-24,3.0,3.0,6.1458,1,sudden,adaptive_short_history
+Telecommunications for Disaster Relief,neural_adaptive_hybrid,2025-07-30,2025-07-30,2025-07-30,3.0,3.0,5.4822,1,sudden,adaptive_short_history
+Testability,neural_adaptive_hybrid,2023-06-20,2023-06-20,2023-06-20,160.0,3.3196,4.286,1,sudden,cnn_forecast
+Testability,neural_adaptive_hybrid,2023-06-27,2023-06-27,2023-06-27,133.0,2.6187,3.9416,1,sudden,cnn_forecast
+Testability,neural_adaptive_hybrid,2025-10-17,2025-10-17,2025-10-17,79.0,4.4842,3.6945,1,sudden,cnn_forecast
+The Broken Compass,neural_adaptive_hybrid,2023-10-11,2023-10-12,2023-10-12,44.0,6.8245,4.3782,2,sudden,cnn_forecast
+The Broken Compass,neural_adaptive_hybrid,2023-10-29,2023-10-29,2023-10-29,37.0,5.3652,3.6114,1,sudden,cnn_forecast
+The Broken Compass,neural_adaptive_hybrid,2024-03-17,2024-03-18,2024-03-18,64.0,10.906,4.4552,2,sudden,cnn_forecast
+The Broken Compass,neural_adaptive_hybrid,2024-06-11,2024-06-14,2024-06-11,46.0,6.448,4.641,4,sudden,cnn_forecast
+The Broken Compass,neural_adaptive_hybrid,2025-02-11,2025-02-11,2025-02-11,86.0,13.9644,6.7778,1,sudden,cnn_forecast
+The Broken Compass,neural_adaptive_hybrid,2025-06-16,2025-06-16,2025-06-16,21.0,3.4125,3.7991,1,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2023-03-10,2023-03-13,2023-03-12,327.0,2.8572,7.4752,3,slow,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2023-03-29,2023-03-29,2023-03-29,467.0,3.8626,5.1096,1,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2023-05-03,2023-05-04,2023-05-04,2414.0,19.5764,11.1719,2,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2023-05-07,2023-05-07,2023-05-07,420.0,3.2995,4.5577,1,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2023-08-13,2023-08-14,2023-08-13,475.0,5.17,5.5671,2,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2023-10-05,2023-10-06,2023-10-05,247.0,2.5096,4.402,2,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2023-12-08,2023-12-08,2023-12-08,214.0,2.4016,5.2967,1,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2024-03-12,2024-03-13,2024-03-12,1138.0,12.7663,14.9813,2,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2024-04-06,2024-04-06,2024-04-06,226.0,2.2649,3.7377,1,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2024-08-18,2024-08-19,2024-08-18,227.0,2.8706,4.6343,2,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2024-10-23,2024-10-30,2024-10-24,574.0,7.2612,13.7837,8,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2024-12-04,2024-12-05,2024-12-05,495.0,4.8562,4.9865,2,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2025-02-07,2025-02-09,2025-02-07,1005.0,12.1609,9.3055,3,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2025-07-31,2025-08-01,2025-07-31,1674.0,16.8842,9.9956,2,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2025-10-28,2025-10-28,2025-10-28,197.0,2.4034,5.603,1,sudden,cnn_forecast
+Third rail (politics),neural_adaptive_hybrid,2025-12-17,2025-12-18,2025-12-18,137.0,1.8719,4.4775,2,sudden,cnn_forecast
+Thomas Herndon,neural_adaptive_hybrid,2023-10-06,2023-10-06,2023-10-06,210.0,23.2766,5.554,1,sudden,cnn_forecast
+Thomas Herndon,neural_adaptive_hybrid,2023-12-19,2023-12-20,2023-12-19,790.0,61.1217,11.125,2,sudden,cnn_forecast
+Thomas Herndon,neural_adaptive_hybrid,2024-01-01,2024-01-01,2024-01-01,373.0,26.4051,7.8882,1,sudden,cnn_forecast
+Thomas Herndon,neural_adaptive_hybrid,2024-01-22,2024-01-25,2024-01-23,505.0,36.8165,8.5563,4,sudden,cnn_forecast
+Thomas Herndon,neural_adaptive_hybrid,2024-04-02,2024-04-02,2024-04-02,542.0,39.5626,10.4553,1,sudden,cnn_forecast
+Thomas Herndon,neural_adaptive_hybrid,2024-06-05,2024-06-05,2024-06-05,125.0,13.5746,7.8713,1,sudden,cnn_forecast
+Thomas Herndon,neural_adaptive_hybrid,2024-09-16,2024-09-17,2024-09-16,71.0,10.7373,4.7986,2,sudden,cnn_forecast
+Thomas Herndon,neural_adaptive_hybrid,2025-03-19,2025-03-20,2025-03-19,111.0,11.2285,4.776,2,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2023-02-11,2023-02-11,2023-02-11,371.0,1.931,3.8176,1,sudden,adaptive_short_history
+Throwing sports,neural_adaptive_hybrid,2023-04-25,2023-04-27,2023-04-27,333.0,1.7234,4.0103,2,slow,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2023-09-22,2023-09-22,2023-09-22,630.0,3.21,7.8775,1,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2024-02-28,2024-02-28,2024-02-28,1221.0,5.009,10.5346,1,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2024-04-04,2024-04-04,2024-04-04,477.0,2.0062,4.0298,1,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2024-06-11,2024-06-11,2024-06-11,495.0,2.4362,6.8538,1,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2024-07-28,2024-07-30,2024-07-28,349.0,1.902,4.8357,2,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2024-08-02,2024-08-08,2024-08-04,869.0,4.3234,8.6049,7,slow,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2024-10-05,2024-10-05,2024-10-05,282.0,1.5815,5.1961,1,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2025-03-22,2025-03-22,2025-03-22,283.0,2.3343,6.2986,1,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2025-09-16,2025-09-16,2025-09-16,197.0,1.953,4.3176,1,sudden,cnn_forecast
+Throwing sports,neural_adaptive_hybrid,2025-10-23,2025-10-23,2025-10-23,227.0,2.244,5.754,1,sudden,cnn_forecast
+Timeline of Australian elections,neural_adaptive_hybrid,2023-03-25,2023-03-27,2023-03-25,1016.0,44.1129,7.3113,3,sudden,cnn_forecast
+Timeline of Australian elections,neural_adaptive_hybrid,2024-08-24,2024-08-25,2024-08-24,78.0,4.3595,5.0177,2,sudden,cnn_forecast
+Timeline of Australian elections,neural_adaptive_hybrid,2024-10-26,2024-10-27,2024-10-26,219.0,7.9685,5.8413,2,sudden,cnn_forecast
+Timeline of Australian elections,neural_adaptive_hybrid,2025-03-08,2025-03-08,2025-03-08,138.0,3.8258,4.0668,1,sudden,cnn_forecast
+Timeline of Australian elections,neural_adaptive_hybrid,2025-05-03,2025-05-04,2025-05-03,710.0,14.4061,5.9796,2,sudden,cnn_forecast
+Timeline of Australian elections,neural_adaptive_hybrid,2025-07-19,2025-07-19,2025-07-19,55.0,2.4824,4.0501,1,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2023-03-06,2023-03-06,2023-03-06,173.0,1.5482,3.5672,1,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2023-08-19,2023-08-22,2023-08-20,265.0,3.5558,5.1244,4,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2023-08-28,2023-08-30,2023-08-29,897.0,9.4389,6.0859,3,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2023-12-31,2024-01-03,2024-01-02,322.0,3.4869,4.8153,4,slow,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2024-01-07,2024-01-07,2024-01-07,364.0,3.7243,4.1711,1,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2024-08-28,2024-08-30,2024-08-29,580.0,6.3445,6.7084,3,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2024-09-25,2024-09-27,2024-09-26,586.0,5.1907,5.1411,3,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2024-09-30,2024-09-30,2024-09-30,545.0,4.2447,3.7695,1,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2025-07-07,2025-07-07,2025-07-07,108.0,2.3478,3.6174,1,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2025-07-28,2025-07-30,2025-07-29,244.0,5.4688,4.4117,3,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2025-10-28,2025-10-28,2025-10-28,229.0,2.2688,4.0804,1,sudden,cnn_forecast
+Timeline of Hurricane Katrina,neural_adaptive_hybrid,2025-11-01,2025-11-01,2025-11-01,161.0,1.8036,3.5273,1,sudden,cnn_forecast
+Timeline of the expansion of federal powers in Australia,neural_adaptive_hybrid,2023-09-22,2023-09-22,2023-09-22,9.0,5.2607,3.5014,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2023-01-08,2023-01-08,2023-01-08,4.0,4.0,6.2675,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2023-06-10,2023-06-10,2023-06-10,5.0,5.0,4.2782,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2023-07-16,2023-07-16,2023-07-16,3.0,3.0,6.0358,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2023-11-15,2023-11-19,2023-11-15,5.0,5.0,7.8845,3,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2023-12-11,2023-12-11,2023-12-11,3.0,3.0,5.3985,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-01-04,2024-01-04,2024-01-04,2.0,2.0,4.5467,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-01-13,2024-01-13,2024-01-13,3.0,3.0,7.679,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-04-04,2024-04-04,2024-04-04,2.0,2.0,4.4685,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-04-08,2024-04-08,2024-04-08,2.0,2.0,5.0342,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-04-17,2024-04-17,2024-04-17,2.0,2.0,5.7399,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-04-21,2024-04-24,2024-04-21,4.0,4.0,8.6915,3,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-06-02,2024-06-02,2024-06-02,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-06-15,2024-06-15,2024-06-15,2.0,2.0,4.2782,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-06-18,2024-06-18,2024-06-18,3.0,3.0,6.0358,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-07-09,2024-07-09,2024-07-09,3.0,3.0,4.0349,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-07-12,2024-07-12,2024-07-12,4.0,4.0,5.3366,1,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-07-23,2024-07-24,2024-07-24,3.0,3.0,6.0358,2,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2024-07-27,2024-07-29,2024-07-27,5.0,5.0,8.6918,3,sudden,adaptive_short_history
+Triathlon Association of the Philippines,neural_adaptive_hybrid,2025-09-20,2025-09-20,2025-09-20,2.0,2.0,4.6354,1,sudden,adaptive_short_history
+Tsai–Wu failure criterion,neural_adaptive_hybrid,2023-05-21,2023-05-21,2023-05-21,254.0,6.6419,4.1194,1,sudden,cnn_forecast
+Unemployed Workers Movement,neural_adaptive_hybrid,2024-03-25,2024-03-25,2024-03-25,2.0,2.0,4.3308,1,sudden,adaptive_short_history
+Unemployed Workers Movement,neural_adaptive_hybrid,2024-03-28,2024-03-28,2024-03-28,2.0,2.0,5.4116,1,sudden,adaptive_short_history
+Unemployed Workers Movement,neural_adaptive_hybrid,2024-03-31,2024-04-02,2024-04-01,4.0,4.0,6.4721,3,sudden,adaptive_short_history
+Unemployed Workers Movement,neural_adaptive_hybrid,2024-05-14,2024-05-14,2024-05-14,2.0,2.0,7.3981,1,sudden,cnn_forecast
+Unemployed Workers Movement,neural_adaptive_hybrid,2024-07-12,2024-07-12,2024-07-12,2.0,2.0,4.14,1,sudden,adaptive_short_history
+Unemployed Workers Movement,neural_adaptive_hybrid,2025-01-09,2025-01-09,2025-01-09,5.0,5.0,5.7399,1,sudden,adaptive_short_history
+Unemployed Workers Movement,neural_adaptive_hybrid,2025-05-06,2025-05-06,2025-05-06,2.0,2.0,5.3293,1,sudden,adaptive_short_history
+Unemployed Workers Movement,neural_adaptive_hybrid,2025-06-17,2025-06-17,2025-06-17,3.0,3.0,7.3723,1,sudden,adaptive_short_history
+Unemployed Workers Movement,neural_adaptive_hybrid,2025-08-31,2025-08-31,2025-08-31,5.0,5.0,4.2782,1,sudden,adaptive_short_history
+War and genocide,neural_adaptive_hybrid,2023-09-18,2023-09-18,2023-09-18,28.0,3.3808,3.7017,1,sudden,cnn_forecast
+War and genocide,neural_adaptive_hybrid,2023-10-13,2023-10-15,2023-10-15,49.0,5.0522,4.1554,3,slow,cnn_forecast
+War and genocide,neural_adaptive_hybrid,2024-01-11,2024-01-12,2024-01-12,71.0,3.0905,4.9784,2,sudden,cnn_forecast
+Willy Brandt Prize,neural_adaptive_hybrid,2023-01-17,2023-01-17,2023-01-17,25.0,19.8618,5.9366,1,sudden,adaptive_short_history
+Willy Brandt Prize,neural_adaptive_hybrid,2023-03-29,2023-03-29,2023-03-29,4.0,4.0,4.2885,1,sudden,adaptive_short_history
+Willy Brandt Prize,neural_adaptive_hybrid,2024-01-17,2024-01-17,2024-01-17,7.0,7.0,4.9132,1,sudden,adaptive_short_history
+Willy Brandt Prize,neural_adaptive_hybrid,2024-12-18,2024-12-18,2024-12-18,4.0,4.0,4.4449,1,sudden,adaptive_short_history
+Willy Brandt Prize,neural_adaptive_hybrid,2025-05-25,2025-05-25,2025-05-25,3.0,3.0,4.9765,1,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2023-09-12,2023-09-12,2023-09-12,2.0,2.0,4.0288,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-01-03,2024-01-03,2024-01-03,6.0,6.0,7.5778,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-06-15,2024-06-15,2024-06-15,2.0,2.0,5.1418,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-06-19,2024-06-19,2024-06-19,2.0,2.0,4.795,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-06-24,2024-06-24,2024-06-24,2.0,2.0,5.7928,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-06-30,2024-06-30,2024-06-30,2.0,2.0,4.9597,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-07-03,2024-07-03,2024-07-03,2.0,2.0,5.0417,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-07-23,2024-07-23,2024-07-23,2.0,2.0,5.3806,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-07-26,2024-07-26,2024-07-26,2.0,2.0,6.6034,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-09-15,2024-09-15,2024-09-15,3.0,3.0,4.7237,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-09-21,2024-09-22,2024-09-21,81.0,81.0,20.6247,2,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-10-01,2024-10-01,2024-10-01,2.0,2.0,5.8424,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-11-23,2024-11-23,2024-11-23,3.0,3.0,6.4544,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2024-11-26,2024-11-28,2024-11-26,2.0,2.0,5.9329,2,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-04-23,2025-04-27,2025-04-27,10.0,10.0,11.0987,5,slow,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-05-23,2025-05-23,2025-05-23,2.0,2.0,5.383,1,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-05-29,2025-05-29,2025-05-29,2.0,2.0,5.4307,1,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-06-07,2025-06-07,2025-06-07,3.0,3.0,9.8757,1,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-06-11,2025-06-12,2025-06-11,3.0,3.0,9.5233,2,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-06-21,2025-06-22,2025-06-21,3.0,3.0,9.5373,2,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-07-05,2025-07-05,2025-07-05,2.0,2.0,7.4292,1,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-07-15,2025-07-15,2025-07-15,2.0,2.0,7.0655,1,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-07-21,2025-07-21,2025-07-21,2.0,2.0,6.982,1,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-08-02,2025-08-04,2025-08-02,2.0,2.0,6.4654,2,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-08-17,2025-08-17,2025-08-17,2.0,2.0,7.2695,1,sudden,cnn_forecast
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-12-12,2025-12-12,2025-12-12,4.0,4.0,7.2008,1,sudden,adaptive_short_history
+Woman's Club of Morristown,neural_adaptive_hybrid,2025-12-19,2025-12-19,2025-12-19,2.0,2.0,3.9293,1,sudden,adaptive_short_history
+World line,neural_adaptive_hybrid,2023-01-22,2023-01-22,2023-01-22,369.0,2.211,4.1284,1,sudden,adaptive_short_history
+World line,neural_adaptive_hybrid,2023-05-18,2023-05-18,2023-05-18,287.0,1.7341,3.9903,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2023-05-22,2023-05-22,2023-05-22,285.0,1.6417,3.5358,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2023-07-14,2023-07-15,2023-07-15,354.0,2.1252,5.6113,2,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2023-08-01,2023-08-01,2023-08-01,322.0,1.8094,3.8214,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2023-08-08,2023-08-09,2023-08-09,472.0,2.5533,5.2562,2,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2023-12-09,2023-12-14,2023-12-10,583.0,3.3073,8.1845,6,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2024-01-18,2024-01-18,2024-01-18,535.0,2.3345,4.4953,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2024-04-18,2024-04-18,2024-04-18,372.0,1.7412,4.195,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2024-09-27,2024-09-27,2024-09-27,352.0,2.0723,4.5483,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2024-10-16,2024-10-16,2024-10-16,408.0,2.3387,5.8469,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2024-12-13,2024-12-13,2024-12-13,306.0,1.7828,4.1202,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2025-02-19,2025-02-23,2025-02-20,822.0,4.9557,10.9536,5,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2025-07-20,2025-07-20,2025-07-20,212.0,1.6677,3.964,1,sudden,cnn_forecast
+World line,neural_adaptive_hybrid,2025-11-19,2025-11-19,2025-11-19,350.0,2.5099,6.2248,1,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2023-03-26,2023-03-27,2023-03-26,428.0,159.4397,8.0417,2,sudden,adaptive_short_history
+Wreckage of San José,neural_adaptive_hybrid,2023-06-21,2023-06-21,2023-06-21,18.0,10.3304,3.7343,1,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2023-08-01,2023-08-01,2023-08-01,18.0,6.9474,5.0428,1,sudden,adaptive_short_history
+Wreckage of San José,neural_adaptive_hybrid,2023-10-07,2023-10-07,2023-10-07,20.0,12.6909,3.8135,1,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2023-11-07,2023-11-07,2023-11-07,27.0,15.2276,4.0861,1,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2024-01-11,2024-01-11,2024-01-11,444.0,188.1518,9.0718,1,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2024-03-25,2024-03-27,2024-03-26,10998.0,3917.4736,9.4959,3,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2025-01-11,2025-01-11,2025-01-11,263.0,169.5899,5.8563,1,sudden,adaptive_short_history
+Wreckage of San José,neural_adaptive_hybrid,2025-02-14,2025-02-14,2025-02-14,32.0,19.141,3.7192,1,sudden,adaptive_short_history
+Wreckage of San José,neural_adaptive_hybrid,2025-02-24,2025-02-24,2025-02-24,7.0,2.8789,9.2665,1,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2025-03-25,2025-03-27,2025-03-26,12789.0,5401.2023,11.0112,3,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2025-06-12,2025-06-12,2025-06-12,23.0,10.5236,4.9738,1,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2025-10-03,2025-10-03,2025-10-03,15.0,8.0579,5.6996,1,sudden,cnn_forecast
+Wreckage of San José,neural_adaptive_hybrid,2025-11-07,2025-11-07,2025-11-07,5.0,2.9379,4.1271,1,sudden,adaptive_short_history
+"Your papers, please",neural_adaptive_hybrid,2023-04-09,2023-04-09,2023-04-09,77.0,1.8273,3.6267,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2023-04-15,2023-04-15,2023-04-15,150.0,3.5067,6.8189,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2023-06-28,2023-06-28,2023-06-28,126.0,3.5346,4.4751,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2023-09-19,2023-09-19,2023-09-19,109.0,3.6024,4.7216,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-01-31,2024-01-31,2024-01-31,61.0,1.8007,3.5168,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-03-19,2024-03-19,2024-03-19,105.0,3.1807,4.6011,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-03-26,2024-03-27,2024-03-26,189.0,5.4763,6.165,2,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-04-26,2024-04-26,2024-04-26,409.0,10.6393,7.4353,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-07-27,2024-07-27,2024-07-27,62.0,2.2224,3.5383,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-08-04,2024-08-04,2024-08-04,76.0,2.71,3.8607,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-10-03,2024-10-03,2024-10-03,83.0,2.6248,3.8131,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-11-06,2024-11-07,2024-11-07,97.0,2.7765,3.7351,2,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-12-04,2024-12-04,2024-12-04,780.0,19.2471,9.6671,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2024-12-07,2024-12-07,2024-12-07,148.0,3.5149,4.1001,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-01-18,2025-01-18,2025-01-18,72.0,1.9113,4.7848,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-01-21,2025-01-31,2025-01-24,739.0,17.2244,13.9674,11,slow,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-04-11,2025-04-11,2025-04-11,201.0,3.7988,5.0336,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-06-14,2025-06-14,2025-06-14,1215.0,19.1233,4.6611,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-08-03,2025-08-03,2025-08-03,430.0,5.2276,4.1531,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-09-08,2025-09-09,2025-09-09,451.0,6.4671,4.605,2,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-09-25,2025-09-26,2025-09-26,454.0,5.3227,3.8821,2,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-10-19,2025-10-19,2025-10-19,1147.0,11.3973,7.0276,1,sudden,cnn_forecast
+"Your papers, please",neural_adaptive_hybrid,2025-10-29,2025-10-30,2025-10-29,4743.0,39.3362,9.995,2,sudden,cnn_forecast
