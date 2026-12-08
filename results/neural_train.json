@@ -1,0 +1,80 @@
+{
+  "device": "NVIDIA GeForce RTX 3060",
+  "epoch_kept": 13,
+  "best_validation_loss": 0.056575,
+  "best_epoch": 13,
+  "article_list": "data/raw/articles_v2.csv",
+  "split_path": "data/processed/article_split.csv",
+  "pageviews": "data/processed/pageviews_v2.csv.gz",
+  "windows_per_article": 24,
+  "validation_rule": "hash % 10 == 1, disjoint from test hash % 5 == 0",
+  "chosen_threshold": 4.5,
+  "threshold_fit_on": "validation event articles only",
+  "threshold_sweep": {
+    "2.5": {
+      "spikes": 43695,
+      "spikes_on_labeled_articles": 43695,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2294,
+      "false_positive_spikes": 41401,
+      "labeled_events": 4366,
+      "covered_events": 2375,
+      "missed_events": 1991,
+      "precision": 0.0525,
+      "recall": 0.544,
+      "f1": 0.0958
+    },
+    "3.0": {
+      "spikes": 33831,
+      "spikes_on_labeled_articles": 33831,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2176,
+      "false_positive_spikes": 31655,
+      "labeled_events": 4366,
+      "covered_events": 2249,
+      "missed_events": 2117,
+      "precision": 0.0643,
+      "recall": 0.5151,
+      "f1": 0.1144
+    },
+    "3.5": {
+      "spikes": 27206,
+      "spikes_on_labeled_articles": 27206,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2059,
+      "false_positive_spikes": 25147,
+      "labeled_events": 4366,
+      "covered_events": 2135,
+      "missed_events": 2231,
+      "precision": 0.0757,
+      "recall": 0.489,
+      "f1": 0.1311
+    },
+    "4.0": {
+      "spikes": 22120,
+      "spikes_on_labeled_articles": 22120,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 1914,
+      "false_positive_spikes": 20206,
+      "labeled_events": 4366,
+      "covered_events": 1986,
+      "missed_events": 2380,
+      "precision": 0.0865,
+      "recall": 0.4549,
+      "f1": 0.1454
+    },
+    "4.5": {
+      "spikes": 18235,
+      "spikes_on_labeled_articles": 18235,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 1779,
+      "false_positive_spikes": 16456,
+      "labeled_events": 4366,
+      "covered_events": 1843,
+      "missed_events": 2523,
+      "precision": 0.0976,
+      "recall": 0.4221,
+      "f1": 0.1585
+    }
+  }
+}

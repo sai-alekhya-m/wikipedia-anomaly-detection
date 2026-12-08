@@ -269,6 +269,26 @@ def spike_payload(spikes):
     return cleaned
 
 
+def load_explanations():
+    """Top portal sentences for neural spikes. Missing file means no change."""
+    path = ROOT / "results" / "explanations.csv"
+    if not path.is_file():
+        return None
+    grouped = {}
+    with path.open(newline="", encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            grouped.setdefault(row["article"], []).append({
+                "peak_date": row["peak_date"],
+                "peak_fold": row["peak_fold"],
+                "rank": int(row["rank"]),
+                "event_date": row["event_date"],
+                "event_text": row["event_text"],
+                "score": row["score"],
+                "matched_label": row["matched_label"],
+            })
+    return grouped
+
+
 def detect_article(article, method):
     key = (article, method)
     with LOCK:
@@ -345,6 +365,11 @@ class Handler(BaseHTTPRequestHandler):
                 payload["role"] = ""
             payload["wikipedia"] = "https://en.wikipedia.org/wiki/" + urllib.parse.quote(article.replace(" ", "_"))
             payload["events"] = Handler.events.get(article, [])
+            explanations = load_explanations()
+            if explanations is not None:
+                payload["explanations"] = [
+                    row for row in explanations.get(article, []) if row["rank"] <= 3
+                ]
             self.respond(payload)
             return
         self.respond({"error": "Not found."}, 404)

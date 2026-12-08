@@ -23,6 +23,10 @@ New results go to new filenames (`articles_v2.csv`, `pageviews_v2.csv.gz`, `metr
 
 A 404 from the pageviews API is a missing article. Write it to a missing-articles CSV. Do not store it as zero views.
 
+Pageview series are a CSV with columns `article,date,views`. The kept copy is gzip (`pageviews_clean.csv.gz`, `pageviews_v2.csv.gz`). `pageviews.jsonl` is only the resume log for the download. Every script reads series through `detector.load_pageviews`, which accepts either the gzip or a plain CSV. Do not write a second parser that assumes one of those two.
+
+A portal link is an event-associated label, not proof that views spiked. Thresholds and the final F1 use those labels as the event check. `results/label_inspection.json` is a hand review of a sample, used to say how often a linked day actually looks like a traffic spike.
+
 The presentation is Dec 8 or Dec 10. The report is Dec 13. The final comparison table needs to exist before the slides.
 
 ## Person 1 — build the event-page corpus
@@ -221,7 +225,8 @@ Each example:
 - The model is a small 1D convolutional network you define in this file: two conv layers (8 input channels, then 32, then 32), kernel size 3, padding 1, ReLU, dropout 0.1, then a linear layer to one output. Adaptive average pool over time before the linear layer so the output is a single number.
 - Loss: `torch.nn.SmoothL1Loss`. Spikes are rare, so this loss learns a normal day instead of memorizing the spikes.
 - Optimizer: Adam, learning rate `1e-3`, batch size 256, at most 20 epochs.
-- Hold out 10% of the **train** articles as validation, using the same hash rule with mod 10 equal to 0, and keep those articles out of the gradient updates. Stop if validation loss does not improve for 3 epochs.
+- Hold out validation from the training articles only. Test stays `hash % 5 == 0`. Validation is `hash % 10 == 1`. That bucket cannot overlap test, because a multiple of 10 is already a multiple of 5, so `hash % 10 == 0` would have put every validation article into test. Keep validation articles out of the gradient updates. Stop if validation loss does not improve for 3 epochs.
+- Fit every threshold on non-test articles only. The neural threshold uses validation event pages only. The reported F1 is computed once on test event pages after the threshold is frozen.
 - Save `results/neural.pt` and `results/neural_train.json`. The JSON needs the device name, the epoch you kept, the best validation loss, the article-list path, and the split path.
 
 Train on train articles only. Fit the flagging threshold on validation articles only. Touch the test articles once, after the threshold is frozen.

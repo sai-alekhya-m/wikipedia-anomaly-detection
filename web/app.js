@@ -477,10 +477,15 @@ function renderDetail(spike) {
   const body = sentences.length
     ? sentences.map((event) => `<p class="sentence">${escapeHtml(event.text)}</p><p>${escapeHtml(event.date)} · ${escapeHtml(event.section || event.role)}</p>`).join("")
     : `<p class="empty">No Current Events entry falls within two days of this spike.</p>`;
+  const ranked = (state.payload.explanations || []).filter((row) => row.peak_date === spike.peak_date).slice(0, 3);
+  const explanation = ranked.length
+    ? `<h3>Portal sentences</h3>` + ranked.map((row) => `<p class="sentence">${escapeHtml(row.event_text)}</p><p>${escapeHtml(row.event_date)} · matched label ${escapeHtml(row.matched_label)}</p>`).join("")
+    : "";
   holder.innerHTML = `
     <p><strong>${escapeHtml(spike.start_date)}</strong> to <strong>${escapeHtml(spike.end_date)}</strong></p>
     <p>Peak ${formatFull(spike.peak_views)} views on ${escapeHtml(spike.peak_date)}. ${spike.peak_fold ? `${spike.peak_fold}× the seasonal level. ` : ""}Score ${Number(spike.score).toFixed(2)}. ${spike.days} flagged day${Number(spike.days) === 1 ? "" : "s"}.</p>
     ${body}
+    ${explanation}
   `;
 }
 

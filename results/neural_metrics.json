@@ -1,0 +1,32 @@
+{
+  "label_meaning": "Event labels are portal associations, not verified anomaly ground truth.",
+  "threshold_fit_excludes_test": true,
+  "neural": {
+    "spikes": 37574,
+    "spikes_on_labeled_articles": 37574,
+    "unexplained_spikes": 0,
+    "true_positive_spikes": 3498,
+    "false_positive_spikes": 34076,
+    "labeled_events": 8677,
+    "covered_events": 3689,
+    "missed_events": 4988,
+    "precision": 0.0931,
+    "recall": 0.4251,
+    "f1": 0.1527
+  },
+  "seasonal_median": {
+    "spikes": 35197,
+    "spikes_on_labeled_articles": 35197,
+    "unexplained_spikes": 0,
+    "true_positive_spikes": 3474,
+    "false_positive_spikes": 31723,
+    "labeled_events": 8677,
+    "covered_events": 3782,
+    "missed_events": 4895,
+    "precision": 0.0987,
+    "recall": 0.4359,
+    "f1": 0.161
+  },
+  "explanation_top1": 0.9623,
+  "explanation_spikes_with_label": 3604
+}

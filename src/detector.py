@@ -41,6 +41,7 @@ PAGEVIEW_CANDIDATES = (
 
 LOOKBACK_WEEKS = 8
 MIN_HISTORY = 4
+MIN_EARLY_HISTORY = 7
 RESIDUAL_WINDOW = 56
 THRESHOLD = 3.5
 MIN_FOLD = 1.5
@@ -66,6 +67,7 @@ SPIKE_FIELDS = [
     "score",
     "days",
     "spike_type",
+    "baseline_kind",
 ]
 
 
@@ -155,7 +157,8 @@ def finite_fold(views, seasonal_views):
 def score_series(points, threshold=THRESHOLD, transform="log"):
     """Score one article. Returns one dict per observed day that has enough history."""
     calendar = {day: (views, observed) for day, views, observed in fill_short_gaps(points)}
-    residuals = {}
+    residuals = {"same_weekday": {}, "early_page": {}}
+    prior_observed = []
     scored = []
     for day in sorted(item_day for item_day, (_views, observed) in calendar.items() if observed):
         views, _observed = calendar[day]
@@ -164,8 +167,14 @@ def score_series(points, threshold=THRESHOLD, transform="log"):
             earlier = calendar.get(day - timedelta(days=7 * week))
             if earlier and earlier[1]:
                 history.append(earlier[0])
+        baseline_kind = "same_weekday"
+        weekday_history = history.copy()
         if len(history) < MIN_HISTORY:
-            continue
+            if transform != "log" or len(prior_observed) < MIN_EARLY_HISTORY:
+                prior_observed.append(views)
+                continue
+            history = prior_observed
+            baseline_kind = "early_page"
         if transform == "log":
             seasonal_level = statistics.median(math.log1p(value) for value in history)
             observed_level = math.log1p(views)
@@ -177,10 +186,12 @@ def score_series(points, threshold=THRESHOLD, transform="log"):
             seasonal_views = seasonal_level
             scale_floor = max(1.0, 0.05 * abs(seasonal_views))
         residual = observed_level - seasonal_level
-        residuals[day] = residual
+        prior_observed.append(views)
+        baseline_residuals = residuals[baseline_kind]
+        baseline_residuals[day] = residual
         recent = []
         for offset in range(1, RESIDUAL_WINDOW + 1):
-            value = residuals.get(day - timedelta(days=offset))
+            value = baseline_residuals.get(day - timedelta(days=offset))
             if value is not None:
                 recent.append(value)
         if recent:
@@ -191,7 +202,17 @@ def score_series(points, threshold=THRESHOLD, transform="log"):
             deviation = 0.0
         score = robust_z(residual - center, deviation, scale_floor)
         fold = finite_fold(views, seasonal_views)
+        # A pooled early baseline can mistake normal weekends for spikes.
+        # If a prior same-weekday observation exists, require the same fold
+        # lift against its median too. This is an additional safeguard.
+        weekday_gate = (
+            baseline_kind != "early_page" or not weekday_history
+            or finite_fold(views, math.expm1(statistics.median(
+                math.log1p(value) for value in weekday_history))) >= MIN_FOLD
+        )
         scored.append({
+            "baseline_kind": baseline_kind,
+            "weekday_gate": weekday_gate,
             "date": day,
             "views": views,
             "seasonal_median": seasonal_views,
@@ -208,7 +229,7 @@ def score_series(points, threshold=THRESHOLD, transform="log"):
 def apply_threshold(scored, threshold, transform):
     for row in scored:
         lift = row["fold"] >= MIN_FOLD if transform == "log" else True
-        row["flagged"] = row["score"] >= threshold and row["residual"] > 0 and lift
+        row["flagged"] = row["score"] >= threshold and row["residual"] > 0 and lift and row.get("weekday_gate", True)
     return scored
 
 
@@ -245,6 +266,7 @@ def merge_spikes(article, scored, method=METHOD_LOG):
             "score": round(max(row["score"] for row in group), 4),
             "days": len(group),
             "spike_type": "sudden" if peak_offset <= 1 else "slow",
+            "baseline_kind": peak.get("baseline_kind", ""),
         })
     return spikes
 
@@ -321,7 +343,37 @@ def self_test():
     raw = score_series(flat, transform="raw")
     if not any(row["flagged"] for row in raw):
         raise AssertionError("raw ablation should still flag the 1.4x bump")
-    print("detector self-test passed")
+    for spike_offset, expected_kind in ((7, "early_page"), (30, "same_weekday")):
+        early = [(start + timedelta(days=i), 800.0 if i == spike_offset else 20.0, True)
+                 for i in range(spike_offset + 1)]
+        flags = [row for row in score_series(early) if row["flagged"]]
+        assert len(flags) == 1 and flags[0]["date"] == start + timedelta(days=spike_offset)
+        assert flags[0]["baseline_kind"] == expected_kind
+        assert merge_spikes("Example", flags)[0]["baseline_kind"] == expected_kind
+    flat_constant = [(start + timedelta(days=i), 100.0, True) for i in range(60)]
+    assert not any(row["flagged"] for row in score_series(flat_constant))
+    insufficient = [(start + timedelta(days=i), 800.0 if i == 6 else 20.0, True)
+                    for i in range(7)]
+    assert not score_series(insufficient)
+    format_roundtrip()
+    print("detector self-test passed (including early-page checks)")
+
+
+def format_roundtrip():
+    """Plain CSV and gzip CSV must load as the same series."""
+    import tempfile
+    text = "article,date,views\nExample,2024-01-01,3\nExample,2024-01-02,4\n"
+    with tempfile.TemporaryDirectory() as folder:
+        folder = Path(folder)
+        plain = folder / "views.csv"
+        packed = folder / "views.csv.gz"
+        plain.write_text(text, encoding="utf-8")
+        with gzip.open(packed, "wt", encoding="utf-8", newline="") as handle:
+            handle.write(text)
+        for path in (plain, packed):
+            series = load_pageviews(path)
+            if list(series) != ["Example"] or len(series["Example"]) != 2:
+                raise AssertionError(f"{path.name} did not load the two view rows")
 
 
 def main():
@@ -335,6 +387,11 @@ def main():
         return
 
     path = find_pageviews(args.pageviews)
+    if "v2" in Path(path).name:
+        raise SystemExit(
+            "This entry point tunes on every article in the file, which leaks the test split. "
+            "Score v2 data with src/person2_v2.py so the threshold is fit on non-test event pages only."
+        )
     series = load_pageviews(path)
     print(f"read {path}")
     print(f"articles: {len(series)}")
