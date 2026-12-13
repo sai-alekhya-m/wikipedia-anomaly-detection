@@ -1,0 +1,248 @@
+{
+  "scope": "Retrospective event pages. Training uses views alone. Validation chooses F1 cutoff and spacing.",
+  "match_window_days": 2,
+  "splits": {
+    "train": {
+      "articles": 17054,
+      "events": 32108,
+      "missing_views": 218
+    },
+    "validation": {
+      "articles": 2424,
+      "events": 4366,
+      "missing_views": 35
+    },
+    "test": {
+      "articles": 4900,
+      "events": 8677,
+      "missing_views": 63
+    }
+  },
+  "fit_candidates": 736720,
+  "fit_positive": 24116,
+  "rules": {
+    "local_boost": {
+      "gap": 0,
+      "threshold": 0.18
+    },
+    "peak_boost": {
+      "gap": 0,
+      "threshold": 0.22
+    }
+  },
+  "validation_event_pages": {
+    "local_boost": {
+      "spikes": 3452,
+      "spikes_on_labeled_articles": 3452,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 1336,
+      "false_positive_spikes": 2116,
+      "labeled_events": 4366,
+      "covered_events": 1341,
+      "missed_events": 3025,
+      "precision": 0.387,
+      "recall": 0.3071,
+      "f1": 0.3425
+    },
+    "peak_boost": {
+      "spikes": 3018,
+      "spikes_on_labeled_articles": 3018,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 1426,
+      "false_positive_spikes": 1592,
+      "labeled_events": 4366,
+      "covered_events": 1425,
+      "missed_events": 2941,
+      "precision": 0.4725,
+      "recall": 0.3264,
+      "f1": 0.3861
+    }
+  },
+  "test_event_pages": {
+    "local_boost": {
+      "spikes": 7310,
+      "spikes_on_labeled_articles": 7310,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2700,
+      "false_positive_spikes": 4610,
+      "labeled_events": 8677,
+      "covered_events": 2719,
+      "missed_events": 5958,
+      "precision": 0.3694,
+      "recall": 0.3134,
+      "f1": 0.3391
+    },
+    "peak_boost": {
+      "spikes": 6169,
+      "spikes_on_labeled_articles": 6169,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2803,
+      "false_positive_spikes": 3366,
+      "labeled_events": 8677,
+      "covered_events": 2820,
+      "missed_events": 5857,
+      "precision": 0.4544,
+      "recall": 0.325,
+      "f1": 0.3789
+    }
+  },
+  "test_article_bootstrap_95": {
+    "precision": [
+      0.4413,
+      0.4687
+    ],
+    "recall": [
+      0.3106,
+      0.3406
+    ],
+    "f1": [
+      0.367,
+      0.3918
+    ]
+  },
+  "by_category": {
+    "Armed conflicts and attacks": {
+      "spikes": 1052,
+      "spikes_on_labeled_articles": 1052,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 508,
+      "false_positive_spikes": 544,
+      "labeled_events": 1946,
+      "covered_events": 554,
+      "missed_events": 1392,
+      "precision": 0.4829,
+      "recall": 0.2847,
+      "f1": 0.3582
+    },
+    "Arts and culture": {
+      "spikes": 248,
+      "spikes_on_labeled_articles": 248,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 123,
+      "false_positive_spikes": 125,
+      "labeled_events": 232,
+      "covered_events": 117,
+      "missed_events": 115,
+      "precision": 0.496,
+      "recall": 0.5043,
+      "f1": 0.5001
+    },
+    "Business and economy": {
+      "spikes": 217,
+      "spikes_on_labeled_articles": 217,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 101,
+      "false_positive_spikes": 116,
+      "labeled_events": 378,
+      "covered_events": 98,
+      "missed_events": 280,
+      "precision": 0.4654,
+      "recall": 0.2593,
+      "f1": 0.333
+    },
+    "Disasters and accidents": {
+      "spikes": 737,
+      "spikes_on_labeled_articles": 737,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 377,
+      "false_positive_spikes": 360,
+      "labeled_events": 1189,
+      "covered_events": 391,
+      "missed_events": 798,
+      "precision": 0.5115,
+      "recall": 0.3288,
+      "f1": 0.4003
+    },
+    "Health and environment": {
+      "spikes": 117,
+      "spikes_on_labeled_articles": 117,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 44,
+      "false_positive_spikes": 73,
+      "labeled_events": 227,
+      "covered_events": 43,
+      "missed_events": 184,
+      "precision": 0.3761,
+      "recall": 0.1894,
+      "f1": 0.2519
+    },
+    "International relations": {
+      "spikes": 526,
+      "spikes_on_labeled_articles": 526,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 241,
+      "false_positive_spikes": 285,
+      "labeled_events": 775,
+      "covered_events": 247,
+      "missed_events": 528,
+      "precision": 0.4582,
+      "recall": 0.3187,
+      "f1": 0.3759
+    },
+    "Law and crime": {
+      "spikes": 1187,
+      "spikes_on_labeled_articles": 1187,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 467,
+      "false_positive_spikes": 720,
+      "labeled_events": 1630,
+      "covered_events": 459,
+      "missed_events": 1171,
+      "precision": 0.3934,
+      "recall": 0.2816,
+      "f1": 0.3282
+    },
+    "Politics and elections": {
+      "spikes": 1080,
+      "spikes_on_labeled_articles": 1080,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 511,
+      "false_positive_spikes": 569,
+      "labeled_events": 1432,
+      "covered_events": 521,
+      "missed_events": 911,
+      "precision": 0.4731,
+      "recall": 0.3638,
+      "f1": 0.4113
+    },
+    "Science and technology": {
+      "spikes": 210,
+      "spikes_on_labeled_articles": 210,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 94,
+      "false_positive_spikes": 116,
+      "labeled_events": 261,
+      "covered_events": 89,
+      "missed_events": 172,
+      "precision": 0.4476,
+      "recall": 0.341,
+      "f1": 0.3871
+    },
+    "Sports": {
+      "spikes": 795,
+      "spikes_on_labeled_articles": 795,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 337,
+      "false_positive_spikes": 458,
+      "labeled_events": 606,
+      "covered_events": 301,
+      "missed_events": 305,
+      "precision": 0.4239,
+      "recall": 0.4967,
+      "f1": 0.4574
+    },
+    "Uncategorized": {
+      "spikes": 0,
+      "spikes_on_labeled_articles": 0,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 0,
+      "false_positive_spikes": 0,
+      "labeled_events": 1,
+      "covered_events": 0,
+      "missed_events": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  }
+}

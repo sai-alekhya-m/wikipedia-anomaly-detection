@@ -1,0 +1,477 @@
+% CSE 881 final report. ACM SIGCONF with course cover and no ACM publication claim.
+\documentclass[sigconf,nonacm]{acmart}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{forest}{HTML}{12483F}
+\definecolor{pulse}{HTML}{007B70}
+\definecolor{moss}{HTML}{DDEFEA}
+\definecolor{ink}{HTML}{17343B}
+\definecolor{fog}{HTML}{EDF3F4}
+\definecolor{rulegray}{HTML}{C4D4D4}
+\definecolor{umber}{HTML}{AC4818}
+\definecolor{violet}{HTML}{7049A3}
+\settopmatter{printacmref=false,printfolios=true,authorsperrow=3}
+\input{plotdata}
+\setlength{\emergencystretch}{1.6em}
+\hypersetup{pdftitle={Detecting and Explaining Attention Spikes in Wikipedia Page Views},pdfauthor={Sai Alekhya Mitta, Anas Shaaban, Zewen Wang}}
+\newcommand{\papertitle}{Detecting and Explaining Attention Spikes in Wikipedia Page Views}
+\begin{document}
+\title[Attention Spikes in Wikipedia Page Views]{\texorpdfstring{Detecting and Explaining Attention\\Spikes in Wikipedia Page Views}{\papertitle}}
+\author{Sai Alekhya Mitta}
+\affiliation{\department{Department of Computer Science and Engineering}
+\institution{Michigan State University}
+\city{East Lansing}\state{Michigan}\country{USA}}
+\email{mittasai@msu.edu}
+\author{Anas Shaaban}
+\affiliation{\department{Department of Computer Science and Engineering}
+\institution{Michigan State University}
+\city{East Lansing}\state{Michigan}\country{USA}}
+\email{shaaban1@msu.edu}
+\author{Zewen Wang}
+\affiliation{\department{Department of Statistics and Probability}
+\institution{Michigan State University}
+\city{East Lansing}\state{Michigan}\country{USA}}
+\email{wangzew1@msu.edu}
+\renewcommand{\shortauthors}{Mitta, Shaaban, and Wang}
+% Separate course cover. The proceedings paper starts on the next page.
+\onecolumn
+\thispagestyle{empty}
+\begingroup
+\setlength{\parindent}{0pt}
+\color{ink}\sffamily
+{\large\bfseries\color{forest}MICHIGAN STATE UNIVERSITY}\hfill{\large CSE 881}\par
+\smallskip
+{\color{pulse}\rule{\linewidth}{1.4pt}}\par
+\vspace*{28pt}
+{\large\bfseries\color{pulse}FINAL PROJECT REPORT \hfill DECEMBER 2026}\par
+\vspace{15pt}
+{\fontsize{30}{34}\selectfont\bfseries Detecting and Explaining Attention\\Spikes in Wikipedia Page Views\par}
+\vspace{17pt}
+{\Large Difficulty level\quad\textbf{Hard (5 points)}\par}
+\vfill
+{\large\bfseries Daily views of Chandrayaan-3}\hfill{\normalsize July 1 to September 28, 2023}\par
+\medskip
+\noindent\begin{tikzpicture}[x=0.00995\linewidth,y=4cm,font=\sffamily\small]
+\foreach \n/\lab in {0/0,0.25/{250,000},0.50/{500,000},0.75/{750,000},1/{1,000,000}} {
+ \draw[rulegray,thin] (0,\n) -- (89,\n);
+ \node[anchor=east,ink] at (0,\n) {\lab};}
+\fill[moss] (0,0) -- plot coordinates {\missiontrace} -- (89,0) -- cycle;
+\draw[pulse,line width=1pt,line join=round] plot coordinates {\missiontrace};
+\foreach \x/\y in {13/0.592058,54/0.940655} {
+ \fill[umber] (\x,\y) circle (2.2pt);}
+\node[anchor=south west,align=left,font=\small\sffamily\bfseries,ink] at (13.5,.595) {July 14\\592,058 views};
+\node[anchor=north west,align=left,font=\small\sffamily\bfseries,ink] at (56,.944) {August 24\\940,655 views};
+\foreach \x/\m in {0/Jul 1,15/Jul 16,31/Aug 1,46/Aug 16,62/Sep 1,77/Sep 16,89/Sep 28}
+ \node[anchor=north] at (\x,-.015) {\m};
+\end{tikzpicture}\par
+{\normalsize \textit{Source.} Wikimedia daily user page views, English Wikipedia. Both peaks appear in the archived traffic series.}\par
+\vfill
+{\large\bfseries\color{pulse}PROJECT TEAM}\par
+\smallskip
+{\color{rulegray}\rule{\linewidth}{.7pt}}\par
+\medskip
+\begin{tabular*}{\linewidth}{@{}l@{\extracolsep{\fill}}ll@{}}
+\textbf{Sai Alekhya Mitta}&Computer Science and Engineering&mittasai@msu.edu\\[7pt]
+\textbf{Anas Shaaban}&Computer Science and Engineering&shaaban1@msu.edu\\[7pt]
+\textbf{Zewen Wang}&Statistics and Probability&wangzew1@msu.edu\\
+\end{tabular*}\par
+\vspace{24pt}
+{\color{forest}\large\bfseries WikiPulse}\hfill East Lansing, Michigan\par
+\endgroup
+\clearpage\twocolumn
+\begin{abstract}
+When a Wikipedia article attracts unusual traffic, editors need a way to choose dates worth investigating. We studied 25,762,095 daily observations from 2023 through 2025. We trained a gradient-boosted classifier to rank local peaks using the history of each page, features of its title and traffic on related training pages. We evaluated alerts against links in Wikipedia Current Events. On 4,900 held-out event articles, our Context Boost detector attained 42.34\% precision, 36.51\% event recall and an F1 score of 0.3921, compared with 0.3789 for a traffic-only model and 0.3124 for a temporal convolutional network with a rule for young pages. The improvement over the traffic-only model cost 941 additional unmatched alerts for a net gain of 348 covered dates. We trace the missed dates to data availability, peak selection and classification. Our WikiPulse prototype lets readers compare traffic histories and inspect the dated passages behind suggested explanations.
+\end{abstract}
+\keywords{Wikipedia, page views, anomaly detection, event retrieval, weak supervision, gradient boosting}
+\maketitle
+
+\section{Introduction}
+On August 23, 2023, Wikipedia's Current Events portal reported the landing of Chandrayaan-3 near the Moon's south pole. The article attracted 851,815 views that day. Its readership peaked the following day at 940,655 views. A system that requires the peak and the report to share a date would miss the association. A system that simply retrieves the closest headline could give an equally persuasive explanation for an annual holiday.
+
+This tension motivates two questions. First, how well can traffic patterns identify dates that coincide with reporting about the same article? Second, how can an interface help readers assess a plausible connection without claiming to know why people visited? Editors and researchers have limited time to review proposed matches. Finding another event has a cost when it also means inspecting many unrelated peaks.
+
+We address the first question with an article-level evaluation. The unit of detection is a peak on a particular page. The unit of coverage is a dated article mention, so two pages linked from one news item yield two distinct labels. We compare seasonal rules, forecasting models, supervised event classifiers and three variants of a boosted tree detector. A fixed test set lets us measure the gains and losses for individual dates.
+
+To address the second question, we built WikiPulse to show daily traffic alongside dated reports. Readers can check the day before and after a peak, inspect the same calendar date in other years and compare articles on a shared time axis. An optional language model draws on excerpts retrieved after detection. The interface exposes those excerpts for inspection.
+
+Our strongest configuration covered 3,168 of 8,677 test dates. Inspection of the remaining 5,509 dates shows why a lower decision threshold alone cannot solve the problem. In 2,222 cases, the classifier received no candidate in the scoring window. This finding directs attention to the construction of the candidate set and the availability of page views.
+
+\section{Related Work}
+\paragraph{Popularity and event discovery.}
+Ratkiewicz et al.~\cite{bursts} analyzed abrupt changes in online popularity, including Wikipedia traffic. Their observations motivate measuring a page's change relative to its own history. WikiPop used page-view trends and user-selected topics to direct attention toward suddenly popular articles~\cite{wikipop}. Our study evaluates a related question using an independent partition of article titles and a specific reference source for dates.
+
+\paragraph{Attention across pages.}
+Garc\'ia-Gavilanes et al.~\cite{memory} found that a new aircraft accident can renew interest in earlier accidents and examined the role of similarity and hyperlinks. An older page can therefore receive a meaningful surge even when the current report concerns another subject. We use co-occurring traffic on pages with overlapping title terms as a feature. We also allow readers to compare two series directly. Shared terms provide an inexpensive, imperfect way to identify related pages.
+
+\paragraph{Detection and evaluation.}
+Isolation Forest assigns high anomaly scores to observations that random partitions isolate quickly~\cite{iforest}. Gradient boosting instead fits a sequence of functions to reduce a supervised loss~\cite{gbm}. We compare these approaches because the most unusual point on a page may have no nearby portal entry. The rarity of labeled candidates makes precision and recall informative measures of the review burden~\cite{imbalance}. Tatbul et al.~\cite{ranges} show why evaluation of temporal ranges needs explicit matching rules. We report both the treatment of merged alerts and the sensitivity of our results to the permitted date offset.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small,>=Stealth,
+ block/.style={draw=rulegray,fill=fog,inner sep=5pt,align=center,text=ink,text width=3.28cm,minimum height=1.25cm},
+ action/.style={block,fill=moss,draw=pulse!40!white},
+ flow/.style={->,line width=.75pt,color=forest}]
+\node[block] (pv) at (0,0) {\textbf{Wikimedia views}\\Validate counts and\\retain missing days};
+\node[block] (ce) at (0,-1.95) {\textbf{Current Events}\\Resolve redirects and\\preserve dated links};
+\node[block] (x) at (4.45,0) {\textbf{Candidate peaks}\\Rank local maxima by\\volume and log rise};
+\node[block] (y) at (4.45,-1.95) {\textbf{Article-date labels}\\Deduplicate mentions\\and split by title};
+\node[action] (model) at (8.9,0) {\textbf{Fit and validate}\\Train boosted trees and\\choose a cutoff};
+\node[block] (eval) at (8.9,-1.95) {\textbf{Evaluate on test}\\Count matched alerts\\and covered dates};
+\node[action] (rank) at (13.35,0) {\textbf{Detect peaks}\\Score candidates on\\held-out articles};
+\node[action] (site) at (13.35,-1.95) {\textbf{Inspect evidence}\\Compare page views\\and read reports};
+\draw[flow] (pv) -- (x);
+\draw[flow] (ce) -- (y);
+\draw[flow] (x) -- (model);
+\draw[flow] (y.east) -- ++(.39,0) |- ([yshift=-.34cm]model.west);
+\draw[flow] (y) -- (eval);
+\draw[flow] (model) -- (rank);
+\draw[flow] (rank.south) -- (site.north);
+\draw[flow] ([yshift=-.34cm]rank.west) -- ++(-.39,0) |- (eval.east);
+\draw[flow,dashed] (ce.south) -- ++(0,-.48) -| (site.south);
+\node[fill=white,text=forest,font=\sffamily\footnotesize] at (6.68,-3.05) {Retrieve excerpts only after selecting a peak};
+\end{tikzpicture}
+\caption{Study pipeline. The portal supplies labels for training and evaluation. The separate dashed path supplies explanations. The boosted predictors use traffic, title features and the calendar.}
+\Description{Daily views produce candidates. Event links form labels by article and date. The training partition fits the trees, validation chooses thresholds and the test set measures performance. Reports appear after detection.}
+\label{fig:pipe}
+\end{figure*}
+\section{Methodology}
+\subsection{Data collection and preprocessing}
+Figure~\ref{fig:pipe} summarizes the study. We analyzed English Wikipedia between January 1, 2023 and December 31, 2025. The 1,096 dates include February 29, 2024. We collected daily counts through the Wikimedia per-article pageviews endpoint with all access methods and the \texttt{user} agent filter~\cite{wm}. A view counts a request classified as user traffic. One person can generate multiple views.
+
+We also parsed daily pages from the Current Events archive~\cite{portal}. We retained the date, section, nested bullet structure, text, article links and external references. We normalized titles, resolved redirects where possible and distinguished links in the item itself from links inherited from an enclosing topic. Of 115,466 records in the longer portal collection, 28,377 fall in the study period. These include 16,053 prose items and 12,324 topic headers. A header can supply context for several reports. We exclude bare headers from the explanations presented to users.
+
+We formed an event cohort from linked articles. A title qualified if it contained a year from 1900 through 2099, its first and last linked dates were at most 540 days apart, or it had fewer than eight distinct linked dates. This rule limits the influence of repeatedly linked general topics. It can still admit incidental links and favors articles about a particular year. We collapsed repeated links to one record per article and date, preferring an informative contextual description and retaining the longest usable item within the selected group. The resulting 45,151 labels comprise 34,661 direct and 10,490 contextual links.
+
+The catalog combines 24,378 event titles with 1,923 other pages from the original collection. We call the latter controls and exclude them from the supervised evaluation. Absence from the event cohort provides insufficient evidence to treat a control page as a verified negative.
+
+We validated title, date and count fields against the catalog and calendar. The cleaned file contains no duplicate article-days or invalid rows. We observed 25,919 titles. Of these, 6,961 lack at least one daily observation. Another 382 titles returned no usable series. The archive distinguishes absent observations from recorded zeroes. Some features use zero padding in fixed windows. We track history length and availability separately, since padding near the start of a page can exaggerate an apparent increase.
+
+\subsection{Article partitions and weak supervision}
+We assigned entire article histories to partitions using the first eight hexadecimal digits of the SHA-256 hash of the title. For the resulting integer $h$, a title enters test when $h\bmod 5=0$, validation when $h\bmod 10=1$, and training otherwise. Table~\ref{tab:split} counts event titles. This ensures that the test history of a given title never supplies a training target. A single news story can still connect articles in different partitions.
+
+\begin{table}[t]
+\caption{Event cohort by partition. Titles without traffic remain in the recall denominator.}
+\label{tab:split}
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Set & Titles & Labeled dates & No traffic data\\
+\midrule
+Training & 17,054 & 32,108 & 218\\
+Validation & 2,424 & 4,366 & 35\\
+Test & 4,900 & 8,677 & 63\\
+\midrule
+Total & 24,378 & 45,151 & 316\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Let $E_a$ denote the portal dates linked to article $a$. For candidate day $t$ the target is $y_{a,t}=\mathbf{1}\{\min_{d\in E_a}|t-d|\leq 2\}$. A positive example thus means a nearby link. The label does not certify that a story caused the traffic. The feature extractor receives no portal dates, categories or report text for the three boosted detectors. Both the sample of event titles and the targets depend on portal coverage.
+
+\subsection{Candidate peaks and reference traffic}
+Write $v_{a,t}$ for observed views and $x_{a,t}=\log(1+v_{a,t})$. For the observed dates $H_{a,t}$ in the preceding 28 calendar days, define
+\begin{equation}
+ \mu_{a,t}=\frac{1}{|H_{a,t}|}\sum_{s\in H_{a,t}}x_{a,s},
+ \qquad b_{a,t}=\exp(\mu_{a,t})-1 .
+ \label{eq:base}
+\end{equation}
+The interface displays $b_{a,t}$ after at least four observations and reports the ratio $v_{a,t}/b_{a,t}$ only for a positive baseline. For ranking with less history we use all available prior observations, setting the mean log count to zero when the window is empty.
+
+We select observed local maxima with at least five views. A value must exceed its observed left neighbor and equal or exceed its observed right neighbor. A missing neighbor places no restriction. This convention selects the first day of a plateau. We keep the union of the 32 largest maxima by volume and the 32 largest by $x_{a,t}-\mu_{a,t}$, breaking ties by earlier date. A high-volume page and a small page with a sudden rise can both contribute candidates. The cap also means that long sequences of moderate events can go unrepresented.
+
+\subsection{Three boosted classifiers}
+The training set contains 736,720 candidate peaks, of which 24,116 (3.27\%) have positive targets. We fit histogram gradient-boosted trees to these candidates with binary log loss. Given feature vector $z$, the fitted score takes the form
+\begin{equation}
+ s(z)=\left[1+\exp\left\{-\left(\alpha+\eta\sum_{m=1}^{M} f_m(z)\right)\right\}\right]^{-1},
+\end{equation}
+where $\alpha$ is the initial log odds, $f_m$ is a regression tree and $\eta$ controls the step size. We use the score to rank candidate peaks. We did not calibrate it as a probability that a reader visited because of a particular event.
+
+\textbf{Local Boost} uses 29 features, including the rise relative to recent traffic, weekday, variation in earlier observations, available history and the decline after a peak. \textbf{Peak Boost} adds 14 features that compare the peak with the full article history. Examples include its volume rank, the height of the next comparable peak and recurrence near the same calendar date. Both use 140 iterations, a learning rate of 0.075 and at most 15 leaves per tree.
+
+\textbf{Context Boost} adds 49 features for a total of 92. Of these, 36 describe the title, life span, width of a burst and concentration of views over several days. The remaining 13 quantify shared traffic. We built an inverted index of informative words from 18,130 observed training titles, including eligible controls. We exclude the current page from aggregate burst counts and its own neighbor list. We ignore common stop words, purely numeric tokens and terms shorter than three characters. Tokens on more than 500 training titles cannot nominate neighbors.
+
+For a target and a candidate neighbor, we divide the summed inverse-frequency weights of common eligible terms by the weight of their union. We retain at most 16 neighbors. The features measure, among other quantities, their weighted rise above typical log traffic and the share that surge within a day of the target peak. A page with no matching titles receives zero neighbor support. The reference set contains no test or validation histories. The detector still uses later observations of the target page and training pages. Its intended use is retrospective analysis.
+
+Context Boost uses 320 iterations, a learning rate of 0.065 and up to 19 leaves. All three models require at least 55 examples per leaf, use an L2 penalty of 2 and fix the random seed at 881. The training program checks exported tree scores against the fitted estimator on a sample of candidates before saving the model.
+
+\begin{figure}[t]
+\hrule\smallskip
+\textbf{Algorithm 1}\quad Context Boost training and evaluation\par
+\smallskip\hrule\smallskip
+\begin{minipage}{\linewidth}
+\small
+\textbf{Input}\quad Daily views $v$, titles $a$ and portal dates $E_a$.\\
+\textbf{Output}\quad Peak dates and test-set coverage.\\[3pt]
+\textbf{1.} Partition titles by hash into $T$, $V$ and $S$.\\
+\textbf{2.} Index observed titles in $T$ for shared traffic.\\
+\textbf{3. For each} title $a$ with observations \textbf{do}\\
+\hspace*{1em}Find local maxima with at least five views.\\
+\hspace*{1em}Take the union of the two top-32 rankings.\\
+\hspace*{1em}\textbf{For each} candidate date $t$ \textbf{do}\\
+\hspace*{2em}Build $z_{a,t}$ using $a$ and reference titles in $T\setminus\{a\}$.\\
+\hspace*{2em}For labeled training pages, set $y_{a,t}$ from $E_a$.\\
+\textbf{4.} Fit the classifier to training candidates only.\\
+\textbf{5.} Choose suppression radius and cutoff on $V$.\\
+\textbf{6.} Freeze the rule and score candidates in $S$.\\
+\textbf{7.} Count matched peaks and distinct dates covered in $S$.
+\end{minipage}
+\smallskip\hrule
+\Description{The algorithm partitions articles, extracts peaks, builds context features without using held-out titles as references, fits the training labels and freezes a validation rule before scoring the test pages.}
+\end{figure}
+\subsection{Operating points}
+We swept thresholds from 0.05 through 0.80 in increments of 0.01. We varied how far a stronger peak could suppress nearby candidates, testing radii of 0, 2, 4 and 7 days. Validation F1 selected no additional suppression for all three models. The selected cutoffs for Local, Peak and Context Boost were 0.18, 0.22 and 0.19, respectively.
+
+With the suppression rule fixed, we selected three Context Boost profiles by maximizing
+\begin{equation}
+ F_{\beta}=\frac{(1+\beta^2)PR}{\beta^2P+R}
+\end{equation}
+on validation articles. Focused weights precision more heavily ($\beta=0.5$), Balanced uses $\beta=1$, and Broad emphasizes recall ($\beta=2$). The application defaults to Balanced. Figure~\ref{fig:curve} shows what a user gives up by moving the cutoff in either direction.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=9.46cm,y=3.85cm,font=\scriptsize\sffamily]
+\foreach \y/\lab in {0/0,.25/25,.5/50,.75/75,1/100}{
+  \draw[rulegray,very thin] (.05,\y) -- (.8,\y);
+  \node[anchor=east] at (.05,\y) {\lab\%};}
+\foreach \x/\lab in {.05/0.05,.19/0.19,.35/0.35,.5/0.50,.65/0.65,.8/0.80}
+  \node[anchor=north] at (\x,0) {\lab};
+\draw[ink,thin,dashed] (.19,0) -- (.19,.925);
+\node[anchor=south,ink] at (.19,.925) {Balanced};
+\draw[pulse,thick] plot coordinates {\precisiontrace};
+\draw[violet,thick,dashed] plot coordinates {\recalltrace};
+\draw[umber,very thick] plot coordinates {\harmonictrace};
+\fill[umber] (.19,.4053) circle (1.8pt);
+\node[anchor=east,pulse,fill=white,inner sep=1.3pt] at (.78,.978) {\textbf{Precision}};
+\node[anchor=west,violet,fill=white,inner sep=1.2pt] at (.06,.665) {\textbf{Recall}};
+\node[anchor=west,umber] at (.40,.435) {\textbf{F1}};
+\node[anchor=north] at (.425,-.10) {Score threshold};
+\end{tikzpicture}
+\caption{Validation results across 76 cutoffs at zero suppression. F1 peaks at 0.4053 for the 0.19 cutoff.}
+\Description{Precision increases and recall falls at higher cutoffs. The F1 curve rises until about 0.19 and then gradually falls.}
+\label{fig:curve}
+\end{figure}
+\subsection{Evidence retrieval and explanation}
+After a user selects an alert, WikiPulse searches the five-day window for direct article links, topic links and explicit title mentions. It ranks candidate passages by date proximity, type of link and textual relevance. A related-pages panel identifies articles named in the reports whose traffic reached at least twice the median for the same weekday over preceding weeks. That panel uses the reports after detection and is separate from the training-title features.
+
+We supply the language model with the measurements, the current and preceding questions and up to five excerpts. When another sufficiently distant peak exists, it can also receive two excerpts associated with that date. Each excerpt includes its own report date and peak date. The server rejects citations outside the supplied list, missing quoted phrases, selected numerical inconsistencies and several common phrasings that overstate causality. It builds source links from the archive. If checks fail, the interface supplies a labeled summary from the measurements. If there are no reports, it skips the model request.
+
+\section{Experimental Evaluation}
+\subsection{Computing environment and baselines}
+We ran the final boosted models and the evaluation on an Apple M6 computer with 16 GB of memory and macOS 27 on ARM64. The local environment used Python 3.15.2, NumPy 2.5.5, pandas 3.1.2 and scikit-learn 1.9.1. The training code limits the Context Boost CPU thread pool to four threads. The saved event CNN run used the PyTorch Metal Performance Shaders backend. We stored the fitted trees as numeric arrays in JSON so the web application and evaluation program could share the same decisions.
+
+Our custom seasonal detector estimates expected log views using up to eight earlier observations on the same weekday, with a fallback for short histories. It standardizes the residual against its recent median and median absolute deviation. The non-test sweep selected a robust score of 4.5. The detector also checks for a positive residual and at least 1.5 times the expected views. It merges flags separated by at most one quiet day. Comparators include a raw-count variant, a rolling z-score, seasonal-trend decomposition using LOESS (STL), and Isolation Forest. The benchmark fits Isolation Forest on 300,000 observations from non-test titles.
+
+We also evaluated a weekday exponential smoother, ridge regression with lagged traffic, a neural next-day forecast and a logistic event classifier. The latter combines seasonal signals with information about the shape of the rise and co-mentioned pages. We treat the use of portal-derived co-mentions in these older experiments as a difference in available information between models.
+
+The event CNN uses 56-day windows ending on the candidate day. Its 13 channels include log traffic, a missingness mask, residuals, relative changes, weekday indicators and co-mention activity. Dilated temporal convolutions feed a next-day forecast and a separate event score. The selected peak rule requires an event score of 0.85 and a threefold rise, with a cap of eight peaks per article. A supplementary rule checks large bursts when a page has at most 13 prior observations. We evaluate this supervised model on the expanded corpus. The earlier hybrid forecasting pilot measured alert volume on a smaller validation set.
+
+\subsection{Evaluation protocol}
+For a predicted alert interval $[l_i,r_i]$ on article $a_i$, let
+\begin{equation}
+ M_i=\{(a_i,d):d\in E_{a_i},\ l_i-w\le d\le r_i+w\}.
+\end{equation}
+Our boosted models use $l_i=r_i$, the peak date. Older episode detectors can receive credit for a longer time span. For $N$ alerts on test event pages and the set $G$ of labeled article-days, we calculate
+\begin{equation}
+ P=\frac{\sum_{i=1}^{N}\mathbf{1}\{|M_i|>0\}}{N},
+ \qquad R=\frac{|\bigcup_{i=1}^{N}M_i|}{|G|}.
+\end{equation}
+The default tolerance $w=2$ allows for timing differences between publication and readership. One peak can cover several dates. Conversely, multiple nearby peaks can each count toward precision while contributing only one distinct date to recall. We use $F_1=2PR/(P+R)$ as a summary and retain both raw counts. Sixty-three test titles have no observations. Excluding them would remove difficult cases from the denominator.
+
+\begin{table}[t]
+\caption{Held-out event pages, with two days of tolerance. Precision and recall are percentages. Rows use each detector's own alert rule.}
+\label{tab:methods}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Detector & Alerts & $P$ & $R$ & $F_1$\\
+\midrule
+\textbf{Context Boost} & 7,470 & 42.34 & 36.51 & \textbf{0.3921}\\
+Peak Boost & 6,169 & 45.44 & 32.50 & 0.3789\\
+Local Boost & 7,310 & 36.94 & 31.34 & 0.3391\\
+Event CNN + young pages & 8,769 & 30.15 & 32.41 & 0.3124\\
+Event CNN alone & 7,757 & 30.84 & 29.02 & 0.2990\\
+Logistic event model & 6,499 & 29.28 & 23.87 & 0.2630\\
+Weekday median & 35,197 & 9.87 & 43.59 & 0.1610\\
+Neural forecast & 37,574 & 9.31 & 42.51 & 0.1527\\
+Ridge forecast & 47,726 & 8.18 & 47.50 & 0.1396\\
+Weekday smoother & 51,649 & 7.11 & 44.75 & 0.1227\\
+Isolation Forest & 5,308 & 12.55 & 10.22 & 0.1127\\
+Raw seasonal counts & 92,117 & 5.21 & 60.18 & 0.0959\\
+Rolling z-score & 96,364 & 4.79 & 55.96 & 0.0883\\
+STL residual & 245,671 & 2.46 & 73.87 & 0.0475\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{How much did the detector improve?}
+Table~\ref{tab:methods} illustrates the effect of alert volume. STL covered 6,410 dates but produced 245,671 alerts. Reviewers would find a portal match for about one alert in 41. The weekday median reduced the workload substantially, but 31,723 alerts still lacked a match. The supervised event CNN gained 294 covered dates when we added the young-page rule, raising F1 from 0.2990 to 0.3124.
+
+Local Boost exceeded that CNN result using only measurements around a peak and its available history. Adding full-archive prominence features increased F1 by 0.0398 for Peak Boost, with the same candidates and tree settings. The number of alerts fell by 1,141 while the number of covered dates rose by 101. The gain suggests that the prominence of a peak relative to other peaks on the same page carries information beyond its immediate rise.
+
+Context Boost produced 3,163 matched alerts among 7,470 and covered 3,168 distinct dates. It covered 356 more dates than the augmented CNN while producing 1,818 fewer unmatched alerts. Compared with Peak Boost, precision fell by 3.10 percentage points and recall rose by 4.01 points. A paired comparison of the actual dates clarifies that change. Both boosted models covered 2,777 dates. Only Context Boost covered 391 and only Peak Boost covered 43. Both missed 5,466. Choosing the higher F1 therefore drops some previously recoverable cases.
+
+We drew 1,000 bootstrap samples of whole test articles with replacement. Each sampled title carried its alerts and all its labels together, including titles with no predictions. The central 95\% of Context Boost F1 scores ranged from 0.3801 to 0.4047. Applying the same resampled titles to both models gave a paired F1 difference of $+0.0081$ to $+0.0185$ relative to Peak Boost. These intervals describe variation across sampled articles for fixed fitted models. They omit retraining uncertainty and dependence between articles about one story.
+
+\subsection{Which features and cutoffs matter?}
+To isolate the reference features, we compared two 180-iteration fits on validation articles. With the same candidate set and tree settings, omitting the 13 shared-traffic features gave F1 of 0.3923. Restoring them raised F1 to 0.3990. With all 92 features and 320 iterations, the final validation score was 0.4053. This comparison supports a modest contribution from shared traffic. The full test difference between Peak Boost and Context Boost also includes changes in title features, local measurements and model capacity.
+
+\begin{table}[t]
+\caption{Review workload on the same test pages. The score cutoffs were chosen on validation. An unmatched alert has no nearby portal label.}
+\label{tab:profiles}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & Focused & Balanced & Broad\\
+\midrule
+Cutoff & 0.39 & 0.19 & 0.10\\
+Alerts & 3,354 & 7,470 & 13,887\\
+Unmatched alerts & 1,277 & 4,307 & 9,874\\
+Covered dates & 2,151 & 3,168 & 3,971\\
+Precision & 61.93\% & 42.34\% & 28.90\%\\
+Recall & 24.79\% & 36.51\% & 45.76\%\\
+F1 & 0.3541 & 0.3921 & 0.3543\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:profiles} translates those choices into a review budget. Switching from Balanced to Broad yields another 803 dates and 5,567 additional unmatched alerts. That is about seven extra unmatched alerts per additional date. Focused and Broad have nearly equal F1, but Broad produces more than four times as many alerts. For a small editorial team, the number of items to read can matter more than the difference between those F1 scores.
+
+\subsection{Timing and a calendar displacement check}
+The same 7,470 Balanced alerts give markedly different scores as the date tolerance changes (Table~\ref{tab:timing}). Allowing one day on either side adds 1,653 covered dates over exact matching. The second day adds 210 more. Reporting the window is essential because an evaluation that requires the exact portal date would give a much smaller estimate of coverage.
+
+\begin{table}[t]
+\caption{Timing sensitivity without retraining. The test denominator stays at 8,677 labeled dates.}
+\label{tab:timing}
+\centering\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Tolerance & Covered & Precision & Recall & F1\\
+\midrule
+Same day & 1,305 & 17.47\% & 15.04\% & 0.1616\\
+$\pm1$ day & 2,958 & 37.90\% & 34.09\% & 0.3589\\
+$\pm2$ days & 3,168 & 42.34\% & 36.51\% & 0.3921\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Could frequent peaks on popular articles account for the overlap? We held the article and weekday fixed and shifted each label exactly four weeks earlier or later. We restricted the comparison to the 8,234 labels at least 30 days from either boundary so all three five-day windows fit. The observed dates had 3,024 matches (36.73\%). The earlier dates had 100 (1.21\%) and the later dates had 107 (1.30\%). This check shows that the alignment depends strongly on the dates. A displaced window may capture another real event or precede the creation of a page. The comparison cannot identify what prompted readers to visit.
+
+\subsection{Where coverage fails}
+We classified each missed test date by inspecting the input and candidate set within its five-day window. Table~\ref{tab:errors} separates the limits of data collection from those of the cutoff. The 597 windows with no observations include dates on partially observed pages as well as pages with no history. The next 1,625 windows contain observations but no retained local maximum. A gradual increase, a small peak or a peak that lost both top-32 rankings can produce this outcome.
+
+\begin{table}[t]
+\caption{Mutually exclusive outcomes for 5,509 dates missed by Balanced. The final two rows have a scored candidate.}
+\label{tab:errors}
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Reason & Dates & Share\\
+\midrule
+No observed day in the window & 597 & 10.8\%\\
+No retained candidate & 1,625 & 29.5\%\\
+Best score below 0.10 & 2,484 & 45.1\%\\
+Best score in $[0.10,0.19)$ & 803 & 14.6\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Even if the classifier accepted every retained candidate, at most 6,455 of the 8,677 labeled dates (74.39\%) could be covered under this rule. That ceiling ignores the cost in precision. It identifies a concrete experiment for future work, namely whether extending candidate selection to sustained increases recovers useful dates at the same review budget.
+
+Coverage also varies with the type of link and subject matter. Context Boost covered 2,373 of 6,771 direct-link dates (35.05\%) and 795 of 1,906 inherited topic dates (41.71\%). A broader label can coincide with a widely followed story. Restricting evaluation to direct links would change both the mix of topics and the denominator.
+
+\begin{table}[t]
+\caption{Selected topics for Balanced. The final column uses alert precision and date recall within each topic.}
+\label{tab:topics}
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Topic & Covered / dates & Precision & F1\\
+\midrule
+Arts and culture & 129 / 232 & 43.94\% & 0.4877\\
+Sports & 329 / 606 & 39.72\% & 0.4588\\
+Disasters and accidents & 437 / 1,189 & 46.78\% & 0.4117\\
+Science and technology & 100 / 261 & 40.68\% & 0.3946\\
+Law and crime & 540 / 1,630 & 37.89\% & 0.3535\\
+Health and environment & 47 / 227 & 34.48\% & 0.2587\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Arts and culture had the highest F1 among the named categories, while health and environment had the lowest (Table~\ref{tab:topics}). A scheduled ceremony or final may concentrate views on one date. A developing issue may attract sustained traffic over weeks. The grouping is descriptive. Category sizes, the titles selected by editors and the frequency of repeated links all differ.
+
+\section{Prototype and Evidence Review}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.96\textwidth]{wikipulse.png}
+\caption{The current WikiPulse explorer for DeepSeek. The selected peak on January 28, 2025 follows the linked portal item by one day. The dashed line shows the trailing baseline. The report excerpt is attributed to English Wikipedia contributors, Current Events for January 27, 2025~\cite{portal}, under CC BY-SA 4.0.}
+\Description{A screen capture of WikiPulse with Context Boost and Balanced selected. A 30-day plot peaks at 860,907 views. The evidence panel shows the prior baseline of 6,179 and links to Current Events and Reuters.}
+\label{fig:site}
+\end{figure*}
+WikiPulse indexes 38,270 Balanced peaks across 20,041 articles in the complete catalog. This browsing index includes training, validation and control titles. Only the test event cohort enters the headline scores. The local prototype runs at \url{http://127.0.0.1:8766/}. Appendix~\ref{app:access} gives the launch command and repository location.
+
+Users can search articles, switch detectors, change the sensitivity profile and compare two articles on the same dates. The Models view includes a review of missed dates with the underlying portal passage, counts for the five-day window and the strongest nearby candidate. When Broad recovers a date, the reviewer can open that exact peak. The interface exports daily data, model comparisons and Markdown case notes.
+
+\subsection{Three cases with different interpretations}
+\paragraph{A delayed match.}
+DeepSeek had 660,952 views on January 27, 2025, followed by 860,907 on January 28 and 451,927 on January 29. The peak was about 139 times the preceding baseline of 6,179 views. Figure~\ref{fig:site} shows the nearby report about a technology-stock selloff. The timeline makes the candidate connection inspectable. Page views alone cannot separate interest in the model release from interest in the market reaction.
+
+\paragraph{A recurring peak.}
+Juneteenth reached 1,050,352 views on June 19, 2023, 946,353 on the same date in 2024 and 1,150,592 in 2025. The 2025 peak has no test label within two days. Calling this a false alarm without qualification would obscure the recurrence. The 2023 peak, in contrast, had a nearby report about an incident at a celebration. The repeated June 19 peaks give readers a reason to question how much of the traffic that single report explains.
+
+\paragraph{Repeated coverage.}
+The article \emph{Corruption in the Philippines} had 14 labeled dates. Peak Boost marked none. Context Boost selected September 21, 2025, when 2,746 views exceeded the baseline of about 739. Its window covered September 21 and 23, leaving 12 dates uncovered. One event thread can generate many dated mentions without a separate readership peak for each one.
+
+\subsection{Retrieval quality and the language model}
+For each matched alert we asked whether retrieval reproduced a reference passage on the correct date. Among 3,163 matched test alerts, the first returned item agreed for 3,120 (98.64\%), and the first five included an agreement for 3,161. The portal supplies both the references and the candidate text. This high agreement checks the lookup implementation. It tells us little about whether the story was central to the article or a generated explanation was justified.
+
+We examined three live responses from \texttt{gpt-4o-mini} during development. An early DeepSeek response attributed the traffic increase too confidently to the selloff. We tightened the wording instructions and added a rule for causal claims. A second response distinguished the July launch and August landing of Chandrayaan-3 and quoted both corresponding reports. A third response called the 382,541 views recorded the day before Juneteenth the peak. The measured peak was 1,050,352. We added a consistency check for explicit peak counts.
+
+When we replayed the three responses, only the comparison passed the revised checks. We used these cases to design the checks, so the exercise cannot establish accuracy on new questions. A valid quote can still accompany a misleading interpretation.
+
+\section{Discussion}
+An editor seeking a small queue of likely matches can choose Focused. A researcher studying missed events can inspect the additional candidates revealed by Broad. Those choices depend on the task. A 0.3921 F1 score against portal links leaves substantial uncertainty even for the best-performing detector.
+
+Several factors limit generalization. First, the event cohort depends on mention history. The test results apply to that cohort, and the overall rate of false alarms across Wikipedia remains unknown. Second, the article split allows separate pages about one event to appear in different partitions. Shared traffic on training titles may therefore help more than it would on a genuinely new story. Third, the models use later observations. A peak that appears unique in the complete archive may have been indistinguishable from earlier fluctuations at the time.
+
+The team had already inspected earlier results on this test partition before developing Context Boost. We chose the new operating points on validation articles, but repeated use of the same test collection limits the strength of an external generalization claim. Future evaluation should freeze the full design before obtaining a new test period.
+
+\section{Conclusions and Future Work}
+A classifier that combines peak shape, article history and shared traffic achieved the strongest balance of matched alerts and covered dates in this archive. Compared with Peak Boost, it gained 348 dates and added 941 unmatched alerts. For 2,222 missed dates there was no candidate to score.
+
+We would next compare a sustained-rise detector against the existing candidate rule at a fixed number of alerts. A prospective version would restrict features to information available at the decision date and report detection delay. Evaluation on a later period with related stories grouped together would test transfer to unseen events. Finally, independent reviewers should judge a stratified sample of matched and unmatched alerts, recording whether the cited passage is relevant, whether its date is correct and whether the explanation claims more than the evidence supports.
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\appendix
+\section{Prototype and Reproduction Guide}
+\label{app:access}
+\paragraph{Project repository.}
+The private project repository is \url{https://github.com/sai-alekhya-m/wikipedia-anomaly-detection}. The analysis uses branch \texttt{project-complete}, code revision \texttt{cf198e2}. Downloading the updated files requires access to the repository and synchronization of the local commits.
+
+\paragraph{Prototype.}
+Open \url{http://127.0.0.1:8766/} on the computer running the server. This is a local deployment. For Figure~\ref{fig:site}, select DeepSeek, Context Boost, Balanced and 30 days around January 28, 2025.
+
+\paragraph{Sample run.}
+Use Python 3.11 or newer and Git LFS. From the project root, run
+\begin{verbatim}
+git lfs pull
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install jupyterlab
+python -m jupyter lab notebooks/WikiPulse.ipynb
+\end{verbatim}
+Run all cells to recompute the principal comparisons and the timing check. The expected Balanced output is 7,470 alerts, 3,163 matches, 3,168 covered dates and F1 of 0.3921.
+
+\paragraph{Full tree-model rebuild.}
+Use a separate checkout to avoid replacing saved results. The last command starts the site.
+\begin{verbatim}
+python src/train_peaks.py
+python src/train_context.py
+python src/audit_peaks.py
+python src/audit_misses.py
+python -m unittest discover -s tests
+python src/prototype.py --port 8766
+\end{verbatim}
+Only live AI answers require a server-side API key and may incur charges. The README describes the offline workflow.
+\end{document}

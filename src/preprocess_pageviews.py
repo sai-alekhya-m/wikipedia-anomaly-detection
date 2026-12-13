@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
 """Validate the downloaded page views and write a gzip CSV.
 
-Missing articles stay in data/raw/pageviews_missing.csv. They are not filled
+Missing articles stay in the missing-article CSV. They are not filled
 with zeros. Short holes inside an article are left as holes; the detector
 fills gaps of at most three days later, and only for scoring.
+
+--articles, --jsonl, --output, and --summary override the paths below.
+The defaults stay on the original cleaned file. A non-default --output
+gets its own gap, invalid, and missing reports, so the original reports
+are left in place.
 """
 
 from __future__ import annotations
 
+import argparse
 import csv
 import gzip
 import json
@@ -26,20 +32,72 @@ INVALID = ROOT / "data" / "processed" / "pageviews_invalid.csv"
 SUMMARY = ROOT / "data" / "processed" / "pageviews_preprocessing_summary.json"
 
 
+def resolve_path(path):
+    path = Path(path)
+    if not path.is_absolute():
+        path = ROOT / path
+    return path
+
+
+def output_stem(path):
+    name = path.name
+    if name.endswith(".csv.gz"):
+        return name[: -len(".csv.gz")]
+    if name.endswith(".gz"):
+        return name[:-3]
+    return path.stem
+
+
+def companion_paths(output):
+    """Return gap, invalid, and missing paths for this gzip.
+
+    The default clean file keeps the original report names. Any other gzip
+    writes sibling reports and does not replace those originals.
+    """
+    if output.resolve() == CLEAN.resolve():
+        return GAPS, INVALID, MISSING
+    stem = output_stem(output)
+    gaps = output.parent / f"{stem}_gap_summary.csv"
+    invalid = output.parent / f"{stem}_invalid.csv"
+    if stem.startswith("pageviews_"):
+        missing_name = "pageviews_missing_" + stem[len("pageviews_"):] + ".csv"
+    else:
+        missing_name = stem + "_missing.csv"
+    missing = ROOT / "data" / "raw" / missing_name
+    return gaps, invalid, missing
+
+
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(description="Validate page views and write a gzip CSV.")
+    parser.add_argument("--articles", type=Path, default=ARTICLES, help="Default: data/raw/articles.csv")
+    parser.add_argument("--jsonl", type=Path, default=JSONL, help="Default: data/raw/pageviews.jsonl")
+    parser.add_argument("--output", type=Path, default=CLEAN, help="Default: data/processed/pageviews_clean.csv.gz")
+    parser.add_argument(
+        "--summary",
+        type=Path,
+        default=SUMMARY,
+        help="Default: data/processed/pageviews_preprocessing_summary.json",
+    )
+    parser.add_argument("--missing", type=Path, default=None, help="Override the missing-article CSV.")
+    parser.add_argument("--gaps", type=Path, default=None, help="Override the gap summary CSV.")
+    parser.add_argument("--invalid", type=Path, default=None, help="Override the invalid-row CSV.")
+    return parser.parse_args(argv)
+
+
 def parse_day(value):
     return datetime.strptime(value[:10], "%Y-%m-%d").date()
 
 
-def read_titles():
-    with ARTICLES.open(newline="", encoding="utf-8") as handle:
+def read_titles(path=ARTICLES):
+    with path.open(newline="", encoding="utf-8") as handle:
         return [row["article"].strip() for row in csv.DictReader(handle) if row["article"].strip()]
 
 
-def load_records():
+def load_records(path=JSONL):
     latest = {}
-    if not JSONL.is_file():
-        raise SystemExit(f"No download file at {JSONL}. Run src/collect_pageviews.py first.")
-    with JSONL.open(encoding="utf-8") as handle:
+    if not path.is_file():
+        raise SystemExit(f"No download file at {path}. Run src/collect_pageviews.py first.")
+    with path.open(encoding="utf-8") as handle:
         for line in handle:
             line = line.strip()
             if not line:
@@ -123,17 +181,30 @@ def write_csv(path, rows, fields):
         writer.writerows(rows)
 
 
-def main():
-    titles = read_titles()
-    records = load_records()
+def main(argv=None):
+    args = parse_args(argv)
+    articles_path = resolve_path(args.articles)
+    jsonl_path = resolve_path(args.jsonl)
+    output_path = resolve_path(args.output)
+    summary_path = resolve_path(args.summary)
+    gap_path, invalid_path, missing_path = companion_paths(output_path)
+    if args.gaps is not None:
+        gap_path = resolve_path(args.gaps)
+    if args.invalid is not None:
+        invalid_path = resolve_path(args.invalid)
+    if args.missing is not None:
+        missing_path = resolve_path(args.missing)
+
+    titles = read_titles(articles_path)
+    records = load_records(jsonl_path)
     invalid = []
     gaps = []
     missing = []
     errors = []
     rows_written = 0
     duplicate_rows = 0
-    CLEAN.parent.mkdir(parents=True, exist_ok=True)
-    temporary = CLEAN.with_name(CLEAN.name + ".partial")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = output_path.with_name(output_path.name + ".partial")
     with gzip.open(temporary, "wt", encoding="utf-8", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["article", "date", "views"])
@@ -152,7 +223,9 @@ def main():
                 errors.append(article)
                 continue
             kept = clean_points(article, record.get("points") or [], invalid)
-            duplicate_rows += sum(1 for row in invalid if row["article"] == article and row["reason"] == "duplicate article-day")
+            duplicate_rows += sum(
+                1 for row in invalid if row["article"] == article and row["reason"] == "duplicate article-day"
+            )
             for day in sorted(kept):
                 writer.writerow([article, day.isoformat(), kept[day]])
                 rows_written += 1
@@ -162,11 +235,11 @@ def main():
         temporary.unlink(missing_ok=True)
         print(f"{len(errors)} articles have no finished download. Re-run src/collect_pageviews.py.")
         raise SystemExit(1)
-    temporary.replace(CLEAN)
+    temporary.replace(output_path)
 
-    write_csv(MISSING, missing, ["article", "http_status"])
-    write_csv(GAPS, gaps, ["article", "observed_days", "missing_days", "gap_runs", "max_gap_days"])
-    write_csv(INVALID, invalid, ["article", "date", "views", "reason"])
+    write_csv(missing_path, missing, ["article", "http_status"])
+    write_csv(gap_path, gaps, ["article", "observed_days", "missing_days", "gap_runs", "max_gap_days"])
+    write_csv(invalid_path, invalid, ["article", "date", "views", "reason"])
     articles_with_gaps = sum(1 for row in gaps if row["missing_days"])
     summary = {
         "window": [PAGEVIEW_START.isoformat(), PAGEVIEW_END.isoformat()],
@@ -180,9 +253,10 @@ def main():
         "articles_with_gaps": articles_with_gaps,
         "missing_days": sum(row["missing_days"] for row in gaps),
         "max_gap_days": max((row["max_gap_days"] for row in gaps), default=0),
-        "output": str(CLEAN.relative_to(ROOT)),
+        "output": output_path.relative_to(ROOT).as_posix(),
     }
-    SUMMARY.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    summary_path.parent.mkdir(parents=True, exist_ok=True)
+    summary_path.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
 
 

@@ -1,0 +1,7 @@
+{
+  "model": "gpt-4o-mini",
+  "labeled_spikes": 3604,
+  "explanation_top1": 0.7353,
+  "explanation_top1_exact_sentence": 0.6665,
+  "definition": "explanation_top1 matches the linear ranker: the chosen sentence's date is within two days of a portal label. explanation_top1_exact_sentence requires the chosen text to be that label."
+}

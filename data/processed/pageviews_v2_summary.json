@@ -1,0 +1,17 @@
+{
+  "window": [
+    "2023-01-01",
+    "2025-12-31"
+  ],
+  "articles_requested": 26301,
+  "articles_collected": 25919,
+  "articles_missing": 382,
+  "articles_without_a_finished_download": 0,
+  "rows": 25762095,
+  "invalid_rows": 0,
+  "duplicate_rows": 0,
+  "articles_with_gaps": 6961,
+  "missing_days": 2645129,
+  "max_gap_days": 1095,
+  "output": "data/processed/pageviews_v2.csv.gz"
+}

@@ -1,0 +1,95 @@
+{
+  "chosen_threshold": 4.5,
+  "rule": "Maximum F1 on non-test event articles only; ties closest to 3.5",
+  "match_window_days": 2,
+  "thresholds": {
+    "2.5": {
+      "overall": {
+        "spikes": 332706,
+        "spikes_on_labeled_articles": 332706,
+        "unexplained_spikes": 0,
+        "true_positive_spikes": 18757,
+        "false_positive_spikes": 313949,
+        "labeled_events": 36474,
+        "covered_events": 20350,
+        "missed_events": 16124,
+        "precision": 0.0564,
+        "recall": 0.5579,
+        "f1": 0.1024
+      }
+    },
+    "3.0": {
+      "overall": {
+        "spikes": 255899,
+        "spikes_on_labeled_articles": 255899,
+        "unexplained_spikes": 0,
+        "true_positive_spikes": 17637,
+        "false_positive_spikes": 238262,
+        "labeled_events": 36474,
+        "covered_events": 19140,
+        "missed_events": 17334,
+        "precision": 0.0689,
+        "recall": 0.5248,
+        "f1": 0.1218
+      }
+    },
+    "3.5": {
+      "overall": {
+        "spikes": 205201,
+        "spikes_on_labeled_articles": 205201,
+        "unexplained_spikes": 0,
+        "true_positive_spikes": 16479,
+        "false_positive_spikes": 188722,
+        "labeled_events": 36474,
+        "covered_events": 17877,
+        "missed_events": 18597,
+        "precision": 0.0803,
+        "recall": 0.4901,
+        "f1": 0.138
+      }
+    },
+    "4.0": {
+      "overall": {
+        "spikes": 168768,
+        "spikes_on_labeled_articles": 168768,
+        "unexplained_spikes": 0,
+        "true_positive_spikes": 15274,
+        "false_positive_spikes": 153494,
+        "labeled_events": 36474,
+        "covered_events": 16577,
+        "missed_events": 19897,
+        "precision": 0.0905,
+        "recall": 0.4545,
+        "f1": 0.1509
+      }
+    },
+    "4.5": {
+      "overall": {
+        "spikes": 141059,
+        "spikes_on_labeled_articles": 141059,
+        "unexplained_spikes": 0,
+        "true_positive_spikes": 14124,
+        "false_positive_spikes": 126935,
+        "labeled_events": 36474,
+        "covered_events": 15332,
+        "missed_events": 21142,
+        "precision": 0.1001,
+        "recall": 0.4204,
+        "f1": 0.1617
+      }
+    }
+  },
+  "non_test_event_articles": 19478,
+  "non_test_event_articles_with_views": 19225,
+  "control_spikes_per_article": 7.444444444444445,
+  "control_spikes": 11122,
+  "control_articles_observed": 1494,
+  "control_articles_missing": 57,
+  "control_rate_scope": "observed non-test controls only",
+  "threshold_fit_excludes_test": true,
+  "label_meaning": "Portal links are event-associated labels, not verified anomaly ground truth. A linked article-date can have no unusual traffic spike.",
+  "mode": "v2",
+  "pageviews": "data\\processed\\pageviews_v2.csv.gz",
+  "labels": "data\\processed\\event_page_labels.csv",
+  "articles": "data\\raw\\articles_v2.csv"
+}
