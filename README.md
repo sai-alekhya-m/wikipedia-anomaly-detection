@@ -1,10 +1,79 @@
 # WikiPulse
 
-**Which Wikipedia articles drew unusual attention, and what happened around the peak?**
+WikiPulse finds unusual spikes in English Wikipedia traffic and helps you investigate what happened around them. Search an article, compare its pageviews with another article, and read nearby reports from Wikipedia’s Current Events portal.
 
-WikiPulse explores daily user pageviews on English Wikipedia from January 2023 through December 2025. It combines a historical spike detector, a searchable archive of 38,270 detected peaks and links to contemporary reporting. You can run the archive, charts, comparisons and evidence search locally without an API key.
+The archive includes **38,270 peaks from 2023–2025**. The trained models run locally. You can explore the archive without an API key, training a model, or installing Node.js.
 
-[Read the experiment notes](docs/report_notes.md) · [Model results](results/context_metrics.json) · [Evidence audit](results/context_audit.json)
+[Run the website](#run-the-website) · [Try an example](#try-an-example) · [Final report (PDF)](docs/final-report/CSE881-WikiPulse-Final-Report.pdf) · [Evaluation notebook](notebooks/WikiPulse.ipynb)
+
+## Run the website
+
+You’ll need **Python 3.11 or newer** and **[Git LFS](https://git-lfs.com/)**. Open a terminal in the project folder, where you see `requirements.txt` and the `src` directory.
+
+### 1. Download the data
+
+If you already have the full data files, skip this step. Otherwise, run these commands in your Git checkout to download the large files. You’ll need access to the private repository.
+
+```bash
+git lfs install --local
+git lfs pull
+```
+
+### 2. Install and start
+
+**macOS or Linux**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python src/prototype.py
+```
+
+**Windows PowerShell**
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe src/prototype.py
+```
+
+On Windows, replace `-3.11` with your installed Python version if needed.
+
+### 3. Open WikiPulse
+
+Wait for the terminal to print the address, then open **[http://127.0.0.1:8765](http://127.0.0.1:8765)**. The first launch builds an index of 25,762,095 daily observations in `.cache/`. Later runs reuse it.
+
+Keep the terminal open while you browse. Press **Ctrl+C** to stop. To start again, run `.venv/bin/python src/prototype.py` on macOS or Linux, or repeat the last PowerShell command on Windows.
+
+<details>
+<summary>Troubleshooting</summary>
+
+- **Address already in use** — Add `--port 8766` to the server command and open [http://127.0.0.1:8766](http://127.0.0.1:8766).
+- **Missing or invalid pageview data** — Run `git lfs pull` in the repository root. Check that `data/processed/pageviews_v2.csv.gz` is a full gzip archive. A small text file is a Git LFS pointer.
+- **PyTorch won’t install** — For the three boosted models and evidence browser, install `numpy` and `pandas` in the virtual environment with `python -m pip install numpy pandas`. The app hides unavailable detectors.
+
+</details>
+
+## Try an example
+
+1. Press **/** and search for **DeepSeek**. Open the article in **Explorer** with **Context Boost** and **Balanced** selected.
+2. Select the **January 28, 2025** peak. You should see **860,907 views**. Choose **View evidence** and compare the dates of nearby reports with the traffic peak. A nearby story is a clue. The timing alone cannot establish a cause.
+3. Choose **Compare** to overlay another article, or download **Case notes** to save the measurements and source links.
+
+![WikiPulse showing the DeepSeek traffic spike and nearby reporting](docs/final-report/wikipulse.png)
+
+Use **Discover** to browse peaks by year, topic or event match. **Models** shows how many labeled events each detector missed. Try **Focused** for fewer alerts or **Broad** for more coverage. **Balanced** had the highest validation F1 of the three settings.
+
+The server runs on your computer. Shared links work for teammates running a copy at the same address. Bookmarks stay in your browser. Looking up titles outside the archive requires a connection to Wikimedia.
+
+## Optional AI explanations
+
+Use **Ask about this spike** to ask a specific question about the change in traffic, source relevance or a comparison. For live answers, set `OPENAI_API_KEY` in the server environment or in a local, ignored `.env` file in the repository root. Never commit a real key.
+
+The browser sends a question only after a visitor chooses a prompt or submits text. For an uncached answer, the server sends OpenAI the question, previous question in this dialog, selected article, peak statistics, related traffic, up to five local excerpts for the selected date and up to two for a different peak on that page. This can incur API charges. The website uses the existing `gpt-4o-mini` client. It checks source IDs, exact quoted passages, selected counts and phrases that overstate causality. Links come from the archive. Click a quote to highlight the matching words. Those checks cannot verify every claim. Review the excerpts.
+
+If there is no relevant excerpt, the app skips generation. When checks fail or the service or key is unavailable, the site shows a labeled archive summary. Custom questions may only receive general context in this case. The server caches validated replies in `.cache/insights/` using a hash of the model, instructions, evidence and question. The browser never receives the key.
 
 ## CSE 881 report and example run
 
@@ -20,40 +89,6 @@ python -m jupyter lab notebooks/WikiPulse.ipynb
 Select **Run → Run All Cells**. Leave `REFIT = False` for the sample run. This mode reads the labels, split assignments and predictions with the Python standard library. It recomputes alert and event counts for the event CNN with its young-page rule, Peak Boost and Context Boost. It also checks every missed test date and compares the same dates shifted by four weeks. The notebook reports the remaining historical baselines from saved counts. No API key or full traffic download is needed for this check.
 
 Expected Balanced output is **7,470 alerts, 3,163 matched alerts, 3,168 covered dates and 0.3921 F1**. To retrain, follow the full experiment instructions below in a separate checkout with Git LFS files present. To rebuild the report, open `docs/final-report/main.tex` with XeLaTeX and BibTeX, or run `tectonic main.tex` inside that directory. Keep the bibliography, plot data and screenshot alongside the source.
-
-## Start the site
-
-Use Python 3.11 or newer and Git LFS. Run these commands from the repository root. If the large data files are already present, skip the LFS commands.
-
-```bash
-git lfs install --local
-git lfs pull
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python src/prototype.py
-```
-
-Open [127.0.0.1:8765](http://127.0.0.1:8765). If that port is occupied, use `python src/prototype.py --port 8766` and open [127.0.0.1:8766](http://127.0.0.1:8766). Wait for the server to print the URL. On first launch it indexes 25,762,095 observations in a local, memory-mapped file under `.cache/`. Later launches reuse that index. The trained trees are included. No training or data collection is needed to explore the site.
-
-On Windows, activate the environment with `.venv\Scripts\Activate.ps1` in PowerShell. If PyTorch is unavailable on your platform, the three boosted models and the evidence browser only need NumPy and pandas. The app hides unavailable optional detectors.
-
-The Python server binds to the loopback address and is intended for local use. To share an exact view with a teammate, use the link button. The recipient needs a running copy at the same address. Saved spikes stay in the current browser.
-
-## Try an investigation
-
-1. **Explorer** opens Chandrayaan-3. Select the July launch and August landing peaks, or use the previous and next controls. The date label jumps to a year. Drag the overview strip to pan. The chart leaves gaps where views are unavailable. **Compare** overlays a second article on the same dates. Use log scale to examine pages with different traffic levels. Copied links include the detector, sensitivity, dates and comparison.
-2. **View evidence** shows the nearby reports, source links and related pages. Compare the detectors on that date. Select a nearby result to inspect that model's chart. **Case notes** downloads measured traffic, dates and source links as Markdown.
-3. **Discover** can filter by year, topic, training split and portal match. Try the test set and search for DeepSeek. Switch to **All articles** to inspect quiet pages too. Press `/` from anywhere to search. A title outside the archive is looked up using the Wikimedia pageviews API for the same historical period.
-4. **Models** compares held-out results and lets you investigate missed dates and unmatched alerts. Filter misses by reason and try a recovered date in Broad. Use the profile cards to try Focused for fewer alerts, Balanced for the best validation F1 or Broad to recover more dates. The download button above each chart exports every observed day, including warm-up days, for the selected article and method.
-
-## Optional AI explanations
-
-Use **Ask about this spike** to ask a specific question about the change in traffic, source relevance or a comparison. For live answers, set `OPENAI_API_KEY` in the server environment or in a local, ignored `.env` file in the repository root. Never commit a real key.
-
-The browser sends a question only after a visitor chooses a prompt or submits text. For an uncached answer, the server sends OpenAI the question, previous question in this dialog, selected article, peak statistics, related traffic, up to five local excerpts for the selected date and up to two for a different peak on that page. This can incur API charges. The website uses the existing `gpt-4o-mini` client. It checks source IDs, exact quoted passages, selected counts and phrases that overstate causality. Links come from the archive. Click a quote to highlight the matching words. Those checks cannot verify every claim. Review the excerpts.
-
-If there is no relevant excerpt, the app skips generation. When checks fail or the service or key is unavailable, the site shows a labeled archive summary. Custom questions may only receive general context in this case. The server caches validated replies in `.cache/insights/` using a hash of the model, instructions, evidence and question. The browser never receives the key.
 
 ## Reproduce the experiments
 
@@ -89,6 +124,8 @@ python tests/smoke_web.py --port 8765
 ```
 
 ## Code and data
+
+[Read the experiment notes](docs/report_notes.md) · [Model results](results/context_metrics.json) · [Evidence audit](results/context_audit.json)
 
 | Path | Purpose |
 | --- | --- |
