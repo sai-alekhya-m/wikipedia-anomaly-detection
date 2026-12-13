@@ -6,6 +6,21 @@ WikiPulse explores daily user pageviews on English Wikipedia from January 2023 t
 
 [Read the experiment notes](docs/report_notes.md) · [Model results](results/context_metrics.json) · [Evidence audit](results/context_audit.json)
 
+## CSE 881 report and example run
+
+[Final report (PDF)](docs/final-report/CSE881-WikiPulse-Final-Report.pdf) · [Editable ACM source](docs/final-report/main.tex) · [Executed evaluation notebook](notebooks/WikiPulse.ipynb)
+
+To reproduce the reported comparison from saved predictions, install JupyterLab in a Python 3.11 or newer environment and start it from the repository root.
+
+```bash
+python -m pip install jupyterlab
+python -m jupyter lab notebooks/WikiPulse.ipynb
+```
+
+Select **Run → Run All Cells**. Leave `REFIT = False` for the sample run. This mode reads the labels, split assignments and predictions with the Python standard library. It recomputes alert and event counts for the event CNN with its young-page rule, Peak Boost and Context Boost. It also checks every missed test date and compares the same dates shifted by four weeks. The notebook reports the remaining historical baselines from saved counts. No API key or full traffic download is needed for this check.
+
+Expected Balanced output is **7,470 alerts, 3,163 matched alerts, 3,168 covered dates and 0.3921 F1**. To retrain, follow the full experiment instructions below in a separate checkout with Git LFS files present. To rebuild the report, open `docs/final-report/main.tex` with XeLaTeX and BibTeX, or run `tectonic main.tex` inside that directory. Keep the bibliography, plot data and screenshot alongside the source.
+
 ## Start the site
 
 Use Python 3.11 or newer and Git LFS. Run these commands from the repository root. If the large data files are already present, skip the LFS commands.
