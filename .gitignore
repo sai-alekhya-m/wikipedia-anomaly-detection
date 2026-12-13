@@ -226,3 +226,7 @@ data/processed/.title_resolution_cache.json
 # Resume log for the page-view download. The cleaned gzip is the kept copy.
 data/raw/pageviews.jsonl
 data/processed/*.gz.partial
+
+# Local explanations and macOS metadata
+results/llm_explanation_cache.json
+.DS_Store

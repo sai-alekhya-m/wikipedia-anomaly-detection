@@ -1,0 +1,52 @@
+{
+  "note": "Context Boost test alerts on event pages. Retrieval is checked against the same portal used to create labels.",
+  "by_window_days": {
+    "0": {
+      "spikes": 7470,
+      "spikes_on_labeled_articles": 7470,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 1305,
+      "false_positive_spikes": 6165,
+      "labeled_events": 8677,
+      "covered_events": 1305,
+      "missed_events": 7372,
+      "precision": 0.1747,
+      "recall": 0.1504,
+      "f1": 0.1616
+    },
+    "1": {
+      "spikes": 7470,
+      "spikes_on_labeled_articles": 7470,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2831,
+      "false_positive_spikes": 4639,
+      "labeled_events": 8677,
+      "covered_events": 2958,
+      "missed_events": 5719,
+      "precision": 0.379,
+      "recall": 0.3409,
+      "f1": 0.3589
+    },
+    "2": {
+      "spikes": 7470,
+      "spikes_on_labeled_articles": 7470,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 3163,
+      "false_positive_spikes": 4307,
+      "labeled_events": 8677,
+      "covered_events": 3168,
+      "missed_events": 5509,
+      "precision": 0.4234,
+      "recall": 0.3651,
+      "f1": 0.3921
+    }
+  },
+  "retrieval": {
+    "with_evidence": 3186,
+    "unmatched_with_evidence": 23,
+    "matched_alerts": 3163,
+    "matched_with_evidence": 3163,
+    "exact_first": 3120,
+    "exact_top_five": 3161
+  }
+}

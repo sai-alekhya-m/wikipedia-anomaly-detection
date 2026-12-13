@@ -1,0 +1,50 @@
+{
+  "scope": "Event-cohort pages. The event CNN threshold is unchanged. A young-page burst rule was chosen on validation only and then scored once on test.",
+  "debut_rule": {
+    "prior_cap": 13,
+    "minimum": 200,
+    "ratio": 4,
+    "early": 1000,
+    "cap": 2
+  },
+  "cnn_rule": {
+    "kind": "peak",
+    "probability": 0.85,
+    "fold": 3.0,
+    "cap": 8
+  },
+  "validation_event_pages": {
+    "event_cnn": {
+      "spikes": 4263,
+      "spikes_on_labeled_articles": 4263,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 1312,
+      "false_positive_spikes": 2951,
+      "labeled_events": 4366,
+      "covered_events": 1373,
+      "missed_events": 2993,
+      "precision": 0.3078,
+      "recall": 0.3145,
+      "f1": 0.3111,
+      "median_spike_days": 1.0,
+      "max_spike_days": 1
+    }
+  },
+  "test_event_pages": {
+    "event_cnn": {
+      "spikes": 8769,
+      "spikes_on_labeled_articles": 8769,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2644,
+      "false_positive_spikes": 6125,
+      "labeled_events": 8677,
+      "covered_events": 2812,
+      "missed_events": 5865,
+      "precision": 0.3015,
+      "recall": 0.3241,
+      "f1": 0.3124,
+      "median_spike_days": 1.0,
+      "max_spike_days": 1
+    }
+  }
+}

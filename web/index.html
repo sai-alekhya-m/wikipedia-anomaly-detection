@@ -1,77 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Attention spikes · Wikipedia page views</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#087c70">
+  <title>WikiPulse · Wikipedia attention explorer</title>
+  <link rel="icon" href="/pulse.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/chart.js" defer></script>
+  <script src="/analysis.js" defer></script>
+  <script src="/app.js" defer></script>
 </head>
 <body>
-<header class="mast">
-  <p class="kicker">CSE 881 · English Wikipedia, 2023–2025</p>
-  <h1>When a page suddenly matters</h1>
-  <p class="lede">A handwritten detector compares each day with the same weekday over the previous eight weeks. The score is on a log scale, so a quiet science page and a huge news page can share one threshold. Crimson is a spike. Teal is the baseline. Ticks are Current Events dates.</p>
-</header>
-
-<section id="overview" class="overview" aria-live="polite">
-  <p class="muted">Loading the corpus…</p>
-</section>
-
-<main class="desk">
-  <aside class="finder">
-    <label class="search-label" for="query">Article</label>
-    <input id="query" type="search" placeholder="Search 2,000 titles" autocomplete="off">
-    <div class="filters" id="category-filters" role="group" aria-label="Category"></div>
-    <div class="filters" id="role-filters" role="group" aria-label="Label role"></div>
-    <p id="list-count" class="count"></p>
-    <div id="pins" class="pins"></div>
-    <div id="results" class="results" role="listbox" aria-label="Articles"></div>
-  </aside>
-
-  <section class="stage">
-    <div class="stage-head">
-      <div>
-        <p id="eyebrow" class="eyebrow">No article selected</p>
-        <h2 id="article-title">Choose a page</h2>
-        <p id="article-meta" class="meta"></p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="frame top-inner">
+      <a class="brand" href="/" aria-label="WikiPulse home"><img src="/pulse.svg" width="34" height="34" alt="">WikiPulse</a>
+      <nav aria-label="Main">
+        <button data-view="explore"><i data-icon="wave"></i>Explorer</button>
+        <button data-view="discover"><i data-icon="compass"></i>Discover</button>
+        <button data-view="models"><i data-icon="bars"></i>Models</button>
+      </nav>
+      <div class="search-wrap">
+        <i data-icon="search"></i>
+        <input id="search" type="search" placeholder="Search Wikipedia articles" aria-label="Search Wikipedia articles"
+               role="combobox" aria-expanded="false" aria-controls="options" aria-autocomplete="list" autocomplete="off" maxlength="255">
+        <kbd>/</kbd>
+        <div id="options" role="listbox" aria-label="Article suggestions" hidden></div>
       </div>
-      <a id="wiki-link" class="wiki" hidden target="_blank" rel="noreferrer">Open on Wikipedia</a>
+      <button class="saved-nav" data-view="saved" aria-label="Saved spikes" title="Saved spikes">
+        <i data-icon="bookmark"></i><span>Saved</span><b id="saved-count" hidden></b>
+      </button>
     </div>
-
-    <div class="controls">
-      <div class="segment" id="years" role="group" aria-label="Year"></div>
-      <div class="segment" id="methods" role="group" aria-label="Method"></div>
-    </div>
-    <p id="method-note" class="note"></p>
-
-    <div class="chart-frame">
-      <div id="chart-empty" class="chart-empty">Pick an article on the left. The line, the baseline, and the portal dates share one axis.</div>
-      <svg id="chart" viewBox="0 0 960 420" role="img" aria-label="Daily page views" hidden></svg>
-      <div id="tooltip" class="tooltip" hidden></div>
-    </div>
-    <div class="legend" id="legend" hidden>
-      <span><i class="swatch views"></i> Daily views</span>
-      <span><i class="swatch baseline"></i> <span id="baseline-name">Baseline</span></span>
-      <span><i class="swatch spike"></i> Spike</span>
-      <span><i class="swatch event"></i> Current Events</span>
-    </div>
-    <p id="status" class="status"></p>
-
-    <div class="readout">
-      <div>
-        <h3>Spikes</h3>
-        <div id="spikes"></div>
+  </header>
+  <main id="main" class="frame">
+    <div id="notice" role="status">Loading the Wikipedia archive…</div>
+    <section id="explore" hidden aria-label="Article explorer">
+      <div class="article-header">
+        <div class="identity">
+          <div class="crumb"><b class="wiki-w" aria-hidden="true">W</b>English Wikipedia<i data-icon="right"></i><span id="topic"></span></div>
+          <h1><a id="title" href="#" rel="noopener noreferrer" target="_blank"></a></h1>
+        </div>
+        <div class="tools">
+          <button class="select" id="compare-pages"><i data-icon="plus"></i>Compare</button>
+          <div class="model-group">
+          <label class="select model-picker"><i data-icon="sliders"></i><select id="method" aria-label="Detection model"></select><i data-icon="down"></i></label>
+          <label class="select" id="sensitivity" title="Choose fewer alerts or wider coverage" hidden>
+            <select id="profile" aria-label="Detection sensitivity">
+              <option value="focused">Focused</option><option value="balanced" selected>Balanced</option><option value="broad">Broad</option>
+            </select><i data-icon="down"></i>
+          </label></div>
+          <span class="v-rule"></span>
+          <button class="square" id="save" aria-label="Save spike" title="Save spike"><i data-icon="bookmark"></i></button>
+          <button class="square" id="copy" title="Copy link" aria-label="Copy link"><i data-icon="link"></i></button>
+          <button class="square" id="export" title="Download daily data as CSV" aria-label="Download daily data as CSV"><i data-icon="download"></i></button>
+        </div>
       </div>
-      <div>
-        <h3>Selected spike</h3>
-        <div id="detail"></div>
+      <div class="workspace">
+        <section class="card graph" aria-labelledby="graph-title">
+          <div class="chart-head">
+            <h2 id="graph-title">Daily pageviews<button title="How to read this chart" aria-label="How to read this chart" id="guide"><i data-icon="info"></i></button></h2>
+            <div class="segmented" id="ranges" role="group" aria-label="Visible period">
+              <button data-days="30">30D</button><button data-days="90">90D</button><button data-days="365">1Y</button><button data-days="all">All</button>
+            </div>
+          </div>
+          <div class="chart-sub">
+            <div class="date-controls">
+              <button id="earlier" aria-label="Earlier dates"><i data-icon="left"></i></button>
+              <button id="window" aria-label="Choose a year"></button>
+              <button id="later" aria-label="Later dates"><i data-icon="right"></i></button>
+            </div>
+            <label class="switch"><input type="checkbox" id="log"><span></span>Log scale</label>
+          </div>
+          <div id="compare-row" hidden>
+            <div><b id="compared-title"></b><span id="compared-range"></span></div>
+            <button class="text" id="remove-peer" aria-label="Remove comparison"><i data-icon="close"></i></button>
+          </div>
+          <div id="plot">
+            <svg id="chart" role="group" aria-label="Daily pageviews and detected peaks"></svg>
+            <div class="tooltip" id="tooltip" hidden></div>
+          </div>
+          <div class="overview-strip">
+            <svg id="mini" aria-hidden="true"></svg>
+            <input type="range" id="scrollbar" aria-label="Move chart through the archive">
+          </div>
+          <div class="legend">
+            <span><em></em>Pageviews</span>
+            <span title="The detector’s reference level"><em class="dash"></em>Baseline</span>
+            <button id="all-peaks"><em class="dot"></em><span id="peak-total">Spikes</span><i data-icon="down"></i></button>
+          </div>
+        </section>
+        <section class="card detail" aria-label="Selected spike">
+          <div class="detail-top">
+            <h2><em class="dot"></em>Spike details</h2>
+            <div class="stepper">
+              <button id="previous" aria-label="Previous spike"><i data-icon="left"></i></button>
+              <button id="position" aria-label="Choose a spike"></button>
+              <button id="next" aria-label="Next spike"><i data-icon="right"></i></button>
+            </div>
+          </div>
+          <button id="return-peak" hidden>No peak in view · Return to selected spike</button>
+          <div id="stats" aria-live="polite"></div>
+          <div id="evidence"></div>
+        </section>
       </div>
-    </div>
-  </section>
-</main>
-<script src="/app.js"></script>
+      <section class="more">
+        <div class="section-head"><h2>Explore more spikes</h2><button class="text" data-view="discover">View all<i data-icon="arrow"></i></button></div>
+        <div class="examples" id="examples"></div>
+      </section>
+    </section>
+    <section id="discover" hidden>
+      <div class="page-intro"><h1>Discover spikes</h1><p id="index-size"></p></div>
+      <div class="segmented catalog-mode" aria-label="Browse" role="group"><button data-mode="spikes" aria-pressed="true">Detected spikes</button><button data-mode="articles" aria-pressed="false">All articles</button></div>
+      <div class="filters">
+        <label class="filter-query"><i data-icon="search"></i><input id="filter-q" type="search" maxlength="255" placeholder="Filter titles" aria-label="Filter titles"></label>
+        <select id="filter-category" aria-label="Topic"></select>
+        <select id="filter-split" aria-label="Article split"><option value="">All sets</option><option value="test">Test</option><option value="validation">Validation</option><option value="train">Training</option><option value="control">Control</option></select>
+        <select id="filter-role" aria-label="Article label" hidden><option value="">Any label</option><option value="specific">Specific</option><option value="broad">Broad</option><option value="unlabeled">Unlabeled</option></select>
+        <select id="filter-year" aria-label="Year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option></select>
+        <select id="filter-match" aria-label="Current Events label"><option value="">Any label</option><option value="yes">Portal match</option><option value="no">No portal match</option></select>
+        <select id="filter-sort" aria-label="Sort spikes"><option value="views">Most views</option><option value="date">Most recent</option><option value="fold">Largest lift</option><option value="score">Highest score</option></select>
+        <button class="text" id="reset">Reset</button>
+      </div>
+      <div id="matches" role="status"></div><div id="catalog"></div>
+      <div id="pages" class="pager"></div>
+    </section>
+    <section id="saved" hidden>
+      <div class="page-intro"><h1>Saved spikes</h1><p>Bookmarks stay in this browser. Open one to revisit its date and detector.</p></div>
+      <div id="bookmarks"></div>
+    </section>
+    <section id="models" hidden></section>
+  </main>
+  <footer class="frame">
+    <span>WikiPulse <span class="faint">/</span> 2023–2025 archive</span>
+    <button id="about">Data &amp; methods<i data-icon="info"></i></button>
+  </footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><button id="close" aria-label="Close"><i data-icon="close"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
 </body>
 </html>

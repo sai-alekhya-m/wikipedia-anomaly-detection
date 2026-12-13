@@ -1,0 +1,52 @@
+{
+  "note": "Peak Boost test alerts on event pages. Retrieval is checked against the same portal used to create labels.",
+  "by_window_days": {
+    "0": {
+      "spikes": 6169,
+      "spikes_on_labeled_articles": 6169,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 1170,
+      "false_positive_spikes": 4999,
+      "labeled_events": 8677,
+      "covered_events": 1170,
+      "missed_events": 7507,
+      "precision": 0.1897,
+      "recall": 0.1348,
+      "f1": 0.1576
+    },
+    "1": {
+      "spikes": 6169,
+      "spikes_on_labeled_articles": 6169,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2516,
+      "false_positive_spikes": 3653,
+      "labeled_events": 8677,
+      "covered_events": 2632,
+      "missed_events": 6045,
+      "precision": 0.4078,
+      "recall": 0.3033,
+      "f1": 0.3479
+    },
+    "2": {
+      "spikes": 6169,
+      "spikes_on_labeled_articles": 6169,
+      "unexplained_spikes": 0,
+      "true_positive_spikes": 2803,
+      "false_positive_spikes": 3366,
+      "labeled_events": 8677,
+      "covered_events": 2820,
+      "missed_events": 5857,
+      "precision": 0.4544,
+      "recall": 0.325,
+      "f1": 0.3789
+    }
+  },
+  "retrieval": {
+    "with_evidence": 2819,
+    "unmatched_with_evidence": 16,
+    "matched_alerts": 2803,
+    "matched_with_evidence": 2803,
+    "exact_first": 2763,
+    "exact_top_five": 2801
+  }
+}
