@@ -23,6 +23,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 import archive
+import web_models
 import context_model as cm
 import evidence
 import peak_model
@@ -270,11 +271,13 @@ def available_methods():
     methods[:0] = [name for name, path in peak_model.PATHS.items() if path.is_file() and (name != cm.METHOD or PAGEVIEWS_V2.is_file())]
     if (ROOT / "results/class_model.json").is_file():
         methods.extend(CLASS_METHODS)
-        if (ROOT / "results/event_cnn.pt").is_file() and importlib.util.find_spec("torch"):
+        if (ROOT / "results/event_cnn.npz").is_file():
             methods.insert(1, "event_cnn")
-    if importlib.util.find_spec("statsmodels"):
+    if (ROOT / "results/neural.npz").is_file():
+        methods.append("neural")
+    if web_models.BASELINES.is_file() or importlib.util.find_spec("statsmodels"):
         methods.append("stl")
-    if importlib.util.find_spec("sklearn"):
+    if web_models.BASELINES.is_file() or importlib.util.find_spec("sklearn"):
         methods.append("isolation_forest")
     return methods
 
@@ -421,6 +424,9 @@ def score_method(points, method, article=None, profile="balanced"):
                   "Boosted trees use peak shape and nearby traffic without archive-wide prominence features. ")
         return (peak_model.score_points(points, method), "28-day geometric mean", f"{model['threshold']:g}",
                 detail + "The baseline uses the preceding 28 calendar days, with at least four observations.")
+    if method == "neural":
+        scored, threshold = web_models.neural_scores(points)
+        return scored, "Neural forecast", str(threshold), "A 56-day convolutional forecast checks unusually large positive errors and requires at least 1.5× expected traffic."
     if method == "event_cnn":
         import class_models
         import event_cnn
@@ -431,8 +437,8 @@ def score_method(points, method, article=None, profile="balanced"):
             cached = SERIES.get(other)
             if cached is not None:
                 neighbor_points.append(points_from(cached))
-        scored = event_cnn.score_points(points, neighbor_points)
-        rule = event_cnn.load_runtime()["rule"]
+        scored = event_cnn.score_points(points, neighbor_points, web=True)
+        rule = json.loads((ROOT / "results/debut_metrics.json").read_text())["cnn_rule"]
         label = f"probability {rule['probability']} and fold {rule['fold']}"
         note = (
             "A dilated CNN trained on train pages. It flags a local peak only when the "
@@ -522,14 +528,28 @@ def detect_article(article, method, profile="balanced"):
     if profile != "balanced" and (method != cm.METHOD or profile not in ("broad", "focused")):
         raise LookupError("Unknown model profile.")
     points, source = series_for(article)
-    scored, baseline_kind, threshold_label, note = score_method(points, method, article, profile)
-    if method in peak_model.PATHS:
-        spikes = [merge_spikes(article, [row], method)[0] for row in scored if row["flagged"]]
-    elif method == "event_cnn":
-        import event_cnn
-        spikes = event_cnn.single_day_spikes(article, scored)
+    archived = method in ("stl", "isolation_forest") and web_models.BASELINES.is_file()
+    if archived and article in SERIES:
+        spikes = web_models.baseline_spikes(article, method)
+        baseline_kind, threshold_label, note = (
+            ("STL level", "3", "Saved weekly STL detections from the full study.")
+            if method == "stl" else
+            ("article median", "top 1% of the training sample", "Saved Isolation Forest detections from the study's shared forest.")
+        )
+        note += " Only merged peak dates are marked. The daily baseline was not saved."
+        scored = [dict(date=datetime.fromisoformat(r["peak_date"]).date(), views=r["peak_views"],
+                       score=r["score"], fold=r["peak_fold"] or None, flagged=True) for r in spikes]
+    elif archived and HOSTED:
+        raise LookupError("This detector has results only for archived articles.")
     else:
-        spikes = merge_spikes(article, scored, method=method)
+        scored, baseline_kind, threshold_label, note = score_method(points, method, article, profile)
+        if method in peak_model.PATHS:
+            spikes = [merge_spikes(article, [row], method)[0] for row in scored if row["flagged"]]
+        elif method == "event_cnn":
+            import event_cnn
+            spikes = event_cnn.single_day_spikes(article, scored)
+        else:
+            spikes = merge_spikes(article, scored, method=method)
     payload = {
         "article": article,
         "source": source,
@@ -542,6 +562,38 @@ def detect_article(article, method, profile="balanced"):
         "spikes": spike_payload(spikes),
     }
     return payload
+
+
+CHECK_LOCK = threading.Lock()
+
+
+@functools.lru_cache(maxsize=32)
+def detector_dates(article, profile):
+    dates = {}
+    for method in available_methods():
+        try:
+            data = detect_article(article, method, profile if method == cm.METHOD else "balanced")
+            dates[method] = tuple(row["peak_date"] for row in data["spikes"])
+        except Exception as exc:
+            print("Detector unavailable:", method, type(exc).__name__, flush=True)
+            dates[method] = None
+    return dates
+
+
+def agreement(article, peak, profile):
+    with CHECK_LOCK:
+        methods = detector_dates(article, profile)
+    day = datetime.fromisoformat(peak)
+    result = {}
+    for method, dates in methods.items():
+        if dates is None:
+            result[method] = {"status": "unavailable"}
+            continue
+        candidates = [(abs((datetime.fromisoformat(d)-day).days), d) for d in dates]
+        distance, closest = min(candidates, default=(3, None))
+        result[method] = {"status": "same" if distance == 0 else "near" if distance <= 2 else "miss",
+                          "date": closest if distance <= 2 else None}
+    return result
 
 
 @functools.lru_cache(maxsize=1)
@@ -608,7 +660,7 @@ class Handler(BaseHTTPRequestHandler):
             self.respond(self.discovery.search(
                 query.get("q", "")[:255], query.get("category", ""), query.get("year", ""),
                 query.get("sort", "views"), query.get("match", ""), int(page), query.get("split", "")))
-        elif url.path in {"/api/detect", "/api/evidence", "/api/explain"}:
+        elif url.path in {"/api/detect", "/api/agreement", "/api/evidence", "/api/explain"}:
             self.analysis(url.path, query)
         else:
             self.respond({"error": "Not found."}, 404)
@@ -662,12 +714,17 @@ class Handler(BaseHTTPRequestHandler):
             spike = next((s for s in detected["spikes"] if s["peak_date"] == peak), None)
             if spike is None:
                 raise LookupError("Select a detected peak for this article and model.")
+            if path == "/api/agreement":
+                self.respond(agreement(article, peak, detected["profile"]))
+                return
             payload = evidence.context(detected, spike, neighbor_jumps)
             if path == "/api/insight":
                 question = query.get("question", "").strip()
                 if not 1 <= len(question) <= 300:
                     self.respond({"error": "Ask a question in at most 300 characters."}, 400)
                     return
+                payload["facts"]["detectors_within_two_days"] = agreement(article, peak, detected["profile"])
+                payload["facts"]["context_boost_profile"] = detected["profile"]
                 payload = evidence.insight(payload, question, query.get("previous_question", ""))
             elif path == "/api/explain":
                 # Keep older read-only clients useful without billing for a GET.

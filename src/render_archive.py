@@ -45,3 +45,5 @@ if __name__ == "__main__":
         if digest(TARGET) != meta["matrix"]:
             sys.exit("Invalid pageview snapshot")
         print("Verified pageview archive")
+        import web_models
+        web_models.index_baselines()

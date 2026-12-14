@@ -18,13 +18,16 @@ from datetime import date
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
-import torch
-from torch.utils.data import DataLoader, TensorDataset
+try:
+    import pandas as pd
+    import torch
+    from torch.utils.data import DataLoader, TensorDataset
+    from neural_detector import PageViewCNN
+except ImportError:
+    pass  # Web inference only needs NumPy.
 
 import evaluate as ev
 from detector import THRESHOLDS, choose_threshold, merge_spikes, robust_z, write_spikes
-from neural_detector import PageViewCNN
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGEVIEWS = os.path.join(ROOT, "data", "processed", "pageviews_v2.csv.gz")
@@ -269,7 +272,11 @@ def predict(model, features, device):
 def score_pack(model, pack, device):
     start, logv, views, valid = pack
     features, actual = make_windows(start, logv, valid)
-    predicted = predict(model, features, device)
+    if model is None:
+        import web_models
+        predicted = web_models.batches(web_models.forecast, features)
+    else:
+        predicted = predict(model, features, device)
     residual = actual - predicted
     scores = np.zeros(len(residual), dtype=np.float32)
     for index in range(1, len(residual)):
