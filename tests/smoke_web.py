@@ -29,8 +29,25 @@ def smoke(port):
         expect(loc("#title")).to_have_text("Chandrayaan-3")
         expect(loc("#stats")).to_contain_text("940,655")
         expect(loc("#evidence")).to_contain_text("landing")
+        held = []
+        page.route("**/api/evidence?**", lambda route: held.append(route))
+        page.click("#previous")
         page.click("#ask")
+        expect(loc("#waiting-reports")).to_be_visible()
+        assert not prompts
+        page.keyboard.press("Escape")
+        held.pop().abort()
+        expect(loc("#retry")).to_be_visible()
+        page.click("#ask")
+        expect(loc("#dialog")).to_contain_text("Reports couldn’t be loaded")
+        page.keyboard.press("Escape")
+        page.click("#next")
+        page.click("#ask")
+        expect(loc("#waiting-reports")).to_be_visible()
+        page.unroute("**/api/evidence?**")
+        held.pop().continue_()
         expect(loc("#reply")).to_contain_text("Archive summary")
+        expect(loc("#dialog")).not_to_contain_text("AI can make mistakes")
         assert len(prompts) == 1
         page.keyboard.press("Escape")
         response.update(status="ok", answer="A related report appeared the day before.", citations=[1,2],

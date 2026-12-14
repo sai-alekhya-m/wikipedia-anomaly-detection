@@ -209,6 +209,7 @@ function selectPeak(index) {
   if (day < chart.start || day >= chart.start + chart.length) chart.focus();
   else chart.draw();
   renderPeak();
+  el("ask").scrollIntoView({block:"nearest"});
   record(false);
 }
 
@@ -236,11 +237,12 @@ function renderPeak() {
     <div class="stat-line"><strong>${count(peak.peak_views)}</strong><span>views</span>
     ${peak.peak_fold == null || peak.peak_fold === "" ? "" : `<b class="ratio">${peak.peak_fold > 1 ? icon("rise") : ""}${lift(peak.peak_fold)}</b>`}</div>
     <div class="reference">${baseline == null ? (["stl","isolation_forest"].includes(state.data.method) ? "Archived detection · daily baseline unavailable" : "Too little history for a baseline") : "Baseline of " + count(baseline) + " views"}
-    ${peak.start_date === peak.end_date ? "" : " · " + dateText(peak.start_date,"tick") + "–" + dateText(peak.end_date,"tick")}</div>`;
+    ${peak.start_date === peak.end_date ? "" : " · " + dateText(peak.start_date,"tick") + "–" + dateText(peak.end_date,"tick")}</div>
+    <button id="ask" class="primary" title="Explain the selected peak using traffic and nearby reports">${icon("stars")}Explain this spike${icon("arrow")}</button>`;
   el("center").onclick = () => { chart.focus(90); chartChanged(); };
   el("evidence").innerHTML = '<p class="muted" role="status">Finding related reports…</p>';
   compareDetectors(id);
-  api("evidence", requestParams()).then(bundle => {
+  const pending = api("evidence", requestParams()).then(bundle => {
     if (id !== evidenceId) return;
     state.evidence = bundle;
     renderEvidence(bundle);
@@ -249,6 +251,26 @@ function renderPeak() {
     el("evidence").innerHTML = '<button class="text" id="retry">Could not load evidence. Try again</button>';
     el("retry").onclick = renderPeak;
   });
+  el("ask").onclick = async () => {
+    if (!state.evidence) {
+      modal("Explain this spike", '<p id="waiting-reports" role="status">Checking nearby reports…</p>');
+      const waiting = el("waiting-reports");
+      await pending;
+      if (id !== evidenceId || !dialog.open || !waiting.isConnected) return;
+      if (!state.evidence) {
+        waiting.textContent = count(peak.peak_views) + " views on " + dateText(peak.peak_date)
+          + (baseline > 0 ? ", compared with a baseline of " + count(baseline) : "")
+          + ". Reports couldn’t be loaded.";
+        const retry = document.createElement("button");
+        retry.className = "primary";
+        retry.textContent = "Try again";
+        retry.onclick = () => { renderPeak(); el("ask").click(); };
+        waiting.after(retry);
+        return;
+      }
+    }
+    explainSpike();
+  };
 }
 
 function requestParams() {
@@ -273,9 +295,7 @@ function renderEvidence(bundle) {
     const stamp = day.getUTCFullYear()+"_"+day.toLocaleString("en-US",{timeZone:"UTC",month:"long"})+"_"+day.getUTCDate();
     slot.innerHTML = title + `<p>No related report was found within two days of this peak. The archive cannot establish its cause.</p>
       <a class="text" href="https://en.wikipedia.org/wiki/Portal:Current_events/${stamp}" target="_blank" rel="noreferrer">Browse that day's events ${icon("out")}</a>
-      <button id="ask" class="primary">${icon("bars")}Explain this spike${icon("arrow")}</button>
       <button id="compare" class="text evidence-link">Inspect the numbers ${icon("right")}</button>`;
-    el("ask").onclick = explainSpike;
     el("compare").onclick = evidenceDialog;
     return;
   }
@@ -283,10 +303,8 @@ function renderEvidence(bundle) {
     <div class="evidence-date">${dateText(lead.date)}<span>·</span>${lead.offset ? Math.abs(lead.offset) + (Math.abs(lead.offset) === 1 ? " day " : " days ") + (lead.offset < 0 ? "before" : "after") : "Peak day"}<span>·</span>${sourceType(lead)}</div>
     <div class="citations">${sourceLinks(lead)}</div>
     <div class="evidence-actions">
-      <button class="primary" id="ask" title="Send the selected traffic data and reports to OpenAI">${icon("stars")}Explain this spike${icon("arrow")}</button>
       <button class="text evidence-link" id="sources">View evidence${icon("right")}</button>
     </div>`;
-  el("ask").onclick = explainSpike;
   el("sources").onclick = evidenceDialog;
 }
 
@@ -303,7 +321,7 @@ function evidenceDialog() {
       <button id="case-notes" class="text">${icon("download")}Case notes</button></div>${facts}
     ${trafficContext(f)}
     ${previous ? `<p class="muted">Largest other peak <button id="other-peak" class="text">${count(previous.views)} views on ${dateText(previous.date)}${icon("right")}</button></p>` : ""}
-    ${sources.length ? `<button class="primary" id="open-ask">${icon("stars")}Explain this spike${icon("arrow")}</button>` : ""}
+    <button class="primary" id="open-ask">${icon("stars")}Explain this spike${icon("arrow")}</button>
     ${sources.length ? `<h3>Current Events evidence</h3><p class="muted">These reports appeared within two days of the peak. Timing alone cannot establish a cause.</p>${citations(sources)}` : '<p>No related reports found in the five-day window.</p>'}
     ${otherSources.length ? `<h3>Reports near the ${dateText(previous.date)} peak</h3>${citations(otherSources)}` : ""}
 
@@ -332,8 +350,7 @@ function explainSpike() {
       <label class="ask-input"><input aria-label="Follow-up question" placeholder="Ask a follow-up…" required maxlength="300">
       <button type="submit" aria-label="Send question">${icon("arrow")}</button></label>
     </form>
-    <div class="explain-footer"><button class="text" id="full-evidence">View evidence ${icon("right")}</button>
-      ${sources.length ? "<small>AI can make mistakes</small>" : ""}</div>`);
+    <div class="explain-footer"><button class="text" id="full-evidence">View evidence ${icon("right")}</button></div>`);
   el("full-evidence").onclick = evidenceDialog;
   const reply = el("reply"), form = el("question"), input = form.querySelector("input");
   let previous = "";
