@@ -32,9 +32,12 @@ from contextlib import nullcontext
 from datetime import timedelta
 
 import numpy as np
-import torch
-import torch.nn as nn
-from torch.utils.data import DataLoader, TensorDataset
+try:
+    import torch
+    import torch.nn as nn
+    from torch.utils.data import DataLoader, TensorDataset
+except ImportError:
+    nn = None  # The web app runs exported weights with NumPy.
 
 import class_models as cm
 import detector as det
@@ -66,7 +69,7 @@ _RUNTIME = None
 _LOCK = threading.Lock()
 
 
-class EventCNN(nn.Module):
+class EventCNN(nn.Module if nn else object):
     """Dilated temporal network with a forecast head and an event head."""
 
     def __init__(self, channels=CHANNELS):
@@ -878,9 +881,13 @@ def single_day_spikes(article, scored):
     return spikes
 
 
-def score_points(points, neighbor_points):
+def score_points(points, neighbor_points, *, web=False):
     """Score one article for the website. Flags are single-day peaks."""
-    runtime = load_runtime()
+    if web:
+        import web_models
+        runtime = {"rule": json.loads((METRICS_PATH.parent / "debut_metrics.json").read_text())["cnn_rule"]}
+    else:
+        runtime = load_runtime()
     with _LOCK:
         pack = prepare_article(cm.points_to_dense(points))
         rate = np.zeros(cm.N_DAYS, dtype=np.float32)
@@ -892,7 +899,13 @@ def score_points(points, neighbor_points):
             rate = np.mean(np.stack(lifts), axis=0).astype(np.float32)
         indices = np.flatnonzero(pack["observed"] & pack["enough"])
         probabilities = np.zeros(cm.N_DAYS, dtype=np.float32)
-        if len(indices):
+        if web:
+            # Only local candidates enter chosen_indices. Keep warm-up scores absent.
+            indices = np.flatnonzero(pack["peak"])
+            if len(indices):
+                windows = build_windows(pack, rate, indices)
+                probabilities[indices] = web_models.batches(web_models.event_probability, windows)
+        elif len(indices):
             probabilities[indices] = predict_proba(
                 runtime["model"], runtime["device"], pack, rate, indices
             )
@@ -922,7 +935,7 @@ def score_points(points, neighbor_points):
                 "seasonal_median": None if not known else float(level),
                 "baseline": None if not known else float(level),
                 "residual": 0.0,
-                "score": float(probabilities[index]),
+                "score": None if web and not pack["peak"][index] and index not in debut else float(probabilities[index]),
                 "fold": None if not known else float(pack["fold"][index]),
                 "flagged": index in flagged,
                 "baseline_kind": "debut" if index in debut else ("event_cnn" if index in flagged else ""),

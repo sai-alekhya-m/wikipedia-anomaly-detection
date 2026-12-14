@@ -32,7 +32,7 @@ const names = {
 };
 const escape = s => String(s ?? "").replace(/[&<>"']/g, ch => "&#" + ch.charCodeAt(0) + ";");
 const defaultArticle = "Chandrayaan-3";
-const endpoint = (path, params) => "/api/" + path + "?" + new URLSearchParams(params);
+const endpoint = (path, params) => "/api/" + path + (Object.keys(params).length ? "?" + new URLSearchParams(params) : "");
 const dialog = el("dialog");
 const chart = new TrafficChart(index => selectPeak(index), chartChanged);
 const state = { mode: "spikes", view: "explore", overview: null, articles: [], data: null, evidence: null, page: 1 };
@@ -209,6 +209,7 @@ function selectPeak(index) {
   if (day < chart.start || day >= chart.start + chart.length) chart.focus();
   else chart.draw();
   renderPeak();
+  el("ask").scrollIntoView({block:"nearest"});
   record(false);
 }
 
@@ -222,6 +223,7 @@ function renderPeak() {
   el("position").textContent = total ? (chart.selected + 1) + " of " + total : "0 of 0";
   el("position").disabled = el("all-peaks").disabled = el("save").disabled = !total;
   updateSaved();
+  el("agreement").hidden = !peak;
   if (!peak) {
     el("stats").innerHTML = '<h3>No spikes detected</h3>';
     el("evidence").innerHTML = `<p>This model found no qualifying peaks in the archive. The chart still shows all observed days.</p>
@@ -233,12 +235,14 @@ function renderPeak() {
   el("stats").innerHTML = `
     <button id="center" title="Center chart on this date">${dateText(peak.peak_date,"long")}</button>
     <div class="stat-line"><strong>${count(peak.peak_views)}</strong><span>views</span>
-    ${peak.peak_fold == null ? "" : `<b class="ratio">${peak.peak_fold > 1 ? icon("rise") : ""}${lift(peak.peak_fold)}</b>`}</div>
-    <div class="reference">${baseline == null ? "Too little history for a baseline" : "Baseline of " + count(baseline) + " views"}
-    ${peak.start_date === peak.end_date ? "" : " · " + dateText(peak.start_date,"tick") + "–" + dateText(peak.end_date,"tick")}</div>`;
+    ${peak.peak_fold == null || peak.peak_fold === "" ? "" : `<b class="ratio">${peak.peak_fold > 1 ? icon("rise") : ""}${lift(peak.peak_fold)}</b>`}</div>
+    <div class="reference">${baseline == null ? (["stl","isolation_forest"].includes(state.data.method) ? "Archived detection · daily baseline unavailable" : "Too little history for a baseline") : "Baseline of " + count(baseline) + " views"}
+    ${peak.start_date === peak.end_date ? "" : " · " + dateText(peak.start_date,"tick") + "–" + dateText(peak.end_date,"tick")}</div>
+    <button id="ask" class="primary" title="Explain the selected peak using traffic and nearby reports">${icon("stars")}Explain this spike${icon("arrow")}</button>`;
   el("center").onclick = () => { chart.focus(90); chartChanged(); };
   el("evidence").innerHTML = '<p class="muted" role="status">Finding related reports…</p>';
-  api("evidence", requestParams()).then(bundle => {
+  compareDetectors(id);
+  const pending = api("evidence", requestParams()).then(bundle => {
     if (id !== evidenceId) return;
     state.evidence = bundle;
     renderEvidence(bundle);
@@ -247,6 +251,26 @@ function renderPeak() {
     el("evidence").innerHTML = '<button class="text" id="retry">Could not load evidence. Try again</button>';
     el("retry").onclick = renderPeak;
   });
+  el("ask").onclick = async () => {
+    if (!state.evidence) {
+      modal("Explain this spike", '<p id="waiting-reports" role="status">Checking nearby reports…</p>');
+      const waiting = el("waiting-reports");
+      await pending;
+      if (id !== evidenceId || !dialog.open || !waiting.isConnected) return;
+      if (!state.evidence) {
+        waiting.textContent = count(peak.peak_views) + " views on " + dateText(peak.peak_date)
+          + (baseline > 0 ? ", compared with a baseline of " + count(baseline) : "")
+          + ". Reports couldn’t be loaded.";
+        const retry = document.createElement("button");
+        retry.className = "primary";
+        retry.textContent = "Try again";
+        retry.onclick = () => { renderPeak(); el("ask").click(); };
+        waiting.after(retry);
+        return;
+      }
+    }
+    explainSpike();
+  };
 }
 
 function requestParams() {
@@ -271,154 +295,142 @@ function renderEvidence(bundle) {
     const stamp = day.getUTCFullYear()+"_"+day.toLocaleString("en-US",{timeZone:"UTC",month:"long"})+"_"+day.getUTCDate();
     slot.innerHTML = title + `<p>No related report was found within two days of this peak. The archive cannot establish its cause.</p>
       <a class="text" href="https://en.wikipedia.org/wiki/Portal:Current_events/${stamp}" target="_blank" rel="noreferrer">Browse that day's events ${icon("out")}</a>
-      <button id="compare" class="primary">Inspect the numbers ${icon("arrow")}</button>`;
-    el("compare").onclick = () => insightDialog(false);
+      <button id="compare" class="text evidence-link">Inspect the numbers ${icon("right")}</button>`;
+    el("compare").onclick = evidenceDialog;
     return;
   }
   slot.innerHTML = title + `<p class="report">${escape(lead.text)}</p>
     <div class="evidence-date">${dateText(lead.date)}<span>·</span>${lead.offset ? Math.abs(lead.offset) + (Math.abs(lead.offset) === 1 ? " day " : " days ") + (lead.offset < 0 ? "before" : "after") : "Peak day"}<span>·</span>${sourceType(lead)}</div>
     <div class="citations">${sourceLinks(lead)}</div>
     <div class="evidence-actions">
-      <button class="primary" id="ask">${icon("stars")}Ask about this spike${icon("arrow")}</button>
       <button class="text evidence-link" id="sources">View evidence${icon("right")}</button>
     </div>`;
-  el("ask").onclick = () => insightDialog(true);
-  el("sources").onclick = () => insightDialog(false);
+  el("sources").onclick = evidenceDialog;
 }
 
-function insightDialog(ask) {
+function evidenceDialog() {
   const {facts:f, sources, related, comparison_sources:otherSources} = state.evidence;
-  const reports = [...sources, ...otherSources];
   const previous = f.largest_other_detected_peak;
   const facts = `<div class="day-stats">${[["Day before",f.day_before],["Peak day",f.views],["Day after",f.day_after]].map(
     ([label,v]) => `<div>${label}<b>${v == null ? "—" : count(v)}</b></div>`).join("")}</div>`;
-  const questions = ["What might explain the spike?", "How convincing is the evidence?"];
-  if (previous) questions.push("How does this compare with the other peak?");
-  if (related.length) questions.push("Which related pages also jumped?");
-  const controls = `<form id="question">
-      <div class="prompts">${questions.map(q=>`<button type="button">${q}</button>`).join("")}</div>
-      <label class="ask-input"><input aria-label="Ask about this spike" placeholder="Ask about the traffic or sources…" required maxlength="300">
-      <button type="submit" aria-label="Send question">${icon("arrow")}</button></label>
-      <small>Sending shares this question, your preceding question here, page statistics and the listed reports with OpenAI. AI answers can be wrong.</small>
-    </form><div id="history"></div><div id="reply" aria-live="polite"></div>`;
   const citations = items => items.map(row => `<article id="source-${row.id}" class="source">
     <div class="source-title">[${row.id}] ${dateText(row.date)} · ${sourceType(row)}</div>
     <p>${escape(row.text)}</p><div class="citations">${sourceLinks(row)}</div></article>`).join("");
-  modal(ask ? "Ask about this spike" : "Spike evidence", `
+  modal("Spike evidence", `
     <div class="case-heading"><p class="lead">${escape(f.article)} · ${dateText(f.date)}</p>
       <button id="case-notes" class="text">${icon("download")}Case notes</button></div>${facts}
-    ${ask ? "" : trafficContext(f)}
+    ${trafficContext(f)}
     ${previous ? `<p class="muted">Largest other peak <button id="other-peak" class="text">${count(previous.views)} views on ${dateText(previous.date)}${icon("right")}</button></p>` : ""}
-    ${ask ? controls : sources.length ? `<button class="primary" id="open-ask">${icon("stars")}Ask about this spike${icon("arrow")}</button>` : ""}
+    <button class="primary" id="open-ask">${icon("stars")}Explain this spike${icon("arrow")}</button>
     ${sources.length ? `<h3>Current Events evidence</h3><p class="muted">These reports appeared within two days of the peak. Timing alone cannot establish a cause.</p>${citations(sources)}` : '<p>No related reports found in the five-day window.</p>'}
     ${otherSources.length ? `<h3>Reports near the ${dateText(previous.date)} peak</h3>${citations(otherSources)}` : ""}
-    ${ask ? trafficContext(f) : ""}
+
     ${related.length ? `<h3>Related pages on the same day</h3><p class="muted">Pages in these reports with at least twice their median traffic for that weekday over the preceding eight weeks.</p>
     ${related.map((r,i) => `<button class="related" data-other="${i}">${escape(r.article)}<b>${lift(r.fold)}</b>${icon("right")}</button>`).join("")}` : ""}
     <h3>Detector</h3><p class="muted">Article set · ${setName(state.data.split)}</p><p>${names[state.data.method]} · Score ${currentPeak().score} · Cutoff ${escape(state.data.threshold_label)}</p>
     <p class="muted">${escape(state.data.note || state.data.baseline_kind)} The model score describes the traffic pattern. It cannot establish a news connection.</p>
-    <div id="agreement"><button class="text" id="check-models">${icon("bars")}Compare detectors on this date</button></div>`);
+    `);
   el("case-notes").onclick = saveNotes;
-  el("check-models").onclick = compareDetectors;
   if (previous) el("other-peak").onclick = () => selectPeak(state.data.spikes.findIndex(s => s.peak_date === previous.date));
-  if (el("open-ask")) el("open-ask").onclick = () => insightDialog(true);
+  if (el("open-ask")) el("open-ask").onclick = explainSpike;
   dialog.querySelectorAll("[data-other]").forEach(button => button.onclick = () => {
     const date = offset(f.date);
     openArticle(related[button.dataset.other].article, {start:date-45, days:90, peak:f.date, nearby:true});
   });
-  if (!ask) return;
-  let lastQuestion = "";
-  const history = el("history");
-  const form = el("question"), input = form.querySelector("input"), reply = el("reply");
-  form.querySelectorAll(".prompts button").forEach(b => b.onclick = () => { input.value = b.textContent; form.requestSubmit(); });
-  form.onsubmit = async event => {
-    event.preventDefault();
-    const question = input.value.trim();
-    if (!question || input.disabled) return;
-    const controls = form.querySelectorAll("input,button");
-    controls.forEach(b => b.disabled = true);
-    if (lastQuestion) {
-      const previous = document.createElement("details");
-      const summary = document.createElement("summary");
-      summary.textContent = lastQuestion;
-      previous.append(summary, ...reply.childNodes);
-      history.append(previous);
-    }
-    const previous_question = lastQuestion;
-    lastQuestion = question;
-    input.value = "";
-    input.placeholder = "Ask a follow-up about this spike…";
-    reply.innerHTML = '<p>Checking the evidence…</p>';
-    try {
-      const result = await api("insight", {}, {
-        method: "POST", headers: {"Content-Type":"application/json"},
-        body: JSON.stringify({...requestParams(), question, previous_question}),
-      });
-      const status = {
-        offline: "AI is optional. Set OPENAI_API_KEY in the server environment or local .env file to enable it. The traffic and reports work offline.",
-        unavailable: "The AI service is unavailable. You can still inspect the original reports below.",
-        busy: "The assistant is busy. Try again in a moment.",
-        insufficient: "There isn’t enough verified evidence to answer that question. Try asking about the timing or the change in views.",
-        no_evidence: "There are no matching reports to support an answer.",
-      };
-      if (result.status !== "ok") {
-        const first = sources[0], days = Math.abs(first.offset);
-        const timing = days ? days + (days === 1 ? " day " : " days ") + (first.offset < 0 ? "before" : "after") + " the peak" : "on the peak day";
-        const sentences = [
-          "The peak reached " + count(f.views) + " views on " + dateText(f.date) + ". The top report appeared " + timing + ". " + (f.day_after != null && f.views > 0 ?
-            "Traffic " + (f.day_after < f.views ? "fell" : "changed") + " by " + Math.abs(100 * (f.day_after / f.views - 1)).toFixed(1) +
-            "% the next day. " : "") + "Timing alone cannot establish a cause.",
-          sourceType(first) + " · " + sources.length + (sources.length === 1 ? " report" : " reports") + " shown. The top result appeared " + timing + ". " +
-            (first.kind === "direct" ? "It links directly to this article." : "The relationship is indirect.") + " Timing alone cannot establish a cause.",
-        ];
-        if (previous) sentences.push("This peak had " + count(f.views) + " views, " + count(Math.abs(f.views-previous.views)) +
-          (f.views >= previous.views ? " more" : " fewer") + " than the peak on " + dateText(previous.date) + ".");
-        if (related.length) sentences.push("Compared with their typical weekday, these pages also jumped on " +
-          dateText(f.date) + " — " + related.map(r => r.article + " (" + lift(r.fold) + ")").join(", ") + ".");
-        const summary = sentences[questions.indexOf(question)] || sentences[0];
-        reply.innerHTML = `<b>Archive summary</b><p>${escape(summary)}</p><p class="muted">${escape(status[result.status] || status.unavailable)}</p>`;
-      } else displayAnswer(reply, result, reports);
-    } catch (err) { reply.textContent = err.message; }
-    finally {
-      const heading = document.createElement("strong");
-      heading.className = "question-heading";
-      heading.textContent = question;
-      reply.prepend(heading);
-      controls.forEach(b => b.disabled = false);
-      if (reply.isConnected && dialog.open) reply.scrollIntoView({block:"nearest"});
-    }
-  };
 }
 
-async function compareDetectors() {
-  const article = state.data.article, date = currentPeak().peak_date;
-  const selected = state.data.method, box = el("agreement");
-  const methods = [selected, ...state.overview.available.filter(m => m !== selected)];
-  box.innerHTML = `<h3>Detector agreement</h3><p class="muted">Each row shows the nearest detected peak within two days of ${dateText(date)}. Select a match to open its chart.</p>` +
-    methods.map(key => `<div class="agreement-row" data-method="${key}"><span>${names[key]}</span><span>Checking…</span></div>`).join("");
-  // Avoid launching all the compute-heavy alternatives at once.
-  const queue = [...box.querySelectorAll(".agreement-row")];
-  async function worker() {
-    while (dialog.open && box.isConnected && queue.length) {
-      const row = queue.shift();
-      const method = row.dataset.method;
-      const result = row.lastElementChild;
-      try {
-        const data = method === selected ? state.data : await api("detect", {article,method});
-        const distance = peak => Math.abs(offset(peak.peak_date) - offset(date));
-        const closest = data.spikes.filter(s => distance(s) <= 2).sort((a,b) => distance(a) - distance(b))[0];
-        if (!closest) { result.textContent = "No nearby peak"; continue; }
-        const label = closest.peak_date === date ? "Same day" : dateText(closest.peak_date);
-        if (method === selected) result.textContent = "Selected";
-        else {
-          result.innerHTML = `<button class="text">${label}${icon("right")}</button>`;
-          result.firstElementChild.onclick = () => openArticle(article, {method,peak:closest.peak_date,compare:chart.peer?.article,days:chart.length,log:chart.scale?"1":"0"});
-        }
-      } catch { result.textContent = "Unavailable"; }
+function explainSpike() {
+  const {facts:f, sources, comparison_sources} = state.evidence;
+  const rows = [...sources, ...comparison_sources];
+  const params = requestParams();
+  modal("Explain this spike", `
+    <p class="explain-title">${escape(f.article)} <span>· ${dateText(f.date)}</span></p>
+    <div id="reply" aria-live="polite"></div>
+    <form id="question" hidden>
+      <label class="ask-input"><input aria-label="Follow-up question" placeholder="Ask a follow-up…" required maxlength="300">
+      <button type="submit" aria-label="Send question">${icon("arrow")}</button></label>
+    </form>
+    <div class="explain-footer"><button class="text" id="full-evidence">View evidence ${icon("right")}</button></div>`);
+  el("full-evidence").onclick = evidenceDialog;
+  const reply = el("reply"), form = el("question"), input = form.querySelector("input");
+  let previous = "";
+  async function answer(question) {
+    if (!question || input.disabled) return;
+    input.disabled = true;
+    form.hidden = true;
+    reply.innerHTML = '<p class="reading">Reading the reports and checking traffic…</p>';
+    const fallback = reason => {
+      const first = sources[0];
+      const change = f.day_after == null || f.views <= 0 ? "" :
+        " The next day, views " + (f.day_after < f.views ? "fell to " : f.day_after > f.views ? "rose to " : "held at ") + count(f.day_after) + ".";
+      reply.innerHTML = `<b>Archive summary</b><p>${count(f.views)} views on ${dateText(f.date)}${f.daily_baseline > 0 ? ", compared with a baseline of " + count(f.daily_baseline) : ""}.${change}</p>
+        ${first ? `<p>${dateText(first.date)} · ${escape(first.text)}</p>` : ""}
+        <p class="muted">${escape(reason)} Timing alone cannot establish a cause.</p>`;
+    };
+    if (!sources.length) {
+      fallback("No matching report was found within two days.");
+      return;
     }
+    try {
+      const result = await api("insight", {}, {
+        method:"POST", headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({...params, question, previous_question:previous}),
+      });
+      if (!reply.isConnected) return;
+      if (result.status === "ok") {
+        displayAnswer(reply, result, rows);
+        form.hidden = false;
+      } else {
+        fallback(({offline:"AI is offline.", busy:"AI is busy. Try again later.",
+          insufficient:"The answer couldn’t be verified.", no_evidence:"No related report was found."})[result.status] || "AI is unavailable.");
+        form.hidden = !previous;
+      }
+      previous = question;
+    } catch {
+      fallback("AI is unavailable.");
+      form.hidden = !previous;
+    } finally { input.disabled = false; }
   }
-  box.querySelector("h3").scrollIntoView({block:"start"});
-  await Promise.all([worker(),worker()]);
+  form.onsubmit = event => {
+    event.preventDefault();
+    const question = input.value.trim();
+    input.value = "";
+    answer(question);
+  };
+  answer("What is the most plausible explanation for this spike, and how well does the timing fit?");
+}
+
+async function compareDetectors(id) {
+  const box = el("agreement"), params = requestParams();
+  box.hidden = false;
+  box.innerHTML = '<p class="muted" role="status">Checking all detectors…</p>';
+  try {
+    const data = await api("agreement", params);
+    if (id !== evidenceId) return;
+    const entries = Object.entries(data);
+    const group = status => entries.filter(([,row]) => row.status === status);
+    const n = group("same").length, total = entries.length - group("unavailable").length;
+    const sections = [["same","Detected on the day"],["near","Within two days"],["miss","Not detected"],["unavailable","Unavailable"]];
+    box.innerHTML = `<div class="agreement-title"><h2>Spike detection</h2>
+      <span>${n} of ${total} detected the peak on ${dateText(params.peak_date)}</span></div>
+      ${sections.map(([status, title]) => {
+        const items = group(status);
+        if (!items.length) return "";
+        return `<div class="agreement-row ${status}"><h3>${title} · ${items.length}</h3><div>${items.map(([method,row]) => {
+          const label = escape(names[method]) + (method === "context_boost" ? " · " + params.profile : "");
+          if (!row.date || method === params.method) return `<span>${label}${method === params.method ? " ✓" : ""}</span>`;
+          return `<button data-match="${method}" title="Open ${label} on ${dateText(row.date)}">${label}${status === "near" ? " · " + dateText(row.date,"tick") : ""}${icon("right")}</button>`;
+        }).join("")}</div></div>`;
+      }).join("")}`;
+    box.querySelectorAll("[data-match]").forEach(b => b.onclick = () => {
+      const method = b.dataset.match;
+      openArticle(params.article, {method, peak:data[method].date, compare:chart.peer?.article, days:chart.length, log:chart.scale?"1":"0"});
+    });
+  } catch {
+    if (id !== evidenceId) return;
+    box.innerHTML = '<button class="text">Could not compare detectors. Retry</button>';
+    box.firstElementChild.onclick = () => compareDetectors(id);
+  }
 }
 
 function examples() {

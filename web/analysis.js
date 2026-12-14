@@ -106,20 +106,14 @@ function saveNotes() {
 }
 
 function displayAnswer(reply, result, rows) {
-  reply.innerHTML = `<b>${icon("stars")}AI analysis</b><p>${escape(result.answer)}</p>
-    ${result.citations.map((id,i) => `<button class="quote" data-ref="${id}"><b>Source [${id}] · ${dateText(rows[id-1].date)}</b>
-    <span>“${escape(result.quotes[i])}” ${icon("right")}</span></button>`).join("")}
-    <small>Check the passages below. A matching quote does not establish the explanation.</small>`;
-  reply.querySelectorAll("[data-ref]").forEach((b,i) => b.onclick = () => {
-    const quote = result.quotes[i], article = el("source-"+b.dataset.ref);
-    const p = article.querySelector("p"), text = p.textContent, index = text.indexOf(quote);
-    if (index >= 0) {
-      const mark = document.createElement("mark");
-      mark.textContent = quote;
-      p.replaceChildren(text.slice(0,index), mark, text.slice(index+quote.length));
-    }
-    article.scrollIntoView({block:"center"});
-  });
+  reply.innerHTML = `<p class="answer-copy">${escape(result.answer)}</p>
+    <details class="answer-sources"><summary>Sources (${result.citations.length})</summary>
+      ${result.citations.map((id,i) => {
+        const row = rows[id-1];
+        return `<article class="source"><b>${dateText(row.date)} · ${sourceType(row)}</b>
+          <p>“${escape(result.quotes[i])}”</p><div class="citations">${sourceLinks(row)}</div></article>`;
+      }).join("")}
+    </details>`;
 }
 
 async function reviewMisses() {

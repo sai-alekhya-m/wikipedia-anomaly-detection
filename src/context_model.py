@@ -44,10 +44,11 @@ def tokens(title):
 class Reference:
     """Small inverted index of training titles plus leave-one-page-out counts."""
 
-    def __init__(self, series):
+    def __init__(self, series, *, compact=False):
         self.words = {}
         self.postings = defaultdict(list)
         self.surge = {}
+        self.series = series if compact else None
         self.total = np.zeros((2, archive.DAYS), np.int32)
         for title, views in series.items():
             if get_split(title) != "train" or not (views >= 0).any():
@@ -55,20 +56,30 @@ class Reference:
             self.words[title] = tokens(title)
             for word in self.words[title]:
                 self.postings[word].append(title)
-            observed = views[views >= 0].astype(float)
-            level = np.log1p(observed)
-            typical = np.median(level)
-            logs = np.log1p(np.maximum(views, 0))
-            # Counts close to zero can have large ratios on negligible volume.
-            rise = np.maximum(0, logs - typical) * np.minimum(views.clip(0) / 50, 1)
-            relative = np.maximum(0, rise / max(1, level.max() - typical))
-            self.surge[title] = np.array([rise, relative], dtype=np.float32)
+            if not compact:
+                self.surge[title] = self.compute_surge(views)
             self.total += self.flags(title)
         self.weights = {term: math.log((1 + len(self.words)) / len(hits))
                         for term, hits in self.postings.items()}
 
+    @staticmethod
+    def compute_surge(views):
+        observed = views[views >= 0].astype(float)
+        level = np.log1p(observed)
+        typical = np.median(level)
+        logs = np.log1p(np.maximum(views, 0))
+        # Counts close to zero can have large ratios on negligible volume.
+        rise = np.maximum(0, logs - typical) * np.minimum(views.clip(0) / 50, 1)
+        relative = np.maximum(0, rise / max(1, level.max() - typical))
+        return np.array([rise, relative], dtype=np.float32)
+
+    def get_surge(self, title):
+        if self.series is not None:
+            return self.compute_surge(self.series[title])
+        return self.surge[title]
+
     def flags(self, title):
-        rise, relative = self.surge[title]
+        rise, relative = self.get_surge(title)
         return np.array([rise >= 1.8, (rise >= 1.2) & (relative >= 0.90)])
 
     def neighbors(self, title):
@@ -91,13 +102,13 @@ class Reference:
 
     def features(self, title, days):
         indices = np.clip(days[:, None] + np.arange(-1, 2), 0, archive.DAYS-1)
-        counts = self.total - self.flags(title) if title in self.surge else self.total
+        counts = self.total - self.flags(title) if title in self.words else self.total
         common = [*counts[:, days], *counts[:, indices].max(axis=2)]
         peers = self.neighbors(title)
         if not peers:
             return common + [np.zeros(len(days))] * 9
         weights = np.array([w for w, _ in peers])[:, None]
-        values = np.stack([self.surge[t] for _, t in peers])
+        values = np.stack([self.get_surge(t) for _, t in peers])
         daily, prominence = values[:, 0], values[:, 1]
         nearby = daily[:, indices].max(axis=2)
         support = (daily * weights).sum(axis=0) / weights.sum()

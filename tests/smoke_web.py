@@ -29,22 +29,42 @@ def smoke(port):
         expect(loc("#title")).to_have_text("Chandrayaan-3")
         expect(loc("#stats")).to_contain_text("940,655")
         expect(loc("#evidence")).to_contain_text("landing")
+        held = []
+        page.route("**/api/evidence?**", lambda route: held.append(route))
+        page.click("#previous")
         page.click("#ask")
-        loc(".prompts button").first.click()
+        expect(loc("#waiting-reports")).to_be_visible()
+        assert not prompts
+        page.keyboard.press("Escape")
+        held.pop().abort()
+        expect(loc("#retry")).to_be_visible()
+        page.click("#ask")
+        expect(loc("#dialog")).to_contain_text("Reports couldn’t be loaded")
+        page.keyboard.press("Escape")
+        page.click("#next")
+        page.click("#ask")
+        expect(loc("#waiting-reports")).to_be_visible()
+        page.unroute("**/api/evidence?**")
+        held.pop().continue_()
         expect(loc("#reply")).to_contain_text("Archive summary")
+        expect(loc("#dialog")).not_to_contain_text("AI can make mistakes")
+        assert len(prompts) == 1
+        page.keyboard.press("Escape")
         response.update(status="ok", answer="A related report appeared the day before.", citations=[1,2],
                         quotes=["marking India's first landing on the Moon", "launches Chandrayaan-3 on a mission to the Moon"])
-        loc("#question .prompts button").nth(2).click()
-        expect(loc("#reply")).to_contain_text("Source [2]")
-        assert prompts[-1]["previous_question"] == prompts[0]["question"]
+        page.click("#ask")
+        expect(loc("#reply")).to_contain_text("A related report appeared")
         assert prompts[-1]["profile"] == "balanced"
-        page.click("[data-ref='2']")
-        expect(loc("#source-2 mark")).to_have_text(response["quotes"][1])
+        expect(loc(".answer-sources article").first).to_be_hidden()
+        page.click(".answer-sources summary")
+        expect(loc(".answer-sources article").last).to_contain_text(response["quotes"][1])
         response.update(status="insufficient")
         loc("#question input").fill("What is the exact traffic?")
         loc("#question input").press("Enter")
         expect(loc("#reply")).to_contain_text("940,655")
         expect(loc("#reply")).to_contain_text("Archive summary")
+        assert prompts[-1]["previous_question"] == prompts[0]["question"]
+        page.click("#full-evidence")
         with page.expect_download() as event:
             page.click("#case-notes")
         notes = Path(folder)/"notes.md"
@@ -160,12 +180,12 @@ def smoke(port):
             expect(loc("#main")).not_to_have_attribute("aria-busy","true")
             expect(loc("#notice")).to_be_hidden()
         page.goto(base, wait_until="networkidle")
-        page.click("#sources")
-        page.click("#check-models")
-        expect(loc(".agreement-row").filter(has_text="Checking")).to_have_count(0)
-        assert loc(".agreement-row .text").count() > 0
+        expect(loc("#agreement")).to_contain_text("of 13 detected", timeout=30000)
+        expect(loc(".agreement-row > div > *")).to_have_count(13)
+        expect(loc(".agreement-row.miss")).to_contain_text("Not detected")
+        expect(loc(".agreement-row.near")).to_contain_text("Neural forecast")
         assert "Unavailable" not in loc("#agreement").inner_text()
-        loc(".agreement-row .text").first.click()
+        loc(".agreement-row.same button").first.click()
         expect(loc("#method")).not_to_have_value("context_boost")
         for width in (1280,1024,820,768,390,360,320):
             page.set_viewport_size({"width":width,"height":800})

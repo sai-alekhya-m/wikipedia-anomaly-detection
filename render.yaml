@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: wikipulse-cse881
+    runtime: python
+    branch: project-complete
+    plan: free
+    buildCommand: pip install numpy==2.2.6 && python src/render_archive.py
+    startCommand: python src/prototype.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.10"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: WIKIPULSE_SNAPSHOT
+        value: "1"
