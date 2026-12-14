@@ -9,6 +9,7 @@ import re
 import os
 from tempfile import NamedTemporaryFile
 import threading
+import time
 import urllib.parse
 from collections import defaultdict
 from datetime import date, timedelta
@@ -231,6 +232,21 @@ def checked_answer(raw, sources, facts=None):
     return {"answer": " ".join(answer.split()), "citations": ids, "quotes": anchors}
 
 
+# One Render process. Bound uncached calls even if a client spoofs Origin.
+CALLS = []
+CALL_LOCK = threading.Lock()
+
+
+def reserve_call():
+    with CALL_LOCK:
+        now = time.monotonic()
+        CALLS[:] = [t for t in CALLS if now - t < 3600]
+        if len(CALLS) >= 20 or sum(now - t < 60 for t in CALLS) >= 4:
+            return False
+        CALLS.append(now)
+        return True
+
+
 def insight(evidence, question, previous_question=""):
     """Make at most one model call. Cache only validated replies, keyed by their evidence."""
     import explain_llm
@@ -256,6 +272,11 @@ def insight(evidence, question, previous_question=""):
         return {"status": "busy"}
     try:
         try:
+            if os.getenv("RENDER") == "true":
+                if not os.getenv("OPENAI_API_KEY", "").strip():
+                    return {"status": "offline"}
+                if not reserve_call():
+                    return {"status": "busy"}
             raw = explain_llm.chat(prompt, system=SYSTEM, attempts=1, timeout=22)
         except explain_llm.MissingKey:
             return {"status": "offline"}

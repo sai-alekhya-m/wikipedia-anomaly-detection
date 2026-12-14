@@ -10,6 +10,7 @@ import gzip
 import importlib.util
 import json
 import math
+import os
 import ssl
 import statistics
 import threading
@@ -54,6 +55,7 @@ NEURAL_METRICS = ROOT / "results" / "neural_metrics.json"
 SWEEP = ROOT / "results" / "threshold_sweep.json"
 SWEEP_V2 = ROOT / "results" / "threshold_sweep_v2.json"
 USER_AGENT = "CSE881-wikipedia-anomaly-detection/1.0 (shaaban1@msu.edu)"
+HOSTED = os.getenv("RENDER") == "true"
 PORT = 8765
 PREFERRED = (
     "Chandrayaan-3",
@@ -572,7 +574,7 @@ class Handler(BaseHTTPRequestHandler):
             row = SERIES.get(item["article"])
             item["available"] = row is not None and (bool(row) if isinstance(row, list) else bool((row >= 0).any()))
         if cm.PATH.is_file() and PAGEVIEWS_V2.is_file():
-            cls.reference = cm.Reference(SERIES)
+            cls.reference = cm.Reference(SERIES, compact=HOSTED)
         cls.discovery = Discovery(cls.exact, cls.events, SERIES)
         cls.compressed_catalog = gzip.compress(json.dumps(
             {"articles": cls.catalog}, separators=(",", ":")).encode(), compresslevel=4)
@@ -581,6 +583,9 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         url = urllib.parse.urlsplit(self.path)
+        if url.path == "/healthz":
+            self.respond({"status": "ok"})
+            return
         if url.path in STATIC:
             name, kind = STATIC[url.path]
             self.send((WEB / name).read_bytes(), kind)
@@ -612,12 +617,16 @@ class Handler(BaseHTTPRequestHandler):
         if self.path != "/api/insight":
             self.respond({"error": "Not found."}, 404)
             return
-        # Only an explicit same-site action may use a local API key.
         host = self.headers.get("Host", "")
-        origin = self.headers.get("Origin", f"http://{host}")
-        if (host.split(":")[0] not in {"localhost", "127.0.0.1"} or origin != f"http://{host}"
-                or self.headers.get_content_type() != "application/json"):
-            self.respond({"error": "Open the app on localhost to ask a question."}, 403)
+        origin = self.headers.get("Origin")
+        if HOSTED:
+            expected = os.getenv("RENDER_EXTERNAL_HOSTNAME")
+            allowed = bool(expected and host == expected and origin == f"https://{expected}")
+        else:
+            allowed = (host.split(":")[0] in {"localhost", "127.0.0.1"}
+                       and origin in {None, f"http://{host}"})
+        if not allowed or self.headers.get_content_type() != "application/json":
+            self.respond({"error": "Ask a question from the WikiPulse website."}, 403)
             return
         length = self.headers.get("Content-Length", "")
         if not length.isdecimal() or len(length) > 5 or not 0 < int(length) <= 4096:
@@ -705,11 +714,12 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--port", type=int, default=PORT)
+    parser.add_argument("--port", type=int, default=int(os.getenv("PORT", PORT)) if HOSTED else PORT)
     args = parser.parse_args()
     Handler.prepare()
-    with ThreadingHTTPServer(("127.0.0.1", args.port), Handler) as server:
-        print(f"Open http://127.0.0.1:{server.server_port}", flush=True)
+    host = "0.0.0.0" if HOSTED else "127.0.0.1"
+    with ThreadingHTTPServer((host, args.port), Handler) as server:
+        print(f"Open http://{host}:{server.server_port}", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:

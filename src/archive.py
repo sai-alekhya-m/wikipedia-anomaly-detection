@@ -61,7 +61,9 @@ def load_archive():
     signature = f"v1/{stat.st_size}/{stat.st_mtime_ns}/{START}/{END}/{titles!r}"
     key = hashlib.sha256(signature.encode()).hexdigest()[:16]
     path = CACHE / f"views-{key}.npy"
-    if not path.is_file():
+    if os.getenv("WIKIPULSE_SNAPSHOT") == "1" or os.getenv("RENDER") == "true":
+        path = CACHE / "render.npy"
+    elif not path.is_file():
         print("Indexing the archive for faster lookups on subsequent runs…", flush=True)
         build_index(VIEWS, titles, path)
     matrix = np.load(path, mmap_mode="r", allow_pickle=False)

@@ -12,7 +12,7 @@ You’ll need **Python 3.11 or newer** and **[Git LFS](https://git-lfs.com/)**. 
 
 ### 1. Download the data
 
-If you already have the full data files, skip this step. Otherwise, run these commands in your Git checkout to download the large files. You’ll need access to the private repository.
+If you already have the full data files, skip this step. Otherwise, run these commands in your Git checkout to download the large files.
 
 ```bash
 git lfs install --local
@@ -66,6 +66,14 @@ Keep the terminal open while you browse. Press **Ctrl+C** to stop. To start agai
 Use **Discover** to browse peaks by year, topic or event match. **Models** shows how many labeled events each detector missed. Try **Focused** for fewer alerts or **Broad** for more coverage. **Balanced** had the highest validation F1 of the three settings.
 
 The server runs on your computer. Shared links work for teammates running a copy at the same address. Bookmarks stay in your browser. Looking up titles outside the archive requires a connection to Wikimedia.
+
+## Host on Render
+
+Use the Free web service in [render.yaml](render.yaml) on the **project-complete** branch. For manual setup use Python 3.12.10, build with `pip install numpy==2.2.6 && python src/render_archive.py`, start with `python src/prototype.py` and set the health check to `/healthz`. The site uses Render’s port and HTTPS hostname. A cold start may take a minute.
+
+The hosted app loads a compressed copy of the full pageview matrix. It computes peer features on demand to save memory. The optional PyTorch, statsmodels and scikit-learn detectors are available with the full local installation. If the archive or catalog changes, run `python src/render_archive.py --pack` locally with LFS data before deploying and commit both updated snapshot files.
+
+For live answers add `OPENAI_API_KEY` in the service’s **Environment** settings. Anyone visiting the public app can use that quota. Uncached attempts are limited to 4 per minute and 20 per hour across visitors per process. Counters reset on restart and are not a billing cap.
 
 ## Optional AI explanations
 
